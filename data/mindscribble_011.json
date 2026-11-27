@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_011",
+  "title": "Why Your Brain Replays Embarrassing Moments",
+  "description": "Why Your Brain Replays Embarrassing Moments | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "Your brain can replay an awkward moment years after everyone else has forgotten it.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Why Your Brain Replays Embarrassing Moments. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "That doesn't mean the moment was important to them.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating self consciousness. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "It may simply still feel important to you.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "What if the audience you fear isn't even thinking about it?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why Your Brain Replays Embarrassing Moments. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

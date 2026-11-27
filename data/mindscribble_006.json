@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_006",
+  "title": "Why Rejection Can Make You Want Someone More",
+  "description": "Why Rejection Can Make You Want Someone More | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "Rejection can make a person seem more valuable than they really are.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Why Rejection Can Make You Want Someone More. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "Uncertainty may keep your attention locked on what you cannot have.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating attraction. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "But wanting someone intensely doesn't mean you're compatible.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Are you attracted to them, or to winning their approval?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why Rejection Can Make You Want Someone More. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

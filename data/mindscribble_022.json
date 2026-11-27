@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_022",
+  "title": "Your Brain Loves a Story With a Villain",
+  "description": "Your Brain Loves a Story With a Villain | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "A simple story with one villain and one hero is easy to remember.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Your Brain Loves a Story With a Villain. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "Real conflicts are often messier.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating storytelling. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "That doesn't excuse harmful behaviour; it means understanding a situation takes more than choosing a side.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Are you looking for truth, or a character to blame?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Your Brain Loves a Story With a Villain. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

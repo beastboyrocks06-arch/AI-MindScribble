@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_014",
+  "title": "Why Compliments Can Make Some People Uncomfortable",
+  "description": "Why Compliments Can Make Some People Uncomfortable | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "A compliment can feel uncomfortable when it clashes with the way you see yourself.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Why Compliments Can Make Some People Uncomfortable. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "Instead of accepting it, you dismiss it or search for a hidden motive.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating self image. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Try saying thank you without arguing.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "What makes praise harder to believe than criticism?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why Compliments Can Make Some People Uncomfortable. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

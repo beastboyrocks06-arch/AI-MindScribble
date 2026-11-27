@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_028",
+  "title": "Your Mood Can Change What You Remember",
+  "description": "Your Mood Can Change What You Remember | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "When you're upset, negative memories may come to mind more easily.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Your Mood Can Change What You Remember. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "When you're happy, positive ones can feel closer.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating mood. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Your current mood can colour the past without changing what happened.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Before making a big decision, ask whether today's emotion is shaping the whole story.",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Your Mood Can Change What You Remember. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

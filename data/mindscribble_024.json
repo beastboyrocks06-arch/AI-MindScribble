@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_024",
+  "title": "The Spotlight Effect Makes You Feel Watched",
+  "description": "The Spotlight Effect Makes You Feel Watched | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "You may think everyone noticed your mistake, outfit, or nervous voice.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Spotlight Effect Makes You Feel Watched. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "The spotlight effect describes how people can overestimate how much others notice them.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating self consciousness. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Most people are busy thinking about themselves.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "What would you do if you felt less observed?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Spotlight Effect Makes You Feel Watched. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_001",
+  "title": "Your Brain Can Make You Miss Someone Who Hurt You",
+  "description": "Your Brain Can Make You Miss Someone Who Hurt You | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "Your brain can make you miss someone who hurt you.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Your Brain Can Make You Miss Someone Who Hurt You. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "Familiarity can feel safer than change, even when that relationship caused pain.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating attachment. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Missing them doesn't prove they were right for you. Sometimes it only proves your mind got used to them.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Would you go back, or choose peace?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Your Brain Can Make You Miss Someone Who Hurt You. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

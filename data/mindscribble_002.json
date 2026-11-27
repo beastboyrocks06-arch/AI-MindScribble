@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_002",
+  "title": "The Most Persuasive Lies Sound Like Your Own Thoughts",
+  "description": "The Most Persuasive Lies Sound Like Your Own Thoughts | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "The most persuasive lies may sound like your own thoughts.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Most Persuasive Lies Sound Like Your Own Thoughts. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "Repeated criticism can become an inner voice, even after the person who said it is gone.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating self perception. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Notice whose words you repeat when you judge yourself.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Are they really yours?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Most Persuasive Lies Sound Like Your Own Thoughts. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

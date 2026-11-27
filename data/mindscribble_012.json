@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_012",
+  "title": "Being Busy Doesn't Mean You're Making Progress",
+  "description": "Being Busy Doesn't Mean You're Making Progress | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "Being busy can feel productive because every task gives you something to do.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Being Busy Doesn't Mean You're Making Progress. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "But activity and progress aren't the same thing.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating productivity. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "You can fill an entire day and avoid the one decision that matters.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "What are you doing a lot, instead of doing well?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Being Busy Doesn't Mean You're Making Progress. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

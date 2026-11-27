@@ -1,0 +1,42 @@
+{
+  "video_id": "mindscribble_013",
+  "title": "The Sunk Cost Trap Keeps People Stuck",
+  "description": "The Sunk Cost Trap Keeps People Stuck | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "narration": "Sometimes people stay in a bad situation because they've already invested years, money, or effort.",
+      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Sunk Cost Trap Keeps People Stuck. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_02",
+      "narration": "That's the sunk cost trap.",
+      "image_prompt": "Cinematic vertical 9:16 visual illustrating decision making. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_03",
+      "narration": "Past investment cannot be recovered by sacrificing more of your future.",
+      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
+      "image_generated": false
+    },
+    {
+      "scene_id": "scene_04",
+      "narration": "Are you staying because it's good, or because leaving feels expensive?",
+      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Sunk Cost Trap Keeps People Stuck. Strong visual metaphor, atmospheric composition, no text, no watermark.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}
