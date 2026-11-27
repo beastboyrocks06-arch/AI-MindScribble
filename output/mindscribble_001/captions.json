@@ -1,0 +1,361 @@
+{
+  "video_id": "mindscribble_001",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 14,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.913,
+      "text": "YOUR BRAIN CAN MAKE",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.228
+        },
+        {
+          "text": "brain",
+          "start": 0.228,
+          "end": 0.514
+        },
+        {
+          "text": "can",
+          "start": 0.514,
+          "end": 0.685
+        },
+        {
+          "text": "make",
+          "start": 0.685,
+          "end": 0.913
+        }
+      ]
+    },
+    {
+      "start": 0.913,
+      "end": 1.883,
+      "text": "YOU MISS SOMEONE WHO",
+      "words": [
+        {
+          "text": "you",
+          "start": 0.913,
+          "end": 1.084
+        },
+        {
+          "text": "miss",
+          "start": 1.084,
+          "end": 1.313
+        },
+        {
+          "text": "someone",
+          "start": 1.313,
+          "end": 1.712
+        },
+        {
+          "text": "who",
+          "start": 1.712,
+          "end": 1.883
+        }
+      ]
+    },
+    {
+      "start": 1.883,
+      "end": 2.568,
+      "text": "HURT YOU.",
+      "words": [
+        {
+          "text": "hurt",
+          "start": 1.883,
+          "end": 2.112
+        },
+        {
+          "text": "you.",
+          "start": 2.112,
+          "end": 2.568
+        }
+      ]
+    },
+    {
+      "start": 2.568,
+      "end": 3.881,
+      "text": "FAMILIARITY CAN FEEL SAFER",
+      "words": [
+        {
+          "text": "Familiarity",
+          "start": 2.568,
+          "end": 3.196
+        },
+        {
+          "text": "can",
+          "start": 3.196,
+          "end": 3.367
+        },
+        {
+          "text": "feel",
+          "start": 3.367,
+          "end": 3.596
+        },
+        {
+          "text": "safer",
+          "start": 3.596,
+          "end": 3.881
+        }
+      ]
+    },
+    {
+      "start": 3.881,
+      "end": 5.022,
+      "text": "THAN CHANGE, EVEN WHEN",
+      "words": [
+        {
+          "text": "than",
+          "start": 3.881,
+          "end": 4.109
+        },
+        {
+          "text": "change,",
+          "start": 4.109,
+          "end": 4.566
+        },
+        {
+          "text": "even",
+          "start": 4.566,
+          "end": 4.794
+        },
+        {
+          "text": "when",
+          "start": 4.794,
+          "end": 5.022
+        }
+      ]
+    },
+    {
+      "start": 5.022,
+      "end": 6.792,
+      "text": "THAT RELATIONSHIP CAUSED PAIN.",
+      "words": [
+        {
+          "text": "that",
+          "start": 5.022,
+          "end": 5.251
+        },
+        {
+          "text": "relationship",
+          "start": 5.251,
+          "end": 5.936
+        },
+        {
+          "text": "caused",
+          "start": 5.936,
+          "end": 6.278
+        },
+        {
+          "text": "pain.",
+          "start": 6.278,
+          "end": 6.792
+        }
+      ]
+    },
+    {
+      "start": 6.792,
+      "end": 8.047,
+      "text": "MISSING THEM DOESN'T PROVE",
+      "words": [
+        {
+          "text": "Missing",
+          "start": 6.792,
+          "end": 7.191
+        },
+        {
+          "text": "them",
+          "start": 7.191,
+          "end": 7.42
+        },
+        {
+          "text": "doesn't",
+          "start": 7.42,
+          "end": 7.762
+        },
+        {
+          "text": "prove",
+          "start": 7.762,
+          "end": 8.047
+        }
+      ]
+    },
+    {
+      "start": 8.047,
+      "end": 8.96,
+      "text": "THEY WERE RIGHT FOR",
+      "words": [
+        {
+          "text": "they",
+          "start": 8.047,
+          "end": 8.276
+        },
+        {
+          "text": "were",
+          "start": 8.276,
+          "end": 8.504
+        },
+        {
+          "text": "right",
+          "start": 8.504,
+          "end": 8.789
+        },
+        {
+          "text": "for",
+          "start": 8.789,
+          "end": 8.96
+        }
+      ]
+    },
+    {
+      "start": 8.96,
+      "end": 9.417,
+      "text": "YOU.",
+      "words": [
+        {
+          "text": "you.",
+          "start": 8.96,
+          "end": 9.417
+        }
+      ]
+    },
+    {
+      "start": 9.417,
+      "end": 10.616,
+      "text": "SOMETIMES IT ONLY PROVES",
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 9.417,
+          "end": 9.931
+        },
+        {
+          "text": "it",
+          "start": 9.931,
+          "end": 10.045
+        },
+        {
+          "text": "only",
+          "start": 10.045,
+          "end": 10.273
+        },
+        {
+          "text": "proves",
+          "start": 10.273,
+          "end": 10.616
+        }
+      ]
+    },
+    {
+      "start": 10.616,
+      "end": 11.472,
+      "text": "YOUR MIND GOT USED",
+      "words": [
+        {
+          "text": "your",
+          "start": 10.616,
+          "end": 10.844
+        },
+        {
+          "text": "mind",
+          "start": 10.844,
+          "end": 11.072
+        },
+        {
+          "text": "got",
+          "start": 11.072,
+          "end": 11.243
+        },
+        {
+          "text": "used",
+          "start": 11.243,
+          "end": 11.472
+        }
+      ]
+    },
+    {
+      "start": 11.472,
+      "end": 12.1,
+      "text": "TO THEM.",
+      "words": [
+        {
+          "text": "to",
+          "start": 11.472,
+          "end": 11.586
+        },
+        {
+          "text": "them.",
+          "start": 11.586,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "start": 12.1,
+      "end": 13.013,
+      "text": "WOULD YOU GO BACK,",
+      "words": [
+        {
+          "text": "Would",
+          "start": 12.1,
+          "end": 12.385
+        },
+        {
+          "text": "you",
+          "start": 12.385,
+          "end": 12.556
+        },
+        {
+          "text": "go",
+          "start": 12.556,
+          "end": 12.67
+        },
+        {
+          "text": "back,",
+          "start": 12.67,
+          "end": 13.013
+        }
+      ]
+    },
+    {
+      "start": 13.013,
+      "end": 14.04,
+      "text": "OR CHOOSE PEACE?",
+      "words": [
+        {
+          "text": "or",
+          "start": 13.013,
+          "end": 13.127
+        },
+        {
+          "text": "choose",
+          "start": 13.127,
+          "end": 13.469
+        },
+        {
+          "text": "peace?",
+          "start": 13.469,
+          "end": 14.04
+        }
+      ]
+    }
+  ]
+}

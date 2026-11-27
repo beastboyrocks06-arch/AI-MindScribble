@@ -14,29 +14,33 @@
       "scene_id": 1,
       "narration": "Your brain can make you miss someone who hurt you.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Your Brain Can Make You Miss Someone Who Hurt You. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
       "narration": "Familiarity can feel safer than change, even when that relationship caused pain.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating attachment. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "Missing them doesn't prove they were right for you. Sometimes it only proves your mind got used to them.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
       "narration": "Would you go back, or choose peace?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Your Brain Can Make You Miss Someone Who Hurt You. Strong visual metaphor, atmospheric composition, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     }
   ],
-  "voiceover_generated": false,
-  "slides_generated": false,
-  "video_generated": false,
-  "uploaded": false
+  "voiceover_generated": true,
+  "slides_generated": true,
+  "video_generated": true,
+  "uploaded": true,
+  "captions_generated": true,
+  "youtube_id": "JycPv9aUxkA",
+  "video_url": "https://www.youtube.com/watch?v=JycPv9aUxkA",
+  "uploaded_at": "2026-11-27T17:51:53.657098+00:00"
 }
