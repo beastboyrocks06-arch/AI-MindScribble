@@ -11,25 +11,25 @@
   },
   "scenes": [
     {
-      "scene_id": "scene_01",
+      "scene_id": 1,
       "narration": "People-pleasing can look generous while hiding a fear of disapproval.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Uncomfortable Truth About People-Pleasing. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_02",
+      "scene_id": 2,
       "narration": "You say yes, swallow your opinion, and hope nobody gets upset.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating people pleasing. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_03",
+      "scene_id": 3,
       "narration": "But every forced yes can become a quiet no to yourself.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_04",
+      "scene_id": 4,
       "narration": "Are you being kind, or trying not to be disliked?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Uncomfortable Truth About People-Pleasing. Strong visual metaphor, atmospheric composition, no text, no watermark.",
       "image_generated": false

@@ -11,25 +11,25 @@
   },
   "scenes": [
     {
-      "scene_id": "scene_01",
+      "scene_id": 1,
       "narration": "Your brain can make you miss someone who hurt you.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Your Brain Can Make You Miss Someone Who Hurt You. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_02",
+      "scene_id": 2,
       "narration": "Familiarity can feel safer than change, even when that relationship caused pain.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating attachment. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_03",
+      "scene_id": 3,
       "narration": "Missing them doesn't prove they were right for you. Sometimes it only proves your mind got used to them.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_04",
+      "scene_id": 4,
       "narration": "Would you go back, or choose peace?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Your Brain Can Make You Miss Someone Who Hurt You. Strong visual metaphor, atmospheric composition, no text, no watermark.",
       "image_generated": false

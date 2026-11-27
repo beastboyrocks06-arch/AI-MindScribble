@@ -11,25 +11,25 @@
   },
   "scenes": [
     {
-      "scene_id": "scene_01",
+      "scene_id": 1,
       "narration": "A habit can persist because the cue and routine are familiar, even when the result disappoints you.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Why Familiar Habits Survive Even When You Dislike Them. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_02",
+      "scene_id": 2,
       "narration": "Willpower alone may not change the pattern.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating habits. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_03",
+      "scene_id": 3,
       "narration": "Start by noticing what happens just before it.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_04",
+      "scene_id": 4,
       "narration": "Which small trigger keeps pulling you back?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why Familiar Habits Survive Even When You Dislike Them. Strong visual metaphor, atmospheric composition, no text, no watermark.",
       "image_generated": false

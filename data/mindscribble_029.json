@@ -11,25 +11,25 @@
   },
   "scenes": [
     {
-      "scene_id": "scene_01",
+      "scene_id": 1,
       "narration": "You see someone's action and instantly decide their motive.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Most Dangerous Assumption Is Thinking You Know Why. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_02",
+      "scene_id": 2,
       "narration": "But a guess is not a fact.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating attribution. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_03",
+      "scene_id": 3,
       "narration": "Ask questions before building a whole story around one moment.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_04",
+      "scene_id": 4,
       "narration": "How many arguments begin because people react to an intention they never checked?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Most Dangerous Assumption Is Thinking You Know Why. Strong visual metaphor, atmospheric composition, no text, no watermark.",
       "image_generated": false

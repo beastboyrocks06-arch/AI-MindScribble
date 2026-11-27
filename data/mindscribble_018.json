@@ -11,25 +11,25 @@
   },
   "scenes": [
     {
-      "scene_id": "scene_01",
+      "scene_id": 1,
       "narration": "People with limited knowledge can sometimes overestimate what they know, while experts may see how much remains uncertain.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: The Dunning-Kruger Effect Is Not Just About Other People. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_02",
+      "scene_id": 2,
       "narration": "This idea is often called the Dunning-Kruger effect.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating cognitive bias. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_03",
+      "scene_id": 3,
       "narration": "The useful question isn't who looks foolish.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
       "image_generated": false
     },
     {
-      "scene_id": "scene_04",
+      "scene_id": 4,
       "narration": "It's what are you still learning?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: The Dunning-Kruger Effect Is Not Just About Other People. Strong visual metaphor, atmospheric composition, no text, no watermark.",
       "image_generated": false
