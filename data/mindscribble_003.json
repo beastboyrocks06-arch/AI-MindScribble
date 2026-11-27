@@ -20,19 +20,19 @@
       "scene_id": 2,
       "narration": "If you always cancel your plans, solve every crisis, and hide your needs, resentment can quietly grow.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating boundaries. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "Kindness matters, but boundaries matter too.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
       "narration": "When does helping become self-abandonment?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why Being Too Available Can Damage a Friendship. Strong visual metaphor, atmospheric composition, no text, no watermark.",
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
