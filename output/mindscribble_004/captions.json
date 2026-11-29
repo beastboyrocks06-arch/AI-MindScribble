@@ -1,0 +1,317 @@
+{
+  "video_id": "mindscribble_004",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 12,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.949,
+      "text": "YOUR MEMORY IS NOT",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.253
+        },
+        {
+          "text": "memory",
+          "start": 0.253,
+          "end": 0.632
+        },
+        {
+          "text": "is",
+          "start": 0.632,
+          "end": 0.759
+        },
+        {
+          "text": "not",
+          "start": 0.759,
+          "end": 0.949
+        }
+      ]
+    },
+    {
+      "start": 0.949,
+      "end": 2.277,
+      "text": "A VIDEO RECORDING.",
+      "words": [
+        {
+          "text": "a",
+          "start": 0.949,
+          "end": 1.075
+        },
+        {
+          "text": "video",
+          "start": 1.075,
+          "end": 1.391
+        },
+        {
+          "text": "recording.",
+          "start": 1.391,
+          "end": 2.277
+        }
+      ]
+    },
+    {
+      "start": 2.277,
+      "end": 3.352,
+      "text": "EACH TIME YOU RECALL",
+      "words": [
+        {
+          "text": "Each",
+          "start": 2.277,
+          "end": 2.53
+        },
+        {
+          "text": "time",
+          "start": 2.53,
+          "end": 2.783
+        },
+        {
+          "text": "you",
+          "start": 2.783,
+          "end": 2.973
+        },
+        {
+          "text": "recall",
+          "start": 2.973,
+          "end": 3.352
+        }
+      ]
+    },
+    {
+      "start": 3.352,
+      "end": 4.554,
+      "text": "AN EVENT, DETAILS CAN",
+      "words": [
+        {
+          "text": "an",
+          "start": 3.352,
+          "end": 3.479
+        },
+        {
+          "text": "event,",
+          "start": 3.479,
+          "end": 3.921
+        },
+        {
+          "text": "details",
+          "start": 3.921,
+          "end": 4.364
+        },
+        {
+          "text": "can",
+          "start": 4.364,
+          "end": 4.554
+        }
+      ]
+    },
+    {
+      "start": 4.554,
+      "end": 5.945,
+      "text": "SHIFT AND NEW INFORMATION",
+      "words": [
+        {
+          "text": "shift",
+          "start": 4.554,
+          "end": 4.87
+        },
+        {
+          "text": "and",
+          "start": 4.87,
+          "end": 5.06
+        },
+        {
+          "text": "new",
+          "start": 5.06,
+          "end": 5.249
+        },
+        {
+          "text": "information",
+          "start": 5.249,
+          "end": 5.945
+        }
+      ]
+    },
+    {
+      "start": 5.945,
+      "end": 7.273,
+      "text": "CAN INFLUENCE WHAT FEELS",
+      "words": [
+        {
+          "text": "can",
+          "start": 5.945,
+          "end": 6.135
+        },
+        {
+          "text": "influence",
+          "start": 6.135,
+          "end": 6.704
+        },
+        {
+          "text": "what",
+          "start": 6.704,
+          "end": 6.957
+        },
+        {
+          "text": "feels",
+          "start": 6.957,
+          "end": 7.273
+        }
+      ]
+    },
+    {
+      "start": 7.273,
+      "end": 8.095,
+      "text": "FAMILIAR.",
+      "words": [
+        {
+          "text": "familiar.",
+          "start": 7.273,
+          "end": 8.095
+        }
+      ]
+    },
+    {
+      "start": 8.095,
+      "end": 10.499,
+      "text": "CONFIDENCE DOESN'T GUARANTEE ACCURACY.",
+      "words": [
+        {
+          "text": "Confidence",
+          "start": 8.095,
+          "end": 8.728
+        },
+        {
+          "text": "doesn't",
+          "start": 8.728,
+          "end": 9.107
+        },
+        {
+          "text": "guarantee",
+          "start": 9.107,
+          "end": 9.677
+        },
+        {
+          "text": "accuracy.",
+          "start": 9.677,
+          "end": 10.499
+        }
+      ]
+    },
+    {
+      "start": 10.499,
+      "end": 11.7,
+      "text": "SO BEFORE ARGUING OVER",
+      "words": [
+        {
+          "text": "So",
+          "start": 10.499,
+          "end": 10.625
+        },
+        {
+          "text": "before",
+          "start": 10.625,
+          "end": 11.005
+        },
+        {
+          "text": "arguing",
+          "start": 11.005,
+          "end": 11.448
+        },
+        {
+          "text": "over",
+          "start": 11.448,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "start": 11.7,
+      "end": 12.839,
+      "text": "AN OLD MEMORY, ASK:",
+      "words": [
+        {
+          "text": "an",
+          "start": 11.7,
+          "end": 11.827
+        },
+        {
+          "text": "old",
+          "start": 11.827,
+          "end": 12.017
+        },
+        {
+          "text": "memory,",
+          "start": 12.017,
+          "end": 12.523
+        },
+        {
+          "text": "ask:",
+          "start": 12.523,
+          "end": 12.839
+        }
+      ]
+    },
+    {
+      "start": 12.839,
+      "end": 14.294,
+      "text": "COULD BOTH PEOPLE REMEMBER",
+      "words": [
+        {
+          "text": "could",
+          "start": 12.839,
+          "end": 13.155
+        },
+        {
+          "text": "both",
+          "start": 13.155,
+          "end": 13.408
+        },
+        {
+          "text": "people",
+          "start": 13.408,
+          "end": 13.788
+        },
+        {
+          "text": "remember",
+          "start": 13.788,
+          "end": 14.294
+        }
+      ]
+    },
+    {
+      "start": 14.294,
+      "end": 15.432,
+      "text": "IT DIFFERENTLY?",
+      "words": [
+        {
+          "text": "it",
+          "start": 14.294,
+          "end": 14.42
+        },
+        {
+          "text": "differently?",
+          "start": 14.42,
+          "end": 15.432
+        }
+      ]
+    }
+  ]
+}
