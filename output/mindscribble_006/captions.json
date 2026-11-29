@@ -1,0 +1,305 @@
+{
+  "video_id": "mindscribble_006",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 11,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.965,
+      "text": "REJECTION CAN MAKE A",
+      "words": [
+        {
+          "text": "Rejection",
+          "start": 0.0,
+          "end": 0.482
+        },
+        {
+          "text": "can",
+          "start": 0.482,
+          "end": 0.643
+        },
+        {
+          "text": "make",
+          "start": 0.643,
+          "end": 0.858
+        },
+        {
+          "text": "a",
+          "start": 0.858,
+          "end": 0.965
+        }
+      ]
+    },
+    {
+      "start": 0.965,
+      "end": 2.144,
+      "text": "PERSON SEEM MORE VALUABLE",
+      "words": [
+        {
+          "text": "person",
+          "start": 0.965,
+          "end": 1.287
+        },
+        {
+          "text": "seem",
+          "start": 1.287,
+          "end": 1.501
+        },
+        {
+          "text": "more",
+          "start": 1.501,
+          "end": 1.716
+        },
+        {
+          "text": "valuable",
+          "start": 1.716,
+          "end": 2.144
+        }
+      ]
+    },
+    {
+      "start": 2.144,
+      "end": 3.324,
+      "text": "THAN THEY REALLY ARE.",
+      "words": [
+        {
+          "text": "than",
+          "start": 2.144,
+          "end": 2.359
+        },
+        {
+          "text": "they",
+          "start": 2.359,
+          "end": 2.573
+        },
+        {
+          "text": "really",
+          "start": 2.573,
+          "end": 2.895
+        },
+        {
+          "text": "are.",
+          "start": 2.895,
+          "end": 3.324
+        }
+      ]
+    },
+    {
+      "start": 3.324,
+      "end": 4.503,
+      "text": "UNCERTAINTY MAY KEEP YOUR",
+      "words": [
+        {
+          "text": "Uncertainty",
+          "start": 3.324,
+          "end": 3.914
+        },
+        {
+          "text": "may",
+          "start": 3.914,
+          "end": 4.074
+        },
+        {
+          "text": "keep",
+          "start": 4.074,
+          "end": 4.289
+        },
+        {
+          "text": "your",
+          "start": 4.289,
+          "end": 4.503
+        }
+      ]
+    },
+    {
+      "start": 4.503,
+      "end": 5.629,
+      "text": "ATTENTION LOCKED ON WHAT",
+      "words": [
+        {
+          "text": "attention",
+          "start": 4.503,
+          "end": 4.986
+        },
+        {
+          "text": "locked",
+          "start": 4.986,
+          "end": 5.307
+        },
+        {
+          "text": "on",
+          "start": 5.307,
+          "end": 5.415
+        },
+        {
+          "text": "what",
+          "start": 5.415,
+          "end": 5.629
+        }
+      ]
+    },
+    {
+      "start": 5.629,
+      "end": 6.594,
+      "text": "YOU CANNOT HAVE.",
+      "words": [
+        {
+          "text": "you",
+          "start": 5.629,
+          "end": 5.79
+        },
+        {
+          "text": "cannot",
+          "start": 5.79,
+          "end": 6.112
+        },
+        {
+          "text": "have.",
+          "start": 6.112,
+          "end": 6.594
+        }
+      ]
+    },
+    {
+      "start": 6.594,
+      "end": 7.988,
+      "text": "BUT WANTING SOMEONE INTENSELY",
+      "words": [
+        {
+          "text": "But",
+          "start": 6.594,
+          "end": 6.755
+        },
+        {
+          "text": "wanting",
+          "start": 6.755,
+          "end": 7.13
+        },
+        {
+          "text": "someone",
+          "start": 7.13,
+          "end": 7.505
+        },
+        {
+          "text": "intensely",
+          "start": 7.505,
+          "end": 7.988
+        }
+      ]
+    },
+    {
+      "start": 7.988,
+      "end": 9.596,
+      "text": "DOESN'T MEAN YOU'RE COMPATIBLE.",
+      "words": [
+        {
+          "text": "doesn't",
+          "start": 7.988,
+          "end": 8.31
+        },
+        {
+          "text": "mean",
+          "start": 8.31,
+          "end": 8.524
+        },
+        {
+          "text": "you're",
+          "start": 8.524,
+          "end": 8.792
+        },
+        {
+          "text": "compatible.",
+          "start": 8.792,
+          "end": 9.596
+        }
+      ]
+    },
+    {
+      "start": 9.596,
+      "end": 10.508,
+      "text": "ARE YOU ATTRACTED TO",
+      "words": [
+        {
+          "text": "Are",
+          "start": 9.596,
+          "end": 9.757
+        },
+        {
+          "text": "you",
+          "start": 9.757,
+          "end": 9.918
+        },
+        {
+          "text": "attracted",
+          "start": 9.918,
+          "end": 10.4
+        },
+        {
+          "text": "to",
+          "start": 10.4,
+          "end": 10.508
+        }
+      ]
+    },
+    {
+      "start": 10.508,
+      "end": 11.419,
+      "text": "THEM, OR TO WINNING",
+      "words": [
+        {
+          "text": "them,",
+          "start": 10.508,
+          "end": 10.829
+        },
+        {
+          "text": "or",
+          "start": 10.829,
+          "end": 10.937
+        },
+        {
+          "text": "to",
+          "start": 10.937,
+          "end": 11.044
+        },
+        {
+          "text": "winning",
+          "start": 11.044,
+          "end": 11.419
+        }
+      ]
+    },
+    {
+      "start": 11.419,
+      "end": 12.384,
+      "text": "THEIR APPROVAL?",
+      "words": [
+        {
+          "text": "their",
+          "start": 11.419,
+          "end": 11.687
+        },
+        {
+          "text": "approval?",
+          "start": 11.687,
+          "end": 12.384
+        }
+      ]
+    }
+  ]
+}
