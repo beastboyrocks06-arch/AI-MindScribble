@@ -3,7 +3,7 @@ name: YouTube Uploader (20:00 IST)
 
 on:
   schedule:
-    - cron: "30 14 * * *"
+    - cron: "30 5 * * *"
 
   workflow_dispatch:
 
