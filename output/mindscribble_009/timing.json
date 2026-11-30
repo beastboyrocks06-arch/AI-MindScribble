@@ -1,0 +1,217 @@
+[
+  {
+    "word": "After",
+    "start": 0,
+    "end": 0.297
+  },
+  {
+    "word": "an",
+    "start": 0.297,
+    "end": 0.416
+  },
+  {
+    "word": "argument,",
+    "start": 0.416,
+    "end": 1.009
+  },
+  {
+    "word": "silence",
+    "start": 1.009,
+    "end": 1.425
+  },
+  {
+    "word": "can",
+    "start": 1.425,
+    "end": 1.603
+  },
+  {
+    "word": "feel",
+    "start": 1.603,
+    "end": 1.84
+  },
+  {
+    "word": "louder",
+    "start": 1.84,
+    "end": 2.196
+  },
+  {
+    "word": "than",
+    "start": 2.196,
+    "end": 2.434
+  },
+  {
+    "word": "shouting.",
+    "start": 2.434,
+    "end": 3.206
+  },
+  {
+    "word": "Your",
+    "start": 3.206,
+    "end": 3.443
+  },
+  {
+    "word": "mind",
+    "start": 3.443,
+    "end": 3.68
+  },
+  {
+    "word": "may",
+    "start": 3.68,
+    "end": 3.859
+  },
+  {
+    "word": "fill",
+    "start": 3.859,
+    "end": 4.096
+  },
+  {
+    "word": "the",
+    "start": 4.096,
+    "end": 4.274
+  },
+  {
+    "word": "gap",
+    "start": 4.274,
+    "end": 4.452
+  },
+  {
+    "word": "with",
+    "start": 4.452,
+    "end": 4.69
+  },
+  {
+    "word": "guesses",
+    "start": 4.69,
+    "end": 5.105
+  },
+  {
+    "word": "about",
+    "start": 5.105,
+    "end": 5.402
+  },
+  {
+    "word": "what",
+    "start": 5.402,
+    "end": 5.639
+  },
+  {
+    "word": "the",
+    "start": 5.639,
+    "end": 5.818
+  },
+  {
+    "word": "other",
+    "start": 5.818,
+    "end": 6.114
+  },
+  {
+    "word": "person",
+    "start": 6.114,
+    "end": 6.471
+  },
+  {
+    "word": "thinks.",
+    "start": 6.471,
+    "end": 7.124
+  },
+  {
+    "word": "But",
+    "start": 7.124,
+    "end": 7.302
+  },
+  {
+    "word": "a",
+    "start": 7.302,
+    "end": 7.42
+  },
+  {
+    "word": "pause",
+    "start": 7.42,
+    "end": 7.717
+  },
+  {
+    "word": "doesn't",
+    "start": 7.717,
+    "end": 8.073
+  },
+  {
+    "word": "always",
+    "start": 8.073,
+    "end": 8.43
+  },
+  {
+    "word": "mean",
+    "start": 8.43,
+    "end": 8.667
+  },
+  {
+    "word": "punishment;",
+    "start": 8.667,
+    "end": 9.379
+  },
+  {
+    "word": "sometimes",
+    "start": 9.379,
+    "end": 9.914
+  },
+  {
+    "word": "it",
+    "start": 9.914,
+    "end": 10.032
+  },
+  {
+    "word": "means",
+    "start": 10.032,
+    "end": 10.329
+  },
+  {
+    "word": "someone",
+    "start": 10.329,
+    "end": 10.745
+  },
+  {
+    "word": "needs",
+    "start": 10.745,
+    "end": 11.041
+  },
+  {
+    "word": "time.",
+    "start": 11.041,
+    "end": 11.576
+  },
+  {
+    "word": "Do",
+    "start": 11.576,
+    "end": 11.694
+  },
+  {
+    "word": "you",
+    "start": 11.694,
+    "end": 11.873
+  },
+  {
+    "word": "ask,",
+    "start": 11.873,
+    "end": 12.169
+  },
+  {
+    "word": "or",
+    "start": 12.169,
+    "end": 12.288
+  },
+  {
+    "word": "assume",
+    "start": 12.288,
+    "end": 12.644
+  },
+  {
+    "word": "the",
+    "start": 12.644,
+    "end": 12.822
+  },
+  {
+    "word": "worst?",
+    "start": 12.822,
+    "end": 13.416
+  }
+]
