@@ -1,0 +1,317 @@
+{
+  "video_id": "mindscribble_008",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 12,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.767,
+      "text": "PEOPLE-PLEASING CAN LOOK GENEROUS",
+      "words": [
+        {
+          "text": "People-pleasing",
+          "start": 0.0,
+          "end": 0.853
+        },
+        {
+          "text": "can",
+          "start": 0.853,
+          "end": 1.036
+        },
+        {
+          "text": "look",
+          "start": 1.036,
+          "end": 1.28
+        },
+        {
+          "text": "generous",
+          "start": 1.28,
+          "end": 1.767
+        }
+      ]
+    },
+    {
+      "start": 1.767,
+      "end": 2.803,
+      "text": "WHILE HIDING A FEAR",
+      "words": [
+        {
+          "text": "while",
+          "start": 1.767,
+          "end": 2.072
+        },
+        {
+          "text": "hiding",
+          "start": 2.072,
+          "end": 2.438
+        },
+        {
+          "text": "a",
+          "start": 2.438,
+          "end": 2.559
+        },
+        {
+          "text": "fear",
+          "start": 2.559,
+          "end": 2.803
+        }
+      ]
+    },
+    {
+      "start": 2.803,
+      "end": 3.9,
+      "text": "OF DISAPPROVAL.",
+      "words": [
+        {
+          "text": "of",
+          "start": 2.803,
+          "end": 2.925
+        },
+        {
+          "text": "disapproval.",
+          "start": 2.925,
+          "end": 3.9
+        }
+      ]
+    },
+    {
+      "start": 3.9,
+      "end": 4.997,
+      "text": "YOU SAY YES, SWALLOW",
+      "words": [
+        {
+          "text": "You",
+          "start": 3.9,
+          "end": 4.083
+        },
+        {
+          "text": "say",
+          "start": 4.083,
+          "end": 4.266
+        },
+        {
+          "text": "yes,",
+          "start": 4.266,
+          "end": 4.571
+        },
+        {
+          "text": "swallow",
+          "start": 4.571,
+          "end": 4.997
+        }
+      ]
+    },
+    {
+      "start": 4.997,
+      "end": 6.216,
+      "text": "YOUR OPINION, AND HOPE",
+      "words": [
+        {
+          "text": "your",
+          "start": 4.997,
+          "end": 5.241
+        },
+        {
+          "text": "opinion,",
+          "start": 5.241,
+          "end": 5.789
+        },
+        {
+          "text": "and",
+          "start": 5.789,
+          "end": 5.972
+        },
+        {
+          "text": "hope",
+          "start": 5.972,
+          "end": 6.216
+        }
+      ]
+    },
+    {
+      "start": 6.216,
+      "end": 7.435,
+      "text": "NOBODY GETS UPSET.",
+      "words": [
+        {
+          "text": "nobody",
+          "start": 6.216,
+          "end": 6.582
+        },
+        {
+          "text": "gets",
+          "start": 6.582,
+          "end": 6.825
+        },
+        {
+          "text": "upset.",
+          "start": 6.825,
+          "end": 7.435
+        }
+      ]
+    },
+    {
+      "start": 7.435,
+      "end": 8.471,
+      "text": "BUT EVERY FORCED YES",
+      "words": [
+        {
+          "text": "But",
+          "start": 7.435,
+          "end": 7.618
+        },
+        {
+          "text": "every",
+          "start": 7.618,
+          "end": 7.922
+        },
+        {
+          "text": "forced",
+          "start": 7.922,
+          "end": 8.288
+        },
+        {
+          "text": "yes",
+          "start": 8.288,
+          "end": 8.471
+        }
+      ]
+    },
+    {
+      "start": 8.471,
+      "end": 9.446,
+      "text": "CAN BECOME A QUIET",
+      "words": [
+        {
+          "text": "can",
+          "start": 8.471,
+          "end": 8.653
+        },
+        {
+          "text": "become",
+          "start": 8.653,
+          "end": 9.019
+        },
+        {
+          "text": "a",
+          "start": 9.019,
+          "end": 9.141
+        },
+        {
+          "text": "quiet",
+          "start": 9.141,
+          "end": 9.446
+        }
+      ]
+    },
+    {
+      "start": 9.446,
+      "end": 10.482,
+      "text": "NO TO YOURSELF.",
+      "words": [
+        {
+          "text": "no",
+          "start": 9.446,
+          "end": 9.568
+        },
+        {
+          "text": "to",
+          "start": 9.568,
+          "end": 9.689
+        },
+        {
+          "text": "yourself.",
+          "start": 9.689,
+          "end": 10.482
+        }
+      ]
+    },
+    {
+      "start": 10.482,
+      "end": 11.518,
+      "text": "ARE YOU BEING KIND,",
+      "words": [
+        {
+          "text": "Are",
+          "start": 10.482,
+          "end": 10.665
+        },
+        {
+          "text": "you",
+          "start": 10.665,
+          "end": 10.847
+        },
+        {
+          "text": "being",
+          "start": 10.847,
+          "end": 11.152
+        },
+        {
+          "text": "kind,",
+          "start": 11.152,
+          "end": 11.518
+        }
+      ]
+    },
+    {
+      "start": 11.518,
+      "end": 12.31,
+      "text": "OR TRYING NOT TO",
+      "words": [
+        {
+          "text": "or",
+          "start": 11.518,
+          "end": 11.64
+        },
+        {
+          "text": "trying",
+          "start": 11.64,
+          "end": 12.005
+        },
+        {
+          "text": "not",
+          "start": 12.005,
+          "end": 12.188
+        },
+        {
+          "text": "to",
+          "start": 12.188,
+          "end": 12.31
+        }
+      ]
+    },
+    {
+      "start": 12.31,
+      "end": 13.224,
+      "text": "BE DISLIKED?",
+      "words": [
+        {
+          "text": "be",
+          "start": 12.31,
+          "end": 12.432
+        },
+        {
+          "text": "disliked?",
+          "start": 12.432,
+          "end": 13.224
+        }
+      ]
+    }
+  ]
+}
