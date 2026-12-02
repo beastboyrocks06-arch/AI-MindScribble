@@ -1,0 +1,217 @@
+[
+  {
+    "word": "When",
+    "start": 0,
+    "end": 0.239
+  },
+  {
+    "word": "many",
+    "start": 0.239,
+    "end": 0.478
+  },
+  {
+    "word": "people",
+    "start": 0.478,
+    "end": 0.837
+  },
+  {
+    "word": "witness",
+    "start": 0.837,
+    "end": 1.255
+  },
+  {
+    "word": "an",
+    "start": 1.255,
+    "end": 1.375
+  },
+  {
+    "word": "emergency,",
+    "start": 1.375,
+    "end": 2.033
+  },
+  {
+    "word": "each",
+    "start": 2.033,
+    "end": 2.272
+  },
+  {
+    "word": "person",
+    "start": 2.272,
+    "end": 2.63
+  },
+  {
+    "word": "may",
+    "start": 2.63,
+    "end": 2.81
+  },
+  {
+    "word": "assume",
+    "start": 2.81,
+    "end": 3.168
+  },
+  {
+    "word": "someone",
+    "start": 3.168,
+    "end": 3.587
+  },
+  {
+    "word": "else",
+    "start": 3.587,
+    "end": 3.826
+  },
+  {
+    "word": "will",
+    "start": 3.826,
+    "end": 4.065
+  },
+  {
+    "word": "act.",
+    "start": 4.065,
+    "end": 4.543
+  },
+  {
+    "word": "This",
+    "start": 4.543,
+    "end": 4.782
+  },
+  {
+    "word": "is",
+    "start": 4.782,
+    "end": 4.902
+  },
+  {
+    "word": "known",
+    "start": 4.902,
+    "end": 5.201
+  },
+  {
+    "word": "as",
+    "start": 5.201,
+    "end": 5.32
+  },
+  {
+    "word": "the",
+    "start": 5.32,
+    "end": 5.5
+  },
+  {
+    "word": "bystander",
+    "start": 5.5,
+    "end": 6.038
+  },
+  {
+    "word": "effect.",
+    "start": 6.038,
+    "end": 6.695
+  },
+  {
+    "word": "A",
+    "start": 6.695,
+    "end": 6.815
+  },
+  {
+    "word": "crowd",
+    "start": 6.815,
+    "end": 7.114
+  },
+  {
+    "word": "doesn't",
+    "start": 7.114,
+    "end": 7.472
+  },
+  {
+    "word": "guarantee",
+    "start": 7.472,
+    "end": 8.01
+  },
+  {
+    "word": "help.",
+    "start": 8.01,
+    "end": 8.549
+  },
+  {
+    "word": "If",
+    "start": 8.549,
+    "end": 8.668
+  },
+  {
+    "word": "you",
+    "start": 8.668,
+    "end": 8.847
+  },
+  {
+    "word": "see",
+    "start": 8.847,
+    "end": 9.027
+  },
+  {
+    "word": "someone",
+    "start": 9.027,
+    "end": 9.445
+  },
+  {
+    "word": "in",
+    "start": 9.445,
+    "end": 9.565
+  },
+  {
+    "word": "danger,",
+    "start": 9.565,
+    "end": 10.043
+  },
+  {
+    "word": "choose",
+    "start": 10.043,
+    "end": 10.402
+  },
+  {
+    "word": "a",
+    "start": 10.402,
+    "end": 10.521
+  },
+  {
+    "word": "person",
+    "start": 10.521,
+    "end": 10.88
+  },
+  {
+    "word": "directly",
+    "start": 10.88,
+    "end": 11.358
+  },
+  {
+    "word": "and",
+    "start": 11.358,
+    "end": 11.538
+  },
+  {
+    "word": "ask",
+    "start": 11.538,
+    "end": 11.717
+  },
+  {
+    "word": "them",
+    "start": 11.717,
+    "end": 11.956
+  },
+  {
+    "word": "to",
+    "start": 11.956,
+    "end": 12.076
+  },
+  {
+    "word": "call",
+    "start": 12.076,
+    "end": 12.315
+  },
+  {
+    "word": "for",
+    "start": 12.315,
+    "end": 12.494
+  },
+  {
+    "word": "help.",
+    "start": 12.494,
+    "end": 13.032
+  }
+]
