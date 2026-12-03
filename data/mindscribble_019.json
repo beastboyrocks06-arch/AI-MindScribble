@@ -14,29 +14,29 @@
       "scene_id": 1,
       "narration": "A good opportunity can bring pressure, uncertainty, and fear of failure.",
       "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: Why You Sometimes Sabotage Good Opportunities. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
       "narration": "Sometimes people delay, overthink, or find reasons not to try.",
       "image_prompt": "Cinematic vertical 9:16 visual illustrating fear of failure. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "That isn't always self-sabotage, but it can be a pattern worth noticing.",
       "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
       "narration": "What would you attempt if perfection wasn't required?",
       "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: Why You Sometimes Sabotage Good Opportunities. Strong visual metaphor, atmospheric composition, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false
 }
