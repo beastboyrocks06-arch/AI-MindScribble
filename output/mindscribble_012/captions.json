@@ -1,0 +1,334 @@
+{
+  "video_id": "mindscribble_012",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 13,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.939,
+      "text": "BEING BUSY CAN FEEL",
+      "words": [
+        {
+          "text": "Being",
+          "start": 0.0,
+          "end": 0.293
+        },
+        {
+          "text": "busy",
+          "start": 0.293,
+          "end": 0.528
+        },
+        {
+          "text": "can",
+          "start": 0.528,
+          "end": 0.704
+        },
+        {
+          "text": "feel",
+          "start": 0.704,
+          "end": 0.939
+        }
+      ]
+    },
+    {
+      "start": 0.939,
+      "end": 2.464,
+      "text": "PRODUCTIVE BECAUSE EVERY TASK",
+      "words": [
+        {
+          "text": "productive",
+          "start": 0.939,
+          "end": 1.525
+        },
+        {
+          "text": "because",
+          "start": 1.525,
+          "end": 1.936
+        },
+        {
+          "text": "every",
+          "start": 1.936,
+          "end": 2.229
+        },
+        {
+          "text": "task",
+          "start": 2.229,
+          "end": 2.464
+        }
+      ]
+    },
+    {
+      "start": 2.464,
+      "end": 3.579,
+      "text": "GIVES YOU SOMETHING TO",
+      "words": [
+        {
+          "text": "gives",
+          "start": 2.464,
+          "end": 2.757
+        },
+        {
+          "text": "you",
+          "start": 2.757,
+          "end": 2.933
+        },
+        {
+          "text": "something",
+          "start": 2.933,
+          "end": 3.461
+        },
+        {
+          "text": "to",
+          "start": 3.461,
+          "end": 3.579
+        }
+      ]
+    },
+    {
+      "start": 3.579,
+      "end": 3.989,
+      "text": "DO.",
+      "words": [
+        {
+          "text": "do.",
+          "start": 3.579,
+          "end": 3.989
+        }
+      ]
+    },
+    {
+      "start": 3.989,
+      "end": 5.28,
+      "text": "BUT ACTIVITY AND PROGRESS",
+      "words": [
+        {
+          "text": "But",
+          "start": 3.989,
+          "end": 4.165
+        },
+        {
+          "text": "activity",
+          "start": 4.165,
+          "end": 4.635
+        },
+        {
+          "text": "and",
+          "start": 4.635,
+          "end": 4.811
+        },
+        {
+          "text": "progress",
+          "start": 4.811,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "start": 5.28,
+      "end": 6.571,
+      "text": "AREN'T THE SAME THING.",
+      "words": [
+        {
+          "text": "aren't",
+          "start": 5.28,
+          "end": 5.573
+        },
+        {
+          "text": "the",
+          "start": 5.573,
+          "end": 5.749
+        },
+        {
+          "text": "same",
+          "start": 5.749,
+          "end": 5.984
+        },
+        {
+          "text": "thing.",
+          "start": 5.984,
+          "end": 6.571
+        }
+      ]
+    },
+    {
+      "start": 6.571,
+      "end": 7.275,
+      "text": "YOU CAN FILL AN",
+      "words": [
+        {
+          "text": "You",
+          "start": 6.571,
+          "end": 6.747
+        },
+        {
+          "text": "can",
+          "start": 6.747,
+          "end": 6.923
+        },
+        {
+          "text": "fill",
+          "start": 6.923,
+          "end": 7.157
+        },
+        {
+          "text": "an",
+          "start": 7.157,
+          "end": 7.275
+        }
+      ]
+    },
+    {
+      "start": 7.275,
+      "end": 8.272,
+      "text": "ENTIRE DAY AND AVOID",
+      "words": [
+        {
+          "text": "entire",
+          "start": 7.275,
+          "end": 7.627
+        },
+        {
+          "text": "day",
+          "start": 7.627,
+          "end": 7.803
+        },
+        {
+          "text": "and",
+          "start": 7.803,
+          "end": 7.979
+        },
+        {
+          "text": "avoid",
+          "start": 7.979,
+          "end": 8.272
+        }
+      ]
+    },
+    {
+      "start": 8.272,
+      "end": 9.328,
+      "text": "THE ONE DECISION THAT",
+      "words": [
+        {
+          "text": "the",
+          "start": 8.272,
+          "end": 8.448
+        },
+        {
+          "text": "one",
+          "start": 8.448,
+          "end": 8.624
+        },
+        {
+          "text": "decision",
+          "start": 8.624,
+          "end": 9.093
+        },
+        {
+          "text": "that",
+          "start": 9.093,
+          "end": 9.328
+        }
+      ]
+    },
+    {
+      "start": 9.328,
+      "end": 10.032,
+      "text": "MATTERS.",
+      "words": [
+        {
+          "text": "matters.",
+          "start": 9.328,
+          "end": 10.032
+        }
+      ]
+    },
+    {
+      "start": 10.032,
+      "end": 10.912,
+      "text": "WHAT ARE YOU DOING",
+      "words": [
+        {
+          "text": "What",
+          "start": 10.032,
+          "end": 10.267
+        },
+        {
+          "text": "are",
+          "start": 10.267,
+          "end": 10.443
+        },
+        {
+          "text": "you",
+          "start": 10.443,
+          "end": 10.619
+        },
+        {
+          "text": "doing",
+          "start": 10.619,
+          "end": 10.912
+        }
+      ]
+    },
+    {
+      "start": 10.912,
+      "end": 11.851,
+      "text": "A LOT, INSTEAD OF",
+      "words": [
+        {
+          "text": "a",
+          "start": 10.912,
+          "end": 11.029
+        },
+        {
+          "text": "lot,",
+          "start": 11.029,
+          "end": 11.323
+        },
+        {
+          "text": "instead",
+          "start": 11.323,
+          "end": 11.733
+        },
+        {
+          "text": "of",
+          "start": 11.733,
+          "end": 11.851
+        }
+      ]
+    },
+    {
+      "start": 11.851,
+      "end": 12.672,
+      "text": "DOING WELL?",
+      "words": [
+        {
+          "text": "doing",
+          "start": 11.851,
+          "end": 12.144
+        },
+        {
+          "text": "well?",
+          "start": 12.144,
+          "end": 12.672
+        }
+      ]
+    }
+  ]
+}

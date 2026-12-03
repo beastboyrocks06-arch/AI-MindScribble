@@ -1,0 +1,317 @@
+{
+  "video_id": "mindscribble_011",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 12,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.968,
+      "text": "YOUR BRAIN CAN REPLAY",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.215
+        },
+        {
+          "text": "brain",
+          "start": 0.215,
+          "end": 0.484
+        },
+        {
+          "text": "can",
+          "start": 0.484,
+          "end": 0.646
+        },
+        {
+          "text": "replay",
+          "start": 0.646,
+          "end": 0.968
+        }
+      ]
+    },
+    {
+      "start": 0.968,
+      "end": 2.044,
+      "text": "AN AWKWARD MOMENT YEARS",
+      "words": [
+        {
+          "text": "an",
+          "start": 0.968,
+          "end": 1.076
+        },
+        {
+          "text": "awkward",
+          "start": 1.076,
+          "end": 1.453
+        },
+        {
+          "text": "moment",
+          "start": 1.453,
+          "end": 1.775
+        },
+        {
+          "text": "years",
+          "start": 1.775,
+          "end": 2.044
+        }
+      ]
+    },
+    {
+      "start": 2.044,
+      "end": 3.12,
+      "text": "AFTER EVERYONE ELSE HAS",
+      "words": [
+        {
+          "text": "after",
+          "start": 2.044,
+          "end": 2.313
+        },
+        {
+          "text": "everyone",
+          "start": 2.313,
+          "end": 2.744
+        },
+        {
+          "text": "else",
+          "start": 2.744,
+          "end": 2.959
+        },
+        {
+          "text": "has",
+          "start": 2.959,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "start": 3.12,
+      "end": 3.981,
+      "text": "FORGOTTEN IT.",
+      "words": [
+        {
+          "text": "forgotten",
+          "start": 3.12,
+          "end": 3.605
+        },
+        {
+          "text": "it.",
+          "start": 3.605,
+          "end": 3.981
+        }
+      ]
+    },
+    {
+      "start": 3.981,
+      "end": 4.896,
+      "text": "THAT DOESN'T MEAN THE",
+      "words": [
+        {
+          "text": "That",
+          "start": 3.981,
+          "end": 4.196
+        },
+        {
+          "text": "doesn't",
+          "start": 4.196,
+          "end": 4.519
+        },
+        {
+          "text": "mean",
+          "start": 4.519,
+          "end": 4.734
+        },
+        {
+          "text": "the",
+          "start": 4.734,
+          "end": 4.896
+        }
+      ]
+    },
+    {
+      "start": 4.896,
+      "end": 5.972,
+      "text": "MOMENT WAS IMPORTANT TO",
+      "words": [
+        {
+          "text": "moment",
+          "start": 4.896,
+          "end": 5.219
+        },
+        {
+          "text": "was",
+          "start": 5.219,
+          "end": 5.38
+        },
+        {
+          "text": "important",
+          "start": 5.38,
+          "end": 5.864
+        },
+        {
+          "text": "to",
+          "start": 5.864,
+          "end": 5.972
+        }
+      ]
+    },
+    {
+      "start": 5.972,
+      "end": 6.456,
+      "text": "THEM.",
+      "words": [
+        {
+          "text": "them.",
+          "start": 5.972,
+          "end": 6.456
+        }
+      ]
+    },
+    {
+      "start": 6.456,
+      "end": 7.317,
+      "text": "IT MAY SIMPLY STILL",
+      "words": [
+        {
+          "text": "It",
+          "start": 6.456,
+          "end": 6.564
+        },
+        {
+          "text": "may",
+          "start": 6.564,
+          "end": 6.725
+        },
+        {
+          "text": "simply",
+          "start": 6.725,
+          "end": 7.048
+        },
+        {
+          "text": "still",
+          "start": 7.048,
+          "end": 7.317
+        }
+      ]
+    },
+    {
+      "start": 7.317,
+      "end": 8.554,
+      "text": "FEEL IMPORTANT TO YOU.",
+      "words": [
+        {
+          "text": "feel",
+          "start": 7.317,
+          "end": 7.532
+        },
+        {
+          "text": "important",
+          "start": 7.532,
+          "end": 8.016
+        },
+        {
+          "text": "to",
+          "start": 8.016,
+          "end": 8.124
+        },
+        {
+          "text": "you.",
+          "start": 8.124,
+          "end": 8.554
+        }
+      ]
+    },
+    {
+      "start": 8.554,
+      "end": 9.469,
+      "text": "WHAT IF THE AUDIENCE",
+      "words": [
+        {
+          "text": "What",
+          "start": 8.554,
+          "end": 8.77
+        },
+        {
+          "text": "if",
+          "start": 8.77,
+          "end": 8.877
+        },
+        {
+          "text": "the",
+          "start": 8.877,
+          "end": 9.039
+        },
+        {
+          "text": "audience",
+          "start": 9.039,
+          "end": 9.469
+        }
+      ]
+    },
+    {
+      "start": 9.469,
+      "end": 10.276,
+      "text": "YOU FEAR ISN'T EVEN",
+      "words": [
+        {
+          "text": "you",
+          "start": 9.469,
+          "end": 9.63
+        },
+        {
+          "text": "fear",
+          "start": 9.63,
+          "end": 9.846
+        },
+        {
+          "text": "isn't",
+          "start": 9.846,
+          "end": 10.061
+        },
+        {
+          "text": "even",
+          "start": 10.061,
+          "end": 10.276
+        }
+      ]
+    },
+    {
+      "start": 10.276,
+      "end": 11.352,
+      "text": "THINKING ABOUT IT?",
+      "words": [
+        {
+          "text": "thinking",
+          "start": 10.276,
+          "end": 10.706
+        },
+        {
+          "text": "about",
+          "start": 10.706,
+          "end": 10.975
+        },
+        {
+          "text": "it?",
+          "start": 10.975,
+          "end": 11.352
+        }
+      ]
+    }
+  ]
+}
