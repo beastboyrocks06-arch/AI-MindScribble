@@ -1,0 +1,312 @@
+{
+  "video_id": "mindscribble_016",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 12,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.904,
+      "text": "YOU CAN DECIDE WHAT",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.169
+        },
+        {
+          "text": "can",
+          "start": 0.169,
+          "end": 0.339
+        },
+        {
+          "text": "decide",
+          "start": 0.339,
+          "end": 0.678
+        },
+        {
+          "text": "what",
+          "start": 0.678,
+          "end": 0.904
+        }
+      ]
+    },
+    {
+      "start": 0.904,
+      "end": 1.751,
+      "text": "SOMEONE IS LIKE IN",
+      "words": [
+        {
+          "text": "someone",
+          "start": 0.904,
+          "end": 1.299
+        },
+        {
+          "text": "is",
+          "start": 1.299,
+          "end": 1.412
+        },
+        {
+          "text": "like",
+          "start": 1.412,
+          "end": 1.638
+        },
+        {
+          "text": "in",
+          "start": 1.638,
+          "end": 1.751
+        }
+      ]
+    },
+    {
+      "start": 1.751,
+      "end": 3.107,
+      "text": "SECONDS, THEN SPEND MONTHS",
+      "words": [
+        {
+          "text": "seconds,",
+          "start": 1.751,
+          "end": 2.26
+        },
+        {
+          "text": "then",
+          "start": 2.26,
+          "end": 2.485
+        },
+        {
+          "text": "spend",
+          "start": 2.485,
+          "end": 2.768
+        },
+        {
+          "text": "months",
+          "start": 2.768,
+          "end": 3.107
+        }
+      ]
+    },
+    {
+      "start": 3.107,
+      "end": 4.971,
+      "text": "DEFENDING THAT FIRST IMPRESSION.",
+      "words": [
+        {
+          "text": "defending",
+          "start": 3.107,
+          "end": 3.615
+        },
+        {
+          "text": "that",
+          "start": 3.615,
+          "end": 3.841
+        },
+        {
+          "text": "first",
+          "start": 3.841,
+          "end": 4.124
+        },
+        {
+          "text": "impression.",
+          "start": 4.124,
+          "end": 4.971
+        }
+      ]
+    },
+    {
+      "start": 4.971,
+      "end": 6.27,
+      "text": "THAT'S CONFIRMATION BIAS:",
+      "words": [
+        {
+          "text": "That's",
+          "start": 4.971,
+          "end": 5.253
+        },
+        {
+          "text": "confirmation",
+          "start": 5.253,
+          "end": 5.931
+        },
+        {
+          "text": "bias:",
+          "start": 5.931,
+          "end": 6.27
+        }
+      ]
+    },
+    {
+      "start": 6.27,
+      "end": 7.852,
+      "text": "NOTICING EVIDENCE THAT SUPPORTS",
+      "words": [
+        {
+          "text": "noticing",
+          "start": 6.27,
+          "end": 6.722
+        },
+        {
+          "text": "evidence",
+          "start": 6.722,
+          "end": 7.174
+        },
+        {
+          "text": "that",
+          "start": 7.174,
+          "end": 7.4
+        },
+        {
+          "text": "supports",
+          "start": 7.4,
+          "end": 7.852
+        }
+      ]
+    },
+    {
+      "start": 7.852,
+      "end": 9.32,
+      "text": "WHAT YOU ALREADY BELIEVE.",
+      "words": [
+        {
+          "text": "what",
+          "start": 7.852,
+          "end": 8.078
+        },
+        {
+          "text": "you",
+          "start": 8.078,
+          "end": 8.247
+        },
+        {
+          "text": "already",
+          "start": 8.247,
+          "end": 8.643
+        },
+        {
+          "text": "believe.",
+          "start": 8.643,
+          "end": 9.32
+        }
+      ]
+    },
+    {
+      "start": 9.32,
+      "end": 10.224,
+      "text": "TRY LOOKING FOR ONE",
+      "words": [
+        {
+          "text": "Try",
+          "start": 9.32,
+          "end": 9.49
+        },
+        {
+          "text": "looking",
+          "start": 9.49,
+          "end": 9.885
+        },
+        {
+          "text": "for",
+          "start": 9.885,
+          "end": 10.055
+        },
+        {
+          "text": "one",
+          "start": 10.055,
+          "end": 10.224
+        }
+      ]
+    },
+    {
+      "start": 10.224,
+      "end": 11.58,
+      "text": "DETAIL THAT CHALLENGES YOUR",
+      "words": [
+        {
+          "text": "detail",
+          "start": 10.224,
+          "end": 10.563
+        },
+        {
+          "text": "that",
+          "start": 10.563,
+          "end": 10.789
+        },
+        {
+          "text": "challenges",
+          "start": 10.789,
+          "end": 11.354
+        },
+        {
+          "text": "your",
+          "start": 11.354,
+          "end": 11.58
+        }
+      ]
+    },
+    {
+      "start": 11.58,
+      "end": 12.427,
+      "text": "ASSUMPTION.",
+      "words": [
+        {
+          "text": "assumption.",
+          "start": 11.58,
+          "end": 12.427
+        }
+      ]
+    },
+    {
+      "start": 12.427,
+      "end": 13.218,
+      "text": "WHAT MIGHT YOU BE",
+      "words": [
+        {
+          "text": "What",
+          "start": 12.427,
+          "end": 12.653
+        },
+        {
+          "text": "might",
+          "start": 12.653,
+          "end": 12.936
+        },
+        {
+          "text": "you",
+          "start": 12.936,
+          "end": 13.105
+        },
+        {
+          "text": "be",
+          "start": 13.105,
+          "end": 13.218
+        }
+      ]
+    },
+    {
+      "start": 13.218,
+      "end": 13.896,
+      "text": "MISSING?",
+      "words": [
+        {
+          "text": "missing?",
+          "start": 13.218,
+          "end": 13.896
+        }
+      ]
+    }
+  ]
+}

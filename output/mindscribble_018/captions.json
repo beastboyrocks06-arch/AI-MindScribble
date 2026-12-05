@@ -1,0 +1,295 @@
+{
+  "video_id": "mindscribble_018",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 11,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.473,
+      "text": "PEOPLE WITH LIMITED KNOWLEDGE",
+      "words": [
+        {
+          "text": "People",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "text": "with",
+          "start": 0.34,
+          "end": 0.567
+        },
+        {
+          "text": "limited",
+          "start": 0.567,
+          "end": 0.963
+        },
+        {
+          "text": "knowledge",
+          "start": 0.963,
+          "end": 1.473
+        }
+      ]
+    },
+    {
+      "start": 1.473,
+      "end": 3.06,
+      "text": "CAN SOMETIMES OVERESTIMATE WHAT",
+      "words": [
+        {
+          "text": "can",
+          "start": 1.473,
+          "end": 1.643
+        },
+        {
+          "text": "sometimes",
+          "start": 1.643,
+          "end": 2.153
+        },
+        {
+          "text": "overestimate",
+          "start": 2.153,
+          "end": 2.833
+        },
+        {
+          "text": "what",
+          "start": 2.833,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "start": 3.06,
+      "end": 4.306,
+      "text": "THEY KNOW, WHILE EXPERTS",
+      "words": [
+        {
+          "text": "they",
+          "start": 3.06,
+          "end": 3.286
+        },
+        {
+          "text": "know,",
+          "start": 3.286,
+          "end": 3.626
+        },
+        {
+          "text": "while",
+          "start": 3.626,
+          "end": 3.91
+        },
+        {
+          "text": "experts",
+          "start": 3.91,
+          "end": 4.306
+        }
+      ]
+    },
+    {
+      "start": 4.306,
+      "end": 5.043,
+      "text": "MAY SEE HOW MUCH",
+      "words": [
+        {
+          "text": "may",
+          "start": 4.306,
+          "end": 4.476
+        },
+        {
+          "text": "see",
+          "start": 4.476,
+          "end": 4.646
+        },
+        {
+          "text": "how",
+          "start": 4.646,
+          "end": 4.816
+        },
+        {
+          "text": "much",
+          "start": 4.816,
+          "end": 5.043
+        }
+      ]
+    },
+    {
+      "start": 5.043,
+      "end": 6.233,
+      "text": "REMAINS UNCERTAIN.",
+      "words": [
+        {
+          "text": "remains",
+          "start": 5.043,
+          "end": 5.439
+        },
+        {
+          "text": "uncertain.",
+          "start": 5.439,
+          "end": 6.233
+        }
+      ]
+    },
+    {
+      "start": 6.233,
+      "end": 7.083,
+      "text": "THIS IDEA IS OFTEN",
+      "words": [
+        {
+          "text": "This",
+          "start": 6.233,
+          "end": 6.459
+        },
+        {
+          "text": "idea",
+          "start": 6.459,
+          "end": 6.686
+        },
+        {
+          "text": "is",
+          "start": 6.686,
+          "end": 6.799
+        },
+        {
+          "text": "often",
+          "start": 6.799,
+          "end": 7.083
+        }
+      ]
+    },
+    {
+      "start": 7.083,
+      "end": 8.952,
+      "text": "CALLED THE DUNNING-KRUGER EFFECT.",
+      "words": [
+        {
+          "text": "called",
+          "start": 7.083,
+          "end": 7.423
+        },
+        {
+          "text": "the",
+          "start": 7.423,
+          "end": 7.593
+        },
+        {
+          "text": "Dunning-Kruger",
+          "start": 7.593,
+          "end": 8.329
+        },
+        {
+          "text": "effect.",
+          "start": 8.329,
+          "end": 8.952
+        }
+      ]
+    },
+    {
+      "start": 8.952,
+      "end": 10.142,
+      "text": "THE USEFUL QUESTION ISN'T",
+      "words": [
+        {
+          "text": "The",
+          "start": 8.952,
+          "end": 9.122
+        },
+        {
+          "text": "useful",
+          "start": 9.122,
+          "end": 9.462
+        },
+        {
+          "text": "question",
+          "start": 9.462,
+          "end": 9.916
+        },
+        {
+          "text": "isn't",
+          "start": 9.916,
+          "end": 10.142
+        }
+      ]
+    },
+    {
+      "start": 10.142,
+      "end": 11.276,
+      "text": "WHO LOOKS FOOLISH.",
+      "words": [
+        {
+          "text": "who",
+          "start": 10.142,
+          "end": 10.312
+        },
+        {
+          "text": "looks",
+          "start": 10.312,
+          "end": 10.596
+        },
+        {
+          "text": "foolish.",
+          "start": 10.596,
+          "end": 11.276
+        }
+      ]
+    },
+    {
+      "start": 11.276,
+      "end": 12.012,
+      "text": "IT'S WHAT ARE YOU",
+      "words": [
+        {
+          "text": "It's",
+          "start": 11.276,
+          "end": 11.445
+        },
+        {
+          "text": "what",
+          "start": 11.445,
+          "end": 11.672
+        },
+        {
+          "text": "are",
+          "start": 11.672,
+          "end": 11.842
+        },
+        {
+          "text": "you",
+          "start": 11.842,
+          "end": 12.012
+        }
+      ]
+    },
+    {
+      "start": 12.012,
+      "end": 13.032,
+      "text": "STILL LEARNING?",
+      "words": [
+        {
+          "text": "still",
+          "start": 12.012,
+          "end": 12.295
+        },
+        {
+          "text": "learning?",
+          "start": 12.295,
+          "end": 13.032
+        }
+      ]
+    }
+  ]
+}
