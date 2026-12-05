@@ -1,0 +1,48 @@
+{
+  "video_id": "mindscribble_055",
+  "title": "Why You Copy People Without Realizing It",
+  "description": "Why You Copy People Without Realizing It | The psychology of the chameleon effect in under 30 seconds. #MindScribble #Psychology #ChameleonEffect #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Right now, you might be copying someone without knowing it.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: two friends at a cafe table, mirrored perfectly in posture and gesture, the window reflecting a third copy. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It's the chameleon effect. Researchers found people unconsciously mimic the posture, gestures and habits of those around them.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a chameleon's eye in macro, its colours shifting to match a person's jacket in the background. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "And when someone mirrors you, you tend to like them more.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: two people in warm light facing each other, their silhouettes folding into a single shape. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Humans are wired to blend in. It's how trust starts.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a flock of birds in sky shifting as one shape, a single bird flying slightly apart. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Whose habits have you quietly picked up?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person's shadow on a wall performing a different gesture than the person. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

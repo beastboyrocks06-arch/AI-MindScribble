@@ -1,0 +1,48 @@
+{
+  "video_id": "mindscribble_033",
+  "title": "Why Beginners Feel Like Experts",
+  "description": "Why Beginners Feel Like Experts | The psychology of the Dunning-Kruger effect in under 30 seconds. #MindScribble #Psychology #DunningKruger #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "The first week you learn something, you feel like a genius.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a young man proudly standing on a small hill of books with arms raised, golden sky behind him. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Researchers found that people with low skill often overestimate their ability.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a novice chess player whose shadow on the wall behind him is a towering giant, his opponent's shadow small and quiet. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "They don't know enough yet to see what they're missing.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person peering through a tiny keyhole at a slice of mountain, believing it's the whole world. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "As you learn more, you see how much you don't know. That humility is progress.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a lone hiker in a misty valley looking up as a far taller mountain emerges from the clouds. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Which skill are you overconfident about right now?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a mirror in an empty room reflecting a much larger silhouette than the person standing before it. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

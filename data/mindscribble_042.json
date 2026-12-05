@@ -1,0 +1,48 @@
+{
+  "video_id": "mindscribble_042",
+  "title": "Why Songs From Your Teens Hit So Hard",
+  "description": "Why Songs From Your Teens Hit So Hard | The psychology of the reminiscence bump in under 30 seconds. #MindScribble #Psychology #Nostalgia #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Why does one old song take you straight back to being sixteen?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a young woman in a car at night, city lights streaking past the window, a faint ghost of her younger self in the reflection. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Psychologists call it the reminiscence bump. We remember our teens and early twenties more vividly than any other time.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a hill made of glowing instant photographs rising like a mountain under a twilight sky. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Those years are full of firsts, and your brain tags firsts as important.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a nostalgic montage of a hand holding a first set of car keys, a silhouette of a first love at a doorway, polaroid warmth. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Music is the key that unlocks the whole room.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: an old cassette player with warm light spilling out, a dark room of memories slowly opening around it. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "What's the song that still pulls you back?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: worn headphones resting on a bedroom windowsill at golden hour. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

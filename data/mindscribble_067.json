@@ -1,0 +1,48 @@
+{
+  "video_id": "mindscribble_067",
+  "title": "Why Time Vanishes When You Love What You're Doing",
+  "description": "Why Time Vanishes When You Love What You're Doing | The psychology of the flow state in under 30 seconds. #MindScribble #Psychology #FlowState #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Hours disappear when you're lost in something you love.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person drawing at a desk by a window, the sun moving across the sky in a long-exposure time-lapse around them. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Psychologist Mihaly Csikszentmihalyi called it flow: total absorption, when the challenge matches your skill.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a musician playing a cello in a dim hall, golden light swirling around the instrument like a ribbon. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Too easy and you get bored. Too hard and you get anxious. Flow lives in between.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a tightrope stretched between two cliffs, perfectly balanced at sunset. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "People in flow report feeling happier, even more so than during leisure time.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a surfer riding a glowing wave at golden hour, an expression of pure joy. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "When did you last lose track of time?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: an empty chair beside a desk, a watch lying abandoned on the table in soft light. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

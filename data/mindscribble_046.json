@@ -1,0 +1,48 @@
+{
+  "video_id": "mindscribble_046",
+  "title": "Why You Procrastinate Even When You Care",
+  "description": "Why You Procrastinate Even When You Care | The psychology of the procrastination psychology in under 30 seconds. #MindScribble #Psychology #Procrastination #Shorts",
+  "category": "psychology",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "You're not lazy. You're avoiding a feeling.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person at a desk with a laptop, a dark emotional cloud looming over their shoulder as they stare at their phone. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Psychologists say procrastination is an emotion problem: we avoid tasks that make us feel anxious, bored or insecure.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person hiding under a blanket fort in a quiet library, a laptop glowing outside it. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Your brain trades long-term goals for short-term relief.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person reaching toward a bright, tempting phone glow while a distant mountain peak stands neglected behind them. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Start with two minutes. Once the dread breaks, the work gets easier.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a hand opening a laptop at dawn, warm light spilling out as a heavy dark cloud thins. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "What are you avoiding right now?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a closed door with a sliver of light underneath, a person kneeling in silhouette before it. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false
+}

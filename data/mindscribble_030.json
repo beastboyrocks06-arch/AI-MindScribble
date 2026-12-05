@@ -1,7 +1,7 @@
 {
   "video_id": "mindscribble_030",
-  "title": "You Can Set Boundaries Without Becoming Cold",
-  "description": "You Can Set Boundaries Without Becoming Cold | A short MindScribble insight into psychology and human behaviour. #MindScribble #Psychology #HumanBehavior #Shorts",
+  "title": "Why Asking For Favours Makes People Like You More",
+  "description": "Why Asking For Favours Makes People Like You More | The psychology of the Benjamin Franklin effect in under 30 seconds. #MindScribble #Psychology #BenjaminFranklinEffect #Shorts",
   "category": "psychology",
   "aspect_ratio": "9:16",
   "voice": {
@@ -12,26 +12,32 @@
   "scenes": [
     {
       "scene_id": 1,
-      "narration": "A boundary isn't a punishment.",
-      "image_prompt": "Cinematic vertical 9:16 psychology visual for the opening hook: You Can Set Boundaries Without Becoming Cold. Moody editorial photography, symbolic human subject, high contrast, no text, no letters, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "narration": "Want someone to like you? Ask them for a favour.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: two hands passing an old leather book across a candlelit desk, warm amber light, intimate close-up. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
       "image_generated": false
     },
     {
       "scene_id": 2,
-      "narration": "It's a clear statement about what you will accept and what you will do if a limit is crossed.",
-      "image_prompt": "Cinematic vertical 9:16 visual illustrating boundaries. A relatable human situation, expressive body language, dramatic but realistic lighting, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "narration": "Benjamin Franklin won over a hostile rival by borrowing a rare book from him. They became lifelong friends.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: an eighteenth-century study with a stern gentleman in a powdered wig handing over a book, his face visibly softening. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
       "image_generated": false
     },
     {
       "scene_id": 3,
-      "narration": "You can be compassionate without saying yes to everything.",
-      "image_prompt": "Cinematic vertical 9:16 conceptual image representing the psychological mechanism in this narration. Surreal symbolic details, premium documentary style, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "narration": "It's cognitive dissonance. If I helped you, my brain decides I must like you.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a surreal glass head containing two tiny glowing brass scales, one holding a gift, the other holding a heart. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
       "image_generated": false
     },
     {
       "scene_id": 4,
-      "narration": "What is one boundary you wish you'd set sooner?",
-      "image_prompt": "Cinematic vertical 9:16 closing image that leaves a thought-provoking feeling about: You Can Set Boundaries Without Becoming Cold. Strong visual metaphor, atmospheric composition, no text, no watermark. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "narration": "Behaviour changes belief, not the other way around.",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person looking at their reflection in a window, the reflection smiling warmly while the person looks quietly surprised. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Who could you ask for a small favour today?",
+      "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: an open hand reaching from the foreground toward a distant silhouette across a sunlit street. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
       "image_generated": false
     }
   ],
