@@ -14,35 +14,35 @@
       "scene_id": 1,
       "narration": "You think everyone noticed. They didn't.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a lone person on a crowded subway platform under a harsh beam of spotlight, everyone else in soft blur looking at their phones. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
       "narration": "In a famous study, students wore an embarrassing shirt into a room. They guessed about half would notice. Only about a quarter did.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a college student in a ridiculous oversized shirt standing at a lecture hall door, rows of classmates absorbed in their notebooks. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "It's called the spotlight effect. You're the main character in your head, but just a background extra in everyone else's.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a film set seen from above, a camera pointed at one person while everyone else stands as faded, out-of-focus background extras. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
       "narration": "Everyone is too busy worrying about their own spotlight.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a crowded street at dusk, every pedestrian carrying their own tiny spotlight pointed back at themselves. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
       "narration": "What would you try if you knew nobody was watching?",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person stepping onto an empty theatre stage, the audience seats dissolving into drifting fog. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false
 }
