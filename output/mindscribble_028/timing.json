@@ -1,0 +1,327 @@
+[
+  {
+    "word": "Your",
+    "start": 0,
+    "end": 0.228
+  },
+  {
+    "word": "brain",
+    "start": 0.228,
+    "end": 0.513
+  },
+  {
+    "word": "is",
+    "start": 0.513,
+    "end": 0.627
+  },
+  {
+    "word": "secretly",
+    "start": 0.627,
+    "end": 1.082
+  },
+  {
+    "word": "running",
+    "start": 1.082,
+    "end": 1.481
+  },
+  {
+    "word": "tasks",
+    "start": 1.481,
+    "end": 1.766
+  },
+  {
+    "word": "you",
+    "start": 1.766,
+    "end": 1.937
+  },
+  {
+    "word": "forgot",
+    "start": 1.937,
+    "end": 2.278
+  },
+  {
+    "word": "you",
+    "start": 2.278,
+    "end": 2.449
+  },
+  {
+    "word": "started.",
+    "start": 2.449,
+    "end": 3.133
+  },
+  {
+    "word": "Psychologists",
+    "start": 3.133,
+    "end": 3.873
+  },
+  {
+    "word": "call",
+    "start": 3.873,
+    "end": 4.101
+  },
+  {
+    "word": "it",
+    "start": 4.101,
+    "end": 4.215
+  },
+  {
+    "word": "the",
+    "start": 4.215,
+    "end": 4.386
+  },
+  {
+    "word": "Zeigarnik",
+    "start": 4.386,
+    "end": 4.898
+  },
+  {
+    "word": "effect:",
+    "start": 4.898,
+    "end": 5.354
+  },
+  {
+    "word": "unfinished",
+    "start": 5.354,
+    "end": 5.924
+  },
+  {
+    "word": "tasks",
+    "start": 5.924,
+    "end": 6.209
+  },
+  {
+    "word": "stay",
+    "start": 6.209,
+    "end": 6.436
+  },
+  {
+    "word": "active",
+    "start": 6.436,
+    "end": 6.778
+  },
+  {
+    "word": "in",
+    "start": 6.778,
+    "end": 6.892
+  },
+  {
+    "word": "memory,",
+    "start": 6.892,
+    "end": 7.348
+  },
+  {
+    "word": "while",
+    "start": 7.348,
+    "end": 7.633
+  },
+  {
+    "word": "finished",
+    "start": 7.633,
+    "end": 8.088
+  },
+  {
+    "word": "ones",
+    "start": 8.088,
+    "end": 8.316
+  },
+  {
+    "word": "fade",
+    "start": 8.316,
+    "end": 8.544
+  },
+  {
+    "word": "away.",
+    "start": 8.544,
+    "end": 9.057
+  },
+  {
+    "word": "That's",
+    "start": 9.057,
+    "end": 9.341
+  },
+  {
+    "word": "why",
+    "start": 9.341,
+    "end": 9.512
+  },
+  {
+    "word": "cliffhangers",
+    "start": 9.512,
+    "end": 10.196
+  },
+  {
+    "word": "hook",
+    "start": 10.196,
+    "end": 10.424
+  },
+  {
+    "word": "you,",
+    "start": 10.424,
+    "end": 10.708
+  },
+  {
+    "word": "and",
+    "start": 10.708,
+    "end": 10.879
+  },
+  {
+    "word": "why",
+    "start": 10.879,
+    "end": 11.05
+  },
+  {
+    "word": "a",
+    "start": 11.05,
+    "end": 11.164
+  },
+  {
+    "word": "half-written",
+    "start": 11.164,
+    "end": 11.791
+  },
+  {
+    "word": "email",
+    "start": 11.791,
+    "end": 12.075
+  },
+  {
+    "word": "drains",
+    "start": 12.075,
+    "end": 12.417
+  },
+  {
+    "word": "you",
+    "start": 12.417,
+    "end": 12.588
+  },
+  {
+    "word": "at",
+    "start": 12.588,
+    "end": 12.702
+  },
+  {
+    "word": "midnight.",
+    "start": 12.702,
+    "end": 13.442
+  },
+  {
+    "word": "The",
+    "start": 13.442,
+    "end": 13.613
+  },
+  {
+    "word": "fix",
+    "start": 13.613,
+    "end": 13.784
+  },
+  {
+    "word": "isn't",
+    "start": 13.784,
+    "end": 14.012
+  },
+  {
+    "word": "finishing",
+    "start": 14.012,
+    "end": 14.525
+  },
+  {
+    "word": "everything.",
+    "start": 14.525,
+    "end": 15.379
+  },
+  {
+    "word": "Decide",
+    "start": 15.379,
+    "end": 15.721
+  },
+  {
+    "word": "exactly",
+    "start": 15.721,
+    "end": 16.119
+  },
+  {
+    "word": "when",
+    "start": 16.119,
+    "end": 16.347
+  },
+  {
+    "word": "you'll",
+    "start": 16.347,
+    "end": 16.632
+  },
+  {
+    "word": "do",
+    "start": 16.632,
+    "end": 16.746
+  },
+  {
+    "word": "it,",
+    "start": 16.746,
+    "end": 16.974
+  },
+  {
+    "word": "and",
+    "start": 16.974,
+    "end": 17.145
+  },
+  {
+    "word": "your",
+    "start": 17.145,
+    "end": 17.373
+  },
+  {
+    "word": "mind",
+    "start": 17.373,
+    "end": 17.6
+  },
+  {
+    "word": "finally",
+    "start": 17.6,
+    "end": 17.999
+  },
+  {
+    "word": "lets",
+    "start": 17.999,
+    "end": 18.227
+  },
+  {
+    "word": "go.",
+    "start": 18.227,
+    "end": 18.626
+  },
+  {
+    "word": "What's",
+    "start": 18.626,
+    "end": 18.91
+  },
+  {
+    "word": "one",
+    "start": 18.91,
+    "end": 19.081
+  },
+  {
+    "word": "thing",
+    "start": 19.081,
+    "end": 19.366
+  },
+  {
+    "word": "your",
+    "start": 19.366,
+    "end": 19.594
+  },
+  {
+    "word": "mind",
+    "start": 19.594,
+    "end": 19.822
+  },
+  {
+    "word": "keeps",
+    "start": 19.822,
+    "end": 20.107
+  },
+  {
+    "word": "reopening?",
+    "start": 20.107,
+    "end": 20.904
+  }
+]
