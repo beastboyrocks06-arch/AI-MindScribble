@@ -38,6 +38,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
-  "captions_generated": true
+  "uploaded": true,
+  "captions_generated": true,
+  "youtube_id": "ichqmdH1Nxo",
+  "video_url": "https://www.youtube.com/watch?v=ichqmdH1Nxo",
+  "uploaded_at": "2026-12-06T14:38:54.961487+00:00"
 }
