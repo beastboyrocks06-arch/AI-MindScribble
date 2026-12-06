@@ -1,0 +1,444 @@
+{
+  "video_id": "mindscribble_030",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.994,
+      "text": "WANT SOMEONE TO LIKE",
+      "words": [
+        {
+          "text": "Want",
+          "start": 0.0,
+          "end": 0.234
+        },
+        {
+          "text": "someone",
+          "start": 0.234,
+          "end": 0.643
+        },
+        {
+          "text": "to",
+          "start": 0.643,
+          "end": 0.76
+        },
+        {
+          "text": "like",
+          "start": 0.76,
+          "end": 0.994
+        }
+      ]
+    },
+    {
+      "start": 0.994,
+      "end": 1.462,
+      "text": "YOU?",
+      "words": [
+        {
+          "text": "you?",
+          "start": 0.994,
+          "end": 1.462
+        }
+      ]
+    },
+    {
+      "start": 1.462,
+      "end": 2.164,
+      "text": "ASK THEM FOR A",
+      "words": [
+        {
+          "text": "Ask",
+          "start": 1.462,
+          "end": 1.638
+        },
+        {
+          "text": "them",
+          "start": 1.638,
+          "end": 1.872
+        },
+        {
+          "text": "for",
+          "start": 1.872,
+          "end": 2.047
+        },
+        {
+          "text": "a",
+          "start": 2.047,
+          "end": 2.164
+        }
+      ]
+    },
+    {
+      "start": 2.164,
+      "end": 2.808,
+      "text": "FAVOUR.",
+      "words": [
+        {
+          "text": "favour.",
+          "start": 2.164,
+          "end": 2.808
+        }
+      ]
+    },
+    {
+      "start": 2.808,
+      "end": 4.153,
+      "text": "BENJAMIN FRANKLIN WON OVER",
+      "words": [
+        {
+          "text": "Benjamin",
+          "start": 2.808,
+          "end": 3.276
+        },
+        {
+          "text": "Franklin",
+          "start": 3.276,
+          "end": 3.744
+        },
+        {
+          "text": "won",
+          "start": 3.744,
+          "end": 3.919
+        },
+        {
+          "text": "over",
+          "start": 3.919,
+          "end": 4.153
+        }
+      ]
+    },
+    {
+      "start": 4.153,
+      "end": 5.089,
+      "text": "A HOSTILE RIVAL BY",
+      "words": [
+        {
+          "text": "a",
+          "start": 4.153,
+          "end": 4.27
+        },
+        {
+          "text": "hostile",
+          "start": 4.27,
+          "end": 4.68
+        },
+        {
+          "text": "rival",
+          "start": 4.68,
+          "end": 4.972
+        },
+        {
+          "text": "by",
+          "start": 4.972,
+          "end": 5.089
+        }
+      ]
+    },
+    {
+      "start": 5.089,
+      "end": 6.2,
+      "text": "BORROWING A RARE BOOK",
+      "words": [
+        {
+          "text": "borrowing",
+          "start": 5.089,
+          "end": 5.616
+        },
+        {
+          "text": "a",
+          "start": 5.616,
+          "end": 5.733
+        },
+        {
+          "text": "rare",
+          "start": 5.733,
+          "end": 5.967
+        },
+        {
+          "text": "book",
+          "start": 5.967,
+          "end": 6.2
+        }
+      ]
+    },
+    {
+      "start": 6.2,
+      "end": 6.902,
+      "text": "FROM HIM.",
+      "words": [
+        {
+          "text": "from",
+          "start": 6.2,
+          "end": 6.434
+        },
+        {
+          "text": "him.",
+          "start": 6.434,
+          "end": 6.902
+        }
+      ]
+    },
+    {
+      "start": 6.902,
+      "end": 8.657,
+      "text": "THEY BECAME LIFELONG FRIENDS.",
+      "words": [
+        {
+          "text": "They",
+          "start": 6.902,
+          "end": 7.136
+        },
+        {
+          "text": "became",
+          "start": 7.136,
+          "end": 7.487
+        },
+        {
+          "text": "lifelong",
+          "start": 7.487,
+          "end": 7.955
+        },
+        {
+          "text": "friends.",
+          "start": 7.955,
+          "end": 8.657
+        }
+      ]
+    },
+    {
+      "start": 8.657,
+      "end": 10.237,
+      "text": "IT'S COGNITIVE DISSONANCE.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 8.657,
+          "end": 8.833
+        },
+        {
+          "text": "cognitive",
+          "start": 8.833,
+          "end": 9.359
+        },
+        {
+          "text": "dissonance.",
+          "start": 9.359,
+          "end": 10.237
+        }
+      ]
+    },
+    {
+      "start": 10.237,
+      "end": 11.114,
+      "text": "IF I HELPED YOU,",
+      "words": [
+        {
+          "text": "If",
+          "start": 10.237,
+          "end": 10.354
+        },
+        {
+          "text": "I",
+          "start": 10.354,
+          "end": 10.471
+        },
+        {
+          "text": "helped",
+          "start": 10.471,
+          "end": 10.822
+        },
+        {
+          "text": "you,",
+          "start": 10.822,
+          "end": 11.114
+        }
+      ]
+    },
+    {
+      "start": 11.114,
+      "end": 12.05,
+      "text": "MY BRAIN DECIDES I",
+      "words": [
+        {
+          "text": "my",
+          "start": 11.114,
+          "end": 11.231
+        },
+        {
+          "text": "brain",
+          "start": 11.231,
+          "end": 11.524
+        },
+        {
+          "text": "decides",
+          "start": 11.524,
+          "end": 11.933
+        },
+        {
+          "text": "I",
+          "start": 11.933,
+          "end": 12.05
+        }
+      ]
+    },
+    {
+      "start": 12.05,
+      "end": 12.986,
+      "text": "MUST LIKE YOU.",
+      "words": [
+        {
+          "text": "must",
+          "start": 12.05,
+          "end": 12.284
+        },
+        {
+          "text": "like",
+          "start": 12.284,
+          "end": 12.518
+        },
+        {
+          "text": "you.",
+          "start": 12.518,
+          "end": 12.986
+        }
+      ]
+    },
+    {
+      "start": 12.986,
+      "end": 14.565,
+      "text": "BEHAVIOUR CHANGES BELIEF, NOT",
+      "words": [
+        {
+          "text": "Behaviour",
+          "start": 12.986,
+          "end": 13.512
+        },
+        {
+          "text": "changes",
+          "start": 13.512,
+          "end": 13.922
+        },
+        {
+          "text": "belief,",
+          "start": 13.922,
+          "end": 14.39
+        },
+        {
+          "text": "not",
+          "start": 14.39,
+          "end": 14.565
+        }
+      ]
+    },
+    {
+      "start": 14.565,
+      "end": 15.852,
+      "text": "THE OTHER WAY AROUND.",
+      "words": [
+        {
+          "text": "the",
+          "start": 14.565,
+          "end": 14.741
+        },
+        {
+          "text": "other",
+          "start": 14.741,
+          "end": 15.033
+        },
+        {
+          "text": "way",
+          "start": 15.033,
+          "end": 15.209
+        },
+        {
+          "text": "around.",
+          "start": 15.209,
+          "end": 15.852
+        }
+      ]
+    },
+    {
+      "start": 15.852,
+      "end": 16.671,
+      "text": "WHO COULD YOU ASK",
+      "words": [
+        {
+          "text": "Who",
+          "start": 15.852,
+          "end": 16.028
+        },
+        {
+          "text": "could",
+          "start": 16.028,
+          "end": 16.32
+        },
+        {
+          "text": "you",
+          "start": 16.32,
+          "end": 16.496
+        },
+        {
+          "text": "ask",
+          "start": 16.496,
+          "end": 16.671
+        }
+      ]
+    },
+    {
+      "start": 16.671,
+      "end": 17.607,
+      "text": "FOR A SMALL FAVOUR",
+      "words": [
+        {
+          "text": "for",
+          "start": 16.671,
+          "end": 16.847
+        },
+        {
+          "text": "a",
+          "start": 16.847,
+          "end": 16.964
+        },
+        {
+          "text": "small",
+          "start": 16.964,
+          "end": 17.256
+        },
+        {
+          "text": "favour",
+          "start": 17.256,
+          "end": 17.607
+        }
+      ]
+    },
+    {
+      "start": 17.607,
+      "end": 18.192,
+      "text": "TODAY?",
+      "words": [
+        {
+          "text": "today?",
+          "start": 17.607,
+          "end": 18.192
+        }
+      ]
+    }
+  ]
+}
