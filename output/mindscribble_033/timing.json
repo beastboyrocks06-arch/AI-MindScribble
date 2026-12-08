@@ -1,0 +1,277 @@
+[
+  {
+    "word": "The",
+    "start": 0,
+    "end": 0.17
+  },
+  {
+    "word": "first",
+    "start": 0.17,
+    "end": 0.454
+  },
+  {
+    "word": "week",
+    "start": 0.454,
+    "end": 0.681
+  },
+  {
+    "word": "you",
+    "start": 0.681,
+    "end": 0.851
+  },
+  {
+    "word": "learn",
+    "start": 0.851,
+    "end": 1.135
+  },
+  {
+    "word": "something,",
+    "start": 1.135,
+    "end": 1.759
+  },
+  {
+    "word": "you",
+    "start": 1.759,
+    "end": 1.929
+  },
+  {
+    "word": "feel",
+    "start": 1.929,
+    "end": 2.156
+  },
+  {
+    "word": "like",
+    "start": 2.156,
+    "end": 2.383
+  },
+  {
+    "word": "a",
+    "start": 2.383,
+    "end": 2.496
+  },
+  {
+    "word": "genius.",
+    "start": 2.496,
+    "end": 3.12
+  },
+  {
+    "word": "Researchers",
+    "start": 3.12,
+    "end": 3.744
+  },
+  {
+    "word": "found",
+    "start": 3.744,
+    "end": 4.028
+  },
+  {
+    "word": "that",
+    "start": 4.028,
+    "end": 4.255
+  },
+  {
+    "word": "people",
+    "start": 4.255,
+    "end": 4.596
+  },
+  {
+    "word": "with",
+    "start": 4.596,
+    "end": 4.822
+  },
+  {
+    "word": "low",
+    "start": 4.822,
+    "end": 4.993
+  },
+  {
+    "word": "skill",
+    "start": 4.993,
+    "end": 5.276
+  },
+  {
+    "word": "often",
+    "start": 5.276,
+    "end": 5.56
+  },
+  {
+    "word": "overestimate",
+    "start": 5.56,
+    "end": 6.241
+  },
+  {
+    "word": "their",
+    "start": 6.241,
+    "end": 6.524
+  },
+  {
+    "word": "ability.",
+    "start": 6.524,
+    "end": 7.205
+  },
+  {
+    "word": "They",
+    "start": 7.205,
+    "end": 7.432
+  },
+  {
+    "word": "don't",
+    "start": 7.432,
+    "end": 7.659
+  },
+  {
+    "word": "know",
+    "start": 7.659,
+    "end": 7.886
+  },
+  {
+    "word": "enough",
+    "start": 7.886,
+    "end": 8.227
+  },
+  {
+    "word": "yet",
+    "start": 8.227,
+    "end": 8.397
+  },
+  {
+    "word": "to",
+    "start": 8.397,
+    "end": 8.51
+  },
+  {
+    "word": "see",
+    "start": 8.51,
+    "end": 8.68
+  },
+  {
+    "word": "what",
+    "start": 8.68,
+    "end": 8.907
+  },
+  {
+    "word": "they're",
+    "start": 8.907,
+    "end": 9.248
+  },
+  {
+    "word": "missing.",
+    "start": 9.248,
+    "end": 9.929
+  },
+  {
+    "word": "As",
+    "start": 9.929,
+    "end": 10.042
+  },
+  {
+    "word": "you",
+    "start": 10.042,
+    "end": 10.212
+  },
+  {
+    "word": "learn",
+    "start": 10.212,
+    "end": 10.496
+  },
+  {
+    "word": "more,",
+    "start": 10.496,
+    "end": 10.836
+  },
+  {
+    "word": "you",
+    "start": 10.836,
+    "end": 11.007
+  },
+  {
+    "word": "see",
+    "start": 11.007,
+    "end": 11.177
+  },
+  {
+    "word": "how",
+    "start": 11.177,
+    "end": 11.347
+  },
+  {
+    "word": "much",
+    "start": 11.347,
+    "end": 11.574
+  },
+  {
+    "word": "you",
+    "start": 11.574,
+    "end": 11.744
+  },
+  {
+    "word": "don't",
+    "start": 11.744,
+    "end": 11.971
+  },
+  {
+    "word": "know.",
+    "start": 11.971,
+    "end": 12.482
+  },
+  {
+    "word": "That",
+    "start": 12.482,
+    "end": 12.709
+  },
+  {
+    "word": "humility",
+    "start": 12.709,
+    "end": 13.162
+  },
+  {
+    "word": "is",
+    "start": 13.162,
+    "end": 13.276
+  },
+  {
+    "word": "progress.",
+    "start": 13.276,
+    "end": 14.013
+  },
+  {
+    "word": "Which",
+    "start": 14.013,
+    "end": 14.297
+  },
+  {
+    "word": "skill",
+    "start": 14.297,
+    "end": 14.581
+  },
+  {
+    "word": "are",
+    "start": 14.581,
+    "end": 14.751
+  },
+  {
+    "word": "you",
+    "start": 14.751,
+    "end": 14.921
+  },
+  {
+    "word": "overconfident",
+    "start": 14.921,
+    "end": 15.659
+  },
+  {
+    "word": "about",
+    "start": 15.659,
+    "end": 15.942
+  },
+  {
+    "word": "right",
+    "start": 15.942,
+    "end": 16.226
+  },
+  {
+    "word": "now?",
+    "start": 16.226,
+    "end": 16.68
+  }
+]
