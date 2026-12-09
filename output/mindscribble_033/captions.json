@@ -1,0 +1,403 @@
+{
+  "video_id": "mindscribble_033",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 15,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.851,
+      "text": "THE FIRST WEEK YOU",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "first",
+          "start": 0.17,
+          "end": 0.454
+        },
+        {
+          "text": "week",
+          "start": 0.454,
+          "end": 0.681
+        },
+        {
+          "text": "you",
+          "start": 0.681,
+          "end": 0.851
+        }
+      ]
+    },
+    {
+      "start": 0.851,
+      "end": 2.156,
+      "text": "LEARN SOMETHING, YOU FEEL",
+      "words": [
+        {
+          "text": "learn",
+          "start": 0.851,
+          "end": 1.135
+        },
+        {
+          "text": "something,",
+          "start": 1.135,
+          "end": 1.759
+        },
+        {
+          "text": "you",
+          "start": 1.759,
+          "end": 1.929
+        },
+        {
+          "text": "feel",
+          "start": 1.929,
+          "end": 2.156
+        }
+      ]
+    },
+    {
+      "start": 2.156,
+      "end": 3.12,
+      "text": "LIKE A GENIUS.",
+      "words": [
+        {
+          "text": "like",
+          "start": 2.156,
+          "end": 2.383
+        },
+        {
+          "text": "a",
+          "start": 2.383,
+          "end": 2.496
+        },
+        {
+          "text": "genius.",
+          "start": 2.496,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "start": 3.12,
+      "end": 4.596,
+      "text": "RESEARCHERS FOUND THAT PEOPLE",
+      "words": [
+        {
+          "text": "Researchers",
+          "start": 3.12,
+          "end": 3.744
+        },
+        {
+          "text": "found",
+          "start": 3.744,
+          "end": 4.028
+        },
+        {
+          "text": "that",
+          "start": 4.028,
+          "end": 4.255
+        },
+        {
+          "text": "people",
+          "start": 4.255,
+          "end": 4.596
+        }
+      ]
+    },
+    {
+      "start": 4.596,
+      "end": 5.56,
+      "text": "WITH LOW SKILL OFTEN",
+      "words": [
+        {
+          "text": "with",
+          "start": 4.596,
+          "end": 4.822
+        },
+        {
+          "text": "low",
+          "start": 4.822,
+          "end": 4.993
+        },
+        {
+          "text": "skill",
+          "start": 4.993,
+          "end": 5.276
+        },
+        {
+          "text": "often",
+          "start": 5.276,
+          "end": 5.56
+        }
+      ]
+    },
+    {
+      "start": 5.56,
+      "end": 7.205,
+      "text": "OVERESTIMATE THEIR ABILITY.",
+      "words": [
+        {
+          "text": "overestimate",
+          "start": 5.56,
+          "end": 6.241
+        },
+        {
+          "text": "their",
+          "start": 6.241,
+          "end": 6.524
+        },
+        {
+          "text": "ability.",
+          "start": 6.524,
+          "end": 7.205
+        }
+      ]
+    },
+    {
+      "start": 7.205,
+      "end": 8.227,
+      "text": "THEY DON'T KNOW ENOUGH",
+      "words": [
+        {
+          "text": "They",
+          "start": 7.205,
+          "end": 7.432
+        },
+        {
+          "text": "don't",
+          "start": 7.432,
+          "end": 7.659
+        },
+        {
+          "text": "know",
+          "start": 7.659,
+          "end": 7.886
+        },
+        {
+          "text": "enough",
+          "start": 7.886,
+          "end": 8.227
+        }
+      ]
+    },
+    {
+      "start": 8.227,
+      "end": 8.907,
+      "text": "YET TO SEE WHAT",
+      "words": [
+        {
+          "text": "yet",
+          "start": 8.227,
+          "end": 8.397
+        },
+        {
+          "text": "to",
+          "start": 8.397,
+          "end": 8.51
+        },
+        {
+          "text": "see",
+          "start": 8.51,
+          "end": 8.68
+        },
+        {
+          "text": "what",
+          "start": 8.68,
+          "end": 8.907
+        }
+      ]
+    },
+    {
+      "start": 8.907,
+      "end": 9.929,
+      "text": "THEY'RE MISSING.",
+      "words": [
+        {
+          "text": "they're",
+          "start": 8.907,
+          "end": 9.248
+        },
+        {
+          "text": "missing.",
+          "start": 9.248,
+          "end": 9.929
+        }
+      ]
+    },
+    {
+      "start": 9.929,
+      "end": 10.836,
+      "text": "AS YOU LEARN MORE,",
+      "words": [
+        {
+          "text": "As",
+          "start": 9.929,
+          "end": 10.042
+        },
+        {
+          "text": "you",
+          "start": 10.042,
+          "end": 10.212
+        },
+        {
+          "text": "learn",
+          "start": 10.212,
+          "end": 10.496
+        },
+        {
+          "text": "more,",
+          "start": 10.496,
+          "end": 10.836
+        }
+      ]
+    },
+    {
+      "start": 10.836,
+      "end": 11.574,
+      "text": "YOU SEE HOW MUCH",
+      "words": [
+        {
+          "text": "you",
+          "start": 10.836,
+          "end": 11.007
+        },
+        {
+          "text": "see",
+          "start": 11.007,
+          "end": 11.177
+        },
+        {
+          "text": "how",
+          "start": 11.177,
+          "end": 11.347
+        },
+        {
+          "text": "much",
+          "start": 11.347,
+          "end": 11.574
+        }
+      ]
+    },
+    {
+      "start": 11.574,
+      "end": 12.482,
+      "text": "YOU DON'T KNOW.",
+      "words": [
+        {
+          "text": "you",
+          "start": 11.574,
+          "end": 11.744
+        },
+        {
+          "text": "don't",
+          "start": 11.744,
+          "end": 11.971
+        },
+        {
+          "text": "know.",
+          "start": 11.971,
+          "end": 12.482
+        }
+      ]
+    },
+    {
+      "start": 12.482,
+      "end": 14.013,
+      "text": "THAT HUMILITY IS PROGRESS.",
+      "words": [
+        {
+          "text": "That",
+          "start": 12.482,
+          "end": 12.709
+        },
+        {
+          "text": "humility",
+          "start": 12.709,
+          "end": 13.162
+        },
+        {
+          "text": "is",
+          "start": 13.162,
+          "end": 13.276
+        },
+        {
+          "text": "progress.",
+          "start": 13.276,
+          "end": 14.013
+        }
+      ]
+    },
+    {
+      "start": 14.013,
+      "end": 14.921,
+      "text": "WHICH SKILL ARE YOU",
+      "words": [
+        {
+          "text": "Which",
+          "start": 14.013,
+          "end": 14.297
+        },
+        {
+          "text": "skill",
+          "start": 14.297,
+          "end": 14.581
+        },
+        {
+          "text": "are",
+          "start": 14.581,
+          "end": 14.751
+        },
+        {
+          "text": "you",
+          "start": 14.751,
+          "end": 14.921
+        }
+      ]
+    },
+    {
+      "start": 14.921,
+      "end": 16.68,
+      "text": "OVERCONFIDENT ABOUT RIGHT NOW?",
+      "words": [
+        {
+          "text": "overconfident",
+          "start": 14.921,
+          "end": 15.659
+        },
+        {
+          "text": "about",
+          "start": 15.659,
+          "end": 15.942
+        },
+        {
+          "text": "right",
+          "start": 15.942,
+          "end": 16.226
+        },
+        {
+          "text": "now?",
+          "start": 16.226,
+          "end": 16.68
+        }
+      ]
+    }
+  ]
+}

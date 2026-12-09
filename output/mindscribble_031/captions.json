@@ -1,0 +1,486 @@
+{
+  "video_id": "mindscribble_031",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.736,
+      "text": "IT'S 3 AM, AND",
+      "words": [
+        {
+          "text": "It's",
+          "start": 0.0,
+          "end": 0.184
+        },
+        {
+          "text": "3",
+          "start": 0.184,
+          "end": 0.307
+        },
+        {
+          "text": "AM,",
+          "start": 0.307,
+          "end": 0.552
+        },
+        {
+          "text": "and",
+          "start": 0.552,
+          "end": 0.736
+        }
+      ]
+    },
+    {
+      "start": 0.736,
+      "end": 1.901,
+      "text": "YOUR BRAIN JUST PLAYED",
+      "words": [
+        {
+          "text": "your",
+          "start": 0.736,
+          "end": 0.981
+        },
+        {
+          "text": "brain",
+          "start": 0.981,
+          "end": 1.288
+        },
+        {
+          "text": "just",
+          "start": 1.288,
+          "end": 1.533
+        },
+        {
+          "text": "played",
+          "start": 1.533,
+          "end": 1.901
+        }
+      ]
+    },
+    {
+      "start": 1.901,
+      "end": 3.435,
+      "text": "THE MOST EMBARRASSING MOMENT",
+      "words": [
+        {
+          "text": "the",
+          "start": 1.901,
+          "end": 2.085
+        },
+        {
+          "text": "most",
+          "start": 2.085,
+          "end": 2.331
+        },
+        {
+          "text": "embarrassing",
+          "start": 2.331,
+          "end": 3.067
+        },
+        {
+          "text": "moment",
+          "start": 3.067,
+          "end": 3.435
+        }
+      ]
+    },
+    {
+      "start": 3.435,
+      "end": 4.355,
+      "text": "OF YOUR LIFE.",
+      "words": [
+        {
+          "text": "of",
+          "start": 3.435,
+          "end": 3.557
+        },
+        {
+          "text": "your",
+          "start": 3.557,
+          "end": 3.803
+        },
+        {
+          "text": "life.",
+          "start": 3.803,
+          "end": 4.355
+        }
+      ]
+    },
+    {
+      "start": 4.355,
+      "end": 5.213,
+      "text": "YOUR BRAIN HAS A",
+      "words": [
+        {
+          "text": "Your",
+          "start": 4.355,
+          "end": 4.6
+        },
+        {
+          "text": "brain",
+          "start": 4.6,
+          "end": 4.907
+        },
+        {
+          "text": "has",
+          "start": 4.907,
+          "end": 5.091
+        },
+        {
+          "text": "a",
+          "start": 5.091,
+          "end": 5.213
+        }
+      ]
+    },
+    {
+      "start": 5.213,
+      "end": 6.379,
+      "text": "NEGATIVITY BIAS.",
+      "words": [
+        {
+          "text": "negativity",
+          "start": 5.213,
+          "end": 5.827
+        },
+        {
+          "text": "bias.",
+          "start": 5.827,
+          "end": 6.379
+        }
+      ]
+    },
+    {
+      "start": 6.379,
+      "end": 7.544,
+      "text": "IT TREATS BAD MEMORIES",
+      "words": [
+        {
+          "text": "It",
+          "start": 6.379,
+          "end": 6.501
+        },
+        {
+          "text": "treats",
+          "start": 6.501,
+          "end": 6.869
+        },
+        {
+          "text": "bad",
+          "start": 6.869,
+          "end": 7.053
+        },
+        {
+          "text": "memories",
+          "start": 7.053,
+          "end": 7.544
+        }
+      ]
+    },
+    {
+      "start": 7.544,
+      "end": 8.832,
+      "text": "LIKE SURVIVAL DATA, NOT",
+      "words": [
+        {
+          "text": "like",
+          "start": 7.544,
+          "end": 7.789
+        },
+        {
+          "text": "survival",
+          "start": 7.789,
+          "end": 8.28
+        },
+        {
+          "text": "data,",
+          "start": 8.28,
+          "end": 8.648
+        },
+        {
+          "text": "not",
+          "start": 8.648,
+          "end": 8.832
+        }
+      ]
+    },
+    {
+      "start": 8.832,
+      "end": 9.507,
+      "text": "TRIVIA.",
+      "words": [
+        {
+          "text": "trivia.",
+          "start": 8.832,
+          "end": 9.507
+        }
+      ]
+    },
+    {
+      "start": 9.507,
+      "end": 10.427,
+      "text": "AT NIGHT, WITH NO",
+      "words": [
+        {
+          "text": "At",
+          "start": 9.507,
+          "end": 9.629
+        },
+        {
+          "text": "night,",
+          "start": 9.629,
+          "end": 10.059
+        },
+        {
+          "text": "with",
+          "start": 10.059,
+          "end": 10.304
+        },
+        {
+          "text": "no",
+          "start": 10.304,
+          "end": 10.427
+        }
+      ]
+    },
+    {
+      "start": 10.427,
+      "end": 12.083,
+      "text": "DISTRACTIONS, YOUR MIND HUNTS",
+      "words": [
+        {
+          "text": "distractions,",
+          "start": 10.427,
+          "end": 11.285
+        },
+        {
+          "text": "your",
+          "start": 11.285,
+          "end": 11.531
+        },
+        {
+          "text": "mind",
+          "start": 11.531,
+          "end": 11.776
+        },
+        {
+          "text": "hunts",
+          "start": 11.776,
+          "end": 12.083
+        }
+      ]
+    },
+    {
+      "start": 12.083,
+      "end": 13.616,
+      "text": "FOR UNSOLVED PROBLEMS, EVEN",
+      "words": [
+        {
+          "text": "for",
+          "start": 12.083,
+          "end": 12.267
+        },
+        {
+          "text": "unsolved",
+          "start": 12.267,
+          "end": 12.757
+        },
+        {
+          "text": "problems,",
+          "start": 12.757,
+          "end": 13.371
+        },
+        {
+          "text": "even",
+          "start": 13.371,
+          "end": 13.616
+        }
+      ]
+    },
+    {
+      "start": 13.616,
+      "end": 14.904,
+      "text": "ONES FROM YEARS AGO.",
+      "words": [
+        {
+          "text": "ones",
+          "start": 13.616,
+          "end": 13.861
+        },
+        {
+          "text": "from",
+          "start": 13.861,
+          "end": 14.107
+        },
+        {
+          "text": "years",
+          "start": 14.107,
+          "end": 14.413
+        },
+        {
+          "text": "ago.",
+          "start": 14.413,
+          "end": 14.904
+        }
+      ]
+    },
+    {
+      "start": 14.904,
+      "end": 16.131,
+      "text": "REPLAYING IT FEELS LIKE",
+      "words": [
+        {
+          "text": "Replaying",
+          "start": 14.904,
+          "end": 15.456
+        },
+        {
+          "text": "it",
+          "start": 15.456,
+          "end": 15.579
+        },
+        {
+          "text": "feels",
+          "start": 15.579,
+          "end": 15.885
+        },
+        {
+          "text": "like",
+          "start": 15.885,
+          "end": 16.131
+        }
+      ]
+    },
+    {
+      "start": 16.131,
+      "end": 16.989,
+      "text": "SOLVING IT.",
+      "words": [
+        {
+          "text": "solving",
+          "start": 16.131,
+          "end": 16.56
+        },
+        {
+          "text": "it.",
+          "start": 16.56,
+          "end": 16.989
+        }
+      ]
+    },
+    {
+      "start": 16.989,
+      "end": 17.725,
+      "text": "BUT ALL IT DOES",
+      "words": [
+        {
+          "text": "But",
+          "start": 16.989,
+          "end": 17.173
+        },
+        {
+          "text": "all",
+          "start": 17.173,
+          "end": 17.357
+        },
+        {
+          "text": "it",
+          "start": 17.357,
+          "end": 17.48
+        },
+        {
+          "text": "does",
+          "start": 17.48,
+          "end": 17.725
+        }
+      ]
+    },
+    {
+      "start": 17.725,
+      "end": 19.197,
+      "text": "IS STRENGTHEN THE LOOP.",
+      "words": [
+        {
+          "text": "is",
+          "start": 17.725,
+          "end": 17.848
+        },
+        {
+          "text": "strengthen",
+          "start": 17.848,
+          "end": 18.461
+        },
+        {
+          "text": "the",
+          "start": 18.461,
+          "end": 18.645
+        },
+        {
+          "text": "loop.",
+          "start": 18.645,
+          "end": 19.197
+        }
+      ]
+    },
+    {
+      "start": 19.197,
+      "end": 20.547,
+      "text": "WHAT MEMORY KEEPS SHOWING",
+      "words": [
+        {
+          "text": "What",
+          "start": 19.197,
+          "end": 19.443
+        },
+        {
+          "text": "memory",
+          "start": 19.443,
+          "end": 19.811
+        },
+        {
+          "text": "keeps",
+          "start": 19.811,
+          "end": 20.117
+        },
+        {
+          "text": "showing",
+          "start": 20.117,
+          "end": 20.547
+        }
+      ]
+    },
+    {
+      "start": 20.547,
+      "end": 21.528,
+      "text": "UP UNINVITED?",
+      "words": [
+        {
+          "text": "up",
+          "start": 20.547,
+          "end": 20.669
+        },
+        {
+          "text": "uninvited?",
+          "start": 20.669,
+          "end": 21.528
+        }
+      ]
+    }
+  ]
+}

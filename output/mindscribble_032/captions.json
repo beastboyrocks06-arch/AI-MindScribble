@@ -1,0 +1,513 @@
+{
+  "video_id": "mindscribble_032",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 20,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.95,
+      "text": "YOU'LL GET THE THING",
+      "words": [
+        {
+          "text": "You'll",
+          "start": 0.0,
+          "end": 0.297
+        },
+        {
+          "text": "get",
+          "start": 0.297,
+          "end": 0.475
+        },
+        {
+          "text": "the",
+          "start": 0.475,
+          "end": 0.653
+        },
+        {
+          "text": "thing",
+          "start": 0.653,
+          "end": 0.95
+        }
+      ]
+    },
+    {
+      "start": 0.95,
+      "end": 2.257,
+      "text": "YOU'VE ALWAYS WANTED, AND",
+      "words": [
+        {
+          "text": "you've",
+          "start": 0.95,
+          "end": 1.247
+        },
+        {
+          "text": "always",
+          "start": 1.247,
+          "end": 1.604
+        },
+        {
+          "text": "wanted,",
+          "start": 1.604,
+          "end": 2.079
+        },
+        {
+          "text": "and",
+          "start": 2.079,
+          "end": 2.257
+        }
+      ]
+    },
+    {
+      "start": 2.257,
+      "end": 3.445,
+      "text": "STOP NOTICING IT WITHIN",
+      "words": [
+        {
+          "text": "stop",
+          "start": 2.257,
+          "end": 2.495
+        },
+        {
+          "text": "noticing",
+          "start": 2.495,
+          "end": 2.97
+        },
+        {
+          "text": "it",
+          "start": 2.97,
+          "end": 3.088
+        },
+        {
+          "text": "within",
+          "start": 3.088,
+          "end": 3.445
+        }
+      ]
+    },
+    {
+      "start": 3.445,
+      "end": 4.039,
+      "text": "WEEKS.",
+      "words": [
+        {
+          "text": "weeks.",
+          "start": 3.445,
+          "end": 4.039
+        }
+      ]
+    },
+    {
+      "start": 4.039,
+      "end": 5.88,
+      "text": "IT'S CALLED HEDONIC ADAPTATION.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 4.039,
+          "end": 4.217
+        },
+        {
+          "text": "called",
+          "start": 4.217,
+          "end": 4.573
+        },
+        {
+          "text": "hedonic",
+          "start": 4.573,
+          "end": 4.989
+        },
+        {
+          "text": "adaptation.",
+          "start": 4.989,
+          "end": 5.88
+        }
+      ]
+    },
+    {
+      "start": 5.88,
+      "end": 6.89,
+      "text": "YOUR BRAIN RESETS TO",
+      "words": [
+        {
+          "text": "Your",
+          "start": 5.88,
+          "end": 6.118
+        },
+        {
+          "text": "brain",
+          "start": 6.118,
+          "end": 6.414
+        },
+        {
+          "text": "resets",
+          "start": 6.414,
+          "end": 6.771
+        },
+        {
+          "text": "to",
+          "start": 6.771,
+          "end": 6.89
+        }
+      ]
+    },
+    {
+      "start": 6.89,
+      "end": 8.077,
+      "text": "ITS BASELINE, FOR GOOD",
+      "words": [
+        {
+          "text": "its",
+          "start": 6.89,
+          "end": 7.068
+        },
+        {
+          "text": "baseline,",
+          "start": 7.068,
+          "end": 7.662
+        },
+        {
+          "text": "for",
+          "start": 7.662,
+          "end": 7.84
+        },
+        {
+          "text": "good",
+          "start": 7.84,
+          "end": 8.077
+        }
+      ]
+    },
+    {
+      "start": 8.077,
+      "end": 9.087,
+      "text": "THINGS AND BAD.",
+      "words": [
+        {
+          "text": "things",
+          "start": 8.077,
+          "end": 8.434
+        },
+        {
+          "text": "and",
+          "start": 8.434,
+          "end": 8.612
+        },
+        {
+          "text": "bad.",
+          "start": 8.612,
+          "end": 9.087
+        }
+      ]
+    },
+    {
+      "start": 9.087,
+      "end": 10.037,
+      "text": "THAT'S WHY A BIGGER",
+      "words": [
+        {
+          "text": "That's",
+          "start": 9.087,
+          "end": 9.384
+        },
+        {
+          "text": "why",
+          "start": 9.384,
+          "end": 9.562
+        },
+        {
+          "text": "a",
+          "start": 9.562,
+          "end": 9.681
+        },
+        {
+          "text": "bigger",
+          "start": 9.681,
+          "end": 10.037
+        }
+      ]
+    },
+    {
+      "start": 10.037,
+      "end": 11.166,
+      "text": "HOUSE, A NEW PHONE,",
+      "words": [
+        {
+          "text": "house,",
+          "start": 10.037,
+          "end": 10.453
+        },
+        {
+          "text": "a",
+          "start": 10.453,
+          "end": 10.572
+        },
+        {
+          "text": "new",
+          "start": 10.572,
+          "end": 10.75
+        },
+        {
+          "text": "phone,",
+          "start": 10.75,
+          "end": 11.166
+        }
+      ]
+    },
+    {
+      "start": 11.166,
+      "end": 12.413,
+      "text": "EVEN A PROMOTION SLOWLY",
+      "words": [
+        {
+          "text": "even",
+          "start": 11.166,
+          "end": 11.404
+        },
+        {
+          "text": "a",
+          "start": 11.404,
+          "end": 11.522
+        },
+        {
+          "text": "promotion",
+          "start": 11.522,
+          "end": 12.057
+        },
+        {
+          "text": "slowly",
+          "start": 12.057,
+          "end": 12.413
+        }
+      ]
+    },
+    {
+      "start": 12.413,
+      "end": 13.601,
+      "text": "FADES INTO NORMAL.",
+      "words": [
+        {
+          "text": "fades",
+          "start": 12.413,
+          "end": 12.71
+        },
+        {
+          "text": "into",
+          "start": 12.71,
+          "end": 12.948
+        },
+        {
+          "text": "normal.",
+          "start": 12.948,
+          "end": 13.601
+        }
+      ]
+    },
+    {
+      "start": 13.601,
+      "end": 14.314,
+      "text": "THE TRICK IS TO",
+      "words": [
+        {
+          "text": "The",
+          "start": 13.601,
+          "end": 13.779
+        },
+        {
+          "text": "trick",
+          "start": 13.779,
+          "end": 14.076
+        },
+        {
+          "text": "is",
+          "start": 14.076,
+          "end": 14.195
+        },
+        {
+          "text": "to",
+          "start": 14.195,
+          "end": 14.314
+        }
+      ]
+    },
+    {
+      "start": 14.314,
+      "end": 15.383,
+      "text": "PAUSE AND NOTICE WHAT",
+      "words": [
+        {
+          "text": "pause",
+          "start": 14.314,
+          "end": 14.611
+        },
+        {
+          "text": "and",
+          "start": 14.611,
+          "end": 14.789
+        },
+        {
+          "text": "notice",
+          "start": 14.789,
+          "end": 15.145
+        },
+        {
+          "text": "what",
+          "start": 15.145,
+          "end": 15.383
+        }
+      ]
+    },
+    {
+      "start": 15.383,
+      "end": 16.69,
+      "text": "YOU ALREADY HAVE, BEFORE",
+      "words": [
+        {
+          "text": "you",
+          "start": 15.383,
+          "end": 15.561
+        },
+        {
+          "text": "already",
+          "start": 15.561,
+          "end": 15.977
+        },
+        {
+          "text": "have,",
+          "start": 15.977,
+          "end": 16.333
+        },
+        {
+          "text": "before",
+          "start": 16.333,
+          "end": 16.69
+        }
+      ]
+    },
+    {
+      "start": 16.69,
+      "end": 17.818,
+      "text": "IT DISAPPEARS INTO THE",
+      "words": [
+        {
+          "text": "it",
+          "start": 16.69,
+          "end": 16.808
+        },
+        {
+          "text": "disappears",
+          "start": 16.808,
+          "end": 17.402
+        },
+        {
+          "text": "into",
+          "start": 17.402,
+          "end": 17.64
+        },
+        {
+          "text": "the",
+          "start": 17.64,
+          "end": 17.818
+        }
+      ]
+    },
+    {
+      "start": 17.818,
+      "end": 18.709,
+      "text": "BACKGROUND.",
+      "words": [
+        {
+          "text": "background.",
+          "start": 17.818,
+          "end": 18.709
+        }
+      ]
+    },
+    {
+      "start": 18.709,
+      "end": 19.54,
+      "text": "WHAT DID YOU ONCE",
+      "words": [
+        {
+          "text": "What",
+          "start": 18.709,
+          "end": 18.946
+        },
+        {
+          "text": "did",
+          "start": 18.946,
+          "end": 19.125
+        },
+        {
+          "text": "you",
+          "start": 19.125,
+          "end": 19.303
+        },
+        {
+          "text": "once",
+          "start": 19.303,
+          "end": 19.54
+        }
+      ]
+    },
+    {
+      "start": 19.54,
+      "end": 20.312,
+      "text": "BEG FOR THAT YOU",
+      "words": [
+        {
+          "text": "beg",
+          "start": 19.54,
+          "end": 19.719
+        },
+        {
+          "text": "for",
+          "start": 19.719,
+          "end": 19.897
+        },
+        {
+          "text": "that",
+          "start": 19.897,
+          "end": 20.134
+        },
+        {
+          "text": "you",
+          "start": 20.134,
+          "end": 20.312
+        }
+      ]
+    },
+    {
+      "start": 20.312,
+      "end": 21.144,
+      "text": "NOW IGNORE?",
+      "words": [
+        {
+          "text": "now",
+          "start": 20.312,
+          "end": 20.491
+        },
+        {
+          "text": "ignore?",
+          "start": 20.491,
+          "end": 21.144
+        }
+      ]
+    }
+  ]
+}
