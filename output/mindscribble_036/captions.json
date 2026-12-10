@@ -1,0 +1,417 @@
+{
+  "video_id": "mindscribble_036",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 17,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "TELL SOMEONE THEY CAN'T,",
+      "words": [
+        {
+          "text": "Tell",
+          "start": 0.0,
+          "end": 0.229
+        },
+        {
+          "text": "someone",
+          "start": 0.229,
+          "end": 0.628
+        },
+        {
+          "text": "they",
+          "start": 0.628,
+          "end": 0.857
+        },
+        {
+          "text": "can't,",
+          "start": 0.857,
+          "end": 1.2
+        }
+      ]
+    },
+    {
+      "start": 1.2,
+      "end": 2.285,
+      "text": "AND THEY SUDDENLY WANT",
+      "words": [
+        {
+          "text": "and",
+          "start": 1.2,
+          "end": 1.371
+        },
+        {
+          "text": "they",
+          "start": 1.371,
+          "end": 1.6
+        },
+        {
+          "text": "suddenly",
+          "start": 1.6,
+          "end": 2.057
+        },
+        {
+          "text": "want",
+          "start": 2.057,
+          "end": 2.285
+        }
+      ]
+    },
+    {
+      "start": 2.285,
+      "end": 2.685,
+      "text": "TO.",
+      "words": [
+        {
+          "text": "to.",
+          "start": 2.285,
+          "end": 2.685
+        }
+      ]
+    },
+    {
+      "start": 2.685,
+      "end": 4.228,
+      "text": "IT'S PSYCHOLOGICAL REACTANCE:",
+      "words": [
+        {
+          "text": "It's",
+          "start": 2.685,
+          "end": 2.857
+        },
+        {
+          "text": "psychological",
+          "start": 2.857,
+          "end": 3.599
+        },
+        {
+          "text": "reactance:",
+          "start": 3.599,
+          "end": 4.228
+        }
+      ]
+    },
+    {
+      "start": 4.228,
+      "end": 5.37,
+      "text": "WHEN YOUR FREEDOM FEELS",
+      "words": [
+        {
+          "text": "when",
+          "start": 4.228,
+          "end": 4.456
+        },
+        {
+          "text": "your",
+          "start": 4.456,
+          "end": 4.685
+        },
+        {
+          "text": "freedom",
+          "start": 4.685,
+          "end": 5.085
+        },
+        {
+          "text": "feels",
+          "start": 5.085,
+          "end": 5.37
+        }
+      ]
+    },
+    {
+      "start": 5.37,
+      "end": 6.913,
+      "text": "THREATENED, YOUR BRAIN PUSHES",
+      "words": [
+        {
+          "text": "threatened,",
+          "start": 5.37,
+          "end": 6.056
+        },
+        {
+          "text": "your",
+          "start": 6.056,
+          "end": 6.285
+        },
+        {
+          "text": "brain",
+          "start": 6.285,
+          "end": 6.57
+        },
+        {
+          "text": "pushes",
+          "start": 6.57,
+          "end": 6.913
+        }
+      ]
+    },
+    {
+      "start": 6.913,
+      "end": 7.427,
+      "text": "BACK.",
+      "words": [
+        {
+          "text": "back.",
+          "start": 6.913,
+          "end": 7.427
+        }
+      ]
+    },
+    {
+      "start": 7.427,
+      "end": 8.741,
+      "text": "THAT'S WHY FORBIDDEN THINGS",
+      "words": [
+        {
+          "text": "That's",
+          "start": 7.427,
+          "end": 7.713
+        },
+        {
+          "text": "why",
+          "start": 7.713,
+          "end": 7.884
+        },
+        {
+          "text": "forbidden",
+          "start": 7.884,
+          "end": 8.398
+        },
+        {
+          "text": "things",
+          "start": 8.398,
+          "end": 8.741
+        }
+      ]
+    },
+    {
+      "start": 8.741,
+      "end": 10.112,
+      "text": "FEEL IRRESISTIBLE, AND WHY",
+      "words": [
+        {
+          "text": "feel",
+          "start": 8.741,
+          "end": 8.97
+        },
+        {
+          "text": "irresistible,",
+          "start": 8.97,
+          "end": 9.77
+        },
+        {
+          "text": "and",
+          "start": 9.77,
+          "end": 9.941
+        },
+        {
+          "text": "why",
+          "start": 9.941,
+          "end": 10.112
+        }
+      ]
+    },
+    {
+      "start": 10.112,
+      "end": 11.369,
+      "text": "STRICT RULES OFTEN CREATE",
+      "words": [
+        {
+          "text": "strict",
+          "start": 10.112,
+          "end": 10.455
+        },
+        {
+          "text": "rules",
+          "start": 10.455,
+          "end": 10.741
+        },
+        {
+          "text": "often",
+          "start": 10.741,
+          "end": 11.026
+        },
+        {
+          "text": "create",
+          "start": 11.026,
+          "end": 11.369
+        }
+      ]
+    },
+    {
+      "start": 11.369,
+      "end": 11.998,
+      "text": "REBELS.",
+      "words": [
+        {
+          "text": "rebels.",
+          "start": 11.369,
+          "end": 11.998
+        }
+      ]
+    },
+    {
+      "start": 11.998,
+      "end": 13.255,
+      "text": "TO CHANGE SOMEONE'S MIND,",
+      "words": [
+        {
+          "text": "To",
+          "start": 11.998,
+          "end": 12.112
+        },
+        {
+          "text": "change",
+          "start": 12.112,
+          "end": 12.455
+        },
+        {
+          "text": "someone's",
+          "start": 12.455,
+          "end": 12.912
+        },
+        {
+          "text": "mind,",
+          "start": 12.912,
+          "end": 13.255
+        }
+      ]
+    },
+    {
+      "start": 13.255,
+      "end": 14.397,
+      "text": "OFFER A CHOICE INSTEAD",
+      "words": [
+        {
+          "text": "offer",
+          "start": 13.255,
+          "end": 13.54
+        },
+        {
+          "text": "a",
+          "start": 13.54,
+          "end": 13.655
+        },
+        {
+          "text": "choice",
+          "start": 13.655,
+          "end": 13.997
+        },
+        {
+          "text": "instead",
+          "start": 13.997,
+          "end": 14.397
+        }
+      ]
+    },
+    {
+      "start": 14.397,
+      "end": 15.197,
+      "text": "OF AN ORDER.",
+      "words": [
+        {
+          "text": "of",
+          "start": 14.397,
+          "end": 14.512
+        },
+        {
+          "text": "an",
+          "start": 14.512,
+          "end": 14.626
+        },
+        {
+          "text": "order.",
+          "start": 14.626,
+          "end": 15.197
+        }
+      ]
+    },
+    {
+      "start": 15.197,
+      "end": 16.34,
+      "text": "WHAT DID SOMEONE FORBID",
+      "words": [
+        {
+          "text": "What",
+          "start": 15.197,
+          "end": 15.426
+        },
+        {
+          "text": "did",
+          "start": 15.426,
+          "end": 15.597
+        },
+        {
+          "text": "someone",
+          "start": 15.597,
+          "end": 15.997
+        },
+        {
+          "text": "forbid",
+          "start": 15.997,
+          "end": 16.34
+        }
+      ]
+    },
+    {
+      "start": 16.34,
+      "end": 17.197,
+      "text": "YOU THAT YOU STILL",
+      "words": [
+        {
+          "text": "you",
+          "start": 16.34,
+          "end": 16.511
+        },
+        {
+          "text": "that",
+          "start": 16.511,
+          "end": 16.74
+        },
+        {
+          "text": "you",
+          "start": 16.74,
+          "end": 16.911
+        },
+        {
+          "text": "still",
+          "start": 16.911,
+          "end": 17.197
+        }
+      ]
+    },
+    {
+      "start": 17.197,
+      "end": 18.168,
+      "text": "SECRETLY WANT?",
+      "words": [
+        {
+          "text": "secretly",
+          "start": 17.197,
+          "end": 17.654
+        },
+        {
+          "text": "want?",
+          "start": 17.654,
+          "end": 18.168
+        }
+      ]
+    }
+  ]
+}
