@@ -1,0 +1,485 @@
+{
+  "video_id": "mindscribble_039",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 21,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.128,
+      "text": "SOMEONE'S BELIEF IN YOU",
+      "words": [
+        {
+          "text": "Someone's",
+          "start": 0.0,
+          "end": 0.475
+        },
+        {
+          "text": "belief",
+          "start": 0.475,
+          "end": 0.831
+        },
+        {
+          "text": "in",
+          "start": 0.831,
+          "end": 0.95
+        },
+        {
+          "text": "you",
+          "start": 0.95,
+          "end": 1.128
+        }
+      ]
+    },
+    {
+      "start": 1.128,
+      "end": 2.019,
+      "text": "CAN CHANGE HOW YOU",
+      "words": [
+        {
+          "text": "can",
+          "start": 1.128,
+          "end": 1.306
+        },
+        {
+          "text": "change",
+          "start": 1.306,
+          "end": 1.662
+        },
+        {
+          "text": "how",
+          "start": 1.662,
+          "end": 1.841
+        },
+        {
+          "text": "you",
+          "start": 1.841,
+          "end": 2.019
+        }
+      ]
+    },
+    {
+      "start": 2.019,
+      "end": 2.731,
+      "text": "PERFORM.",
+      "words": [
+        {
+          "text": "perform.",
+          "start": 2.019,
+          "end": 2.731
+        }
+      ]
+    },
+    {
+      "start": 2.731,
+      "end": 3.74,
+      "text": "IN A FAMOUS STUDY,",
+      "words": [
+        {
+          "text": "In",
+          "start": 2.731,
+          "end": 2.85
+        },
+        {
+          "text": "a",
+          "start": 2.85,
+          "end": 2.969
+        },
+        {
+          "text": "famous",
+          "start": 2.969,
+          "end": 3.325
+        },
+        {
+          "text": "study,",
+          "start": 3.325,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "start": 3.74,
+      "end": 4.928,
+      "text": "TEACHERS WERE TOLD SOME",
+      "words": [
+        {
+          "text": "teachers",
+          "start": 3.74,
+          "end": 4.215
+        },
+        {
+          "text": "were",
+          "start": 4.215,
+          "end": 4.453
+        },
+        {
+          "text": "told",
+          "start": 4.453,
+          "end": 4.69
+        },
+        {
+          "text": "some",
+          "start": 4.69,
+          "end": 4.928
+        }
+      ]
+    },
+    {
+      "start": 4.928,
+      "end": 6.056,
+      "text": "STUDENTS WERE ABOUT TO",
+      "words": [
+        {
+          "text": "students",
+          "start": 4.928,
+          "end": 5.403
+        },
+        {
+          "text": "were",
+          "start": 5.403,
+          "end": 5.64
+        },
+        {
+          "text": "about",
+          "start": 5.64,
+          "end": 5.937
+        },
+        {
+          "text": "to",
+          "start": 5.937,
+          "end": 6.056
+        }
+      ]
+    },
+    {
+      "start": 6.056,
+      "end": 6.65,
+      "text": "BLOOM.",
+      "words": [
+        {
+          "text": "bloom.",
+          "start": 6.056,
+          "end": 6.65
+        }
+      ]
+    },
+    {
+      "start": 6.65,
+      "end": 8.015,
+      "text": "THOSE STUDENTS WERE CHOSEN",
+      "words": [
+        {
+          "text": "Those",
+          "start": 6.65,
+          "end": 6.947
+        },
+        {
+          "text": "students",
+          "start": 6.947,
+          "end": 7.421
+        },
+        {
+          "text": "were",
+          "start": 7.421,
+          "end": 7.659
+        },
+        {
+          "text": "chosen",
+          "start": 7.659,
+          "end": 8.015
+        }
+      ]
+    },
+    {
+      "start": 8.015,
+      "end": 8.787,
+      "text": "AT RANDOM.",
+      "words": [
+        {
+          "text": "at",
+          "start": 8.015,
+          "end": 8.134
+        },
+        {
+          "text": "random.",
+          "start": 8.134,
+          "end": 8.787
+        }
+      ]
+    },
+    {
+      "start": 8.787,
+      "end": 9.856,
+      "text": "SOME OF THEM IMPROVED",
+      "words": [
+        {
+          "text": "Some",
+          "start": 8.787,
+          "end": 9.025
+        },
+        {
+          "text": "of",
+          "start": 9.025,
+          "end": 9.143
+        },
+        {
+          "text": "them",
+          "start": 9.143,
+          "end": 9.381
+        },
+        {
+          "text": "improved",
+          "start": 9.381,
+          "end": 9.856
+        }
+      ]
+    },
+    {
+      "start": 9.856,
+      "end": 10.39,
+      "text": "MORE.",
+      "words": [
+        {
+          "text": "more.",
+          "start": 9.856,
+          "end": 10.39
+        }
+      ]
+    },
+    {
+      "start": 10.39,
+      "end": 11.578,
+      "text": "TEACHERS GAVE THEM MORE",
+      "words": [
+        {
+          "text": "Teachers",
+          "start": 10.39,
+          "end": 10.865
+        },
+        {
+          "text": "gave",
+          "start": 10.865,
+          "end": 11.103
+        },
+        {
+          "text": "them",
+          "start": 11.103,
+          "end": 11.34
+        },
+        {
+          "text": "more",
+          "start": 11.34,
+          "end": 11.578
+        }
+      ]
+    },
+    {
+      "start": 11.578,
+      "end": 13.299,
+      "text": "ATTENTION, MORE PATIENCE, MORE",
+      "words": [
+        {
+          "text": "attention,",
+          "start": 11.578,
+          "end": 12.231
+        },
+        {
+          "text": "more",
+          "start": 12.231,
+          "end": 12.468
+        },
+        {
+          "text": "patience,",
+          "start": 12.468,
+          "end": 13.062
+        },
+        {
+          "text": "more",
+          "start": 13.062,
+          "end": 13.299
+        }
+      ]
+    },
+    {
+      "start": 13.299,
+      "end": 14.665,
+      "text": "BELIEF, AND BELIEF BECAME",
+      "words": [
+        {
+          "text": "belief,",
+          "start": 13.299,
+          "end": 13.774
+        },
+        {
+          "text": "and",
+          "start": 13.774,
+          "end": 13.952
+        },
+        {
+          "text": "belief",
+          "start": 13.952,
+          "end": 14.309
+        },
+        {
+          "text": "became",
+          "start": 14.309,
+          "end": 14.665
+        }
+      ]
+    },
+    {
+      "start": 14.665,
+      "end": 15.377,
+      "text": "RESULTS.",
+      "words": [
+        {
+          "text": "results.",
+          "start": 14.665,
+          "end": 15.377
+        }
+      ]
+    },
+    {
+      "start": 15.377,
+      "end": 16.327,
+      "text": "IT WORKS IN REVERSE",
+      "words": [
+        {
+          "text": "It",
+          "start": 15.377,
+          "end": 15.496
+        },
+        {
+          "text": "works",
+          "start": 15.496,
+          "end": 15.793
+        },
+        {
+          "text": "in",
+          "start": 15.793,
+          "end": 15.912
+        },
+        {
+          "text": "reverse",
+          "start": 15.912,
+          "end": 16.327
+        }
+      ]
+    },
+    {
+      "start": 16.327,
+      "end": 16.802,
+      "text": "TOO.",
+      "words": [
+        {
+          "text": "too.",
+          "start": 16.327,
+          "end": 16.802
+        }
+      ]
+    },
+    {
+      "start": 16.802,
+      "end": 18.405,
+      "text": "LOW EXPECTATIONS QUIETLY BUILD",
+      "words": [
+        {
+          "text": "Low",
+          "start": 16.802,
+          "end": 16.98
+        },
+        {
+          "text": "expectations",
+          "start": 16.98,
+          "end": 17.693
+        },
+        {
+          "text": "quietly",
+          "start": 17.693,
+          "end": 18.108
+        },
+        {
+          "text": "build",
+          "start": 18.108,
+          "end": 18.405
+        }
+      ]
+    },
+    {
+      "start": 18.405,
+      "end": 19.355,
+      "text": "LOW CEILINGS.",
+      "words": [
+        {
+          "text": "low",
+          "start": 18.405,
+          "end": 18.583
+        },
+        {
+          "text": "ceilings.",
+          "start": 18.583,
+          "end": 19.355
+        }
+      ]
+    },
+    {
+      "start": 19.355,
+      "end": 20.78,
+      "text": "WHO ARE YOU UNDERESTIMATING",
+      "words": [
+        {
+          "text": "Who",
+          "start": 19.355,
+          "end": 19.533
+        },
+        {
+          "text": "are",
+          "start": 19.533,
+          "end": 19.711
+        },
+        {
+          "text": "you",
+          "start": 19.711,
+          "end": 19.89
+        },
+        {
+          "text": "underestimating",
+          "start": 19.89,
+          "end": 20.78
+        }
+      ]
+    },
+    {
+      "start": 20.78,
+      "end": 21.552,
+      "text": "RIGHT NOW?",
+      "words": [
+        {
+          "text": "right",
+          "start": 20.78,
+          "end": 21.077
+        },
+        {
+          "text": "now?",
+          "start": 21.077,
+          "end": 21.552
+        }
+      ]
+    }
+  ]
+}
