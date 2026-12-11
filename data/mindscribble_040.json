@@ -14,19 +14,19 @@
       "scene_id": 1,
       "narration": "You feel like your anxiety is written all over your face. It isn't.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a speaker at a podium with a visible storm of dark clouds swirling inside their chest, their outer face calm. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
       "narration": "It's called the illusion of transparency: we overestimate how well others can read our inner feelings.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person standing calmly at a window seen from outside, the room behind them a chaotic indoor storm. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "In experiments, speakers rated themselves as visibly nervous. Audiences barely noticed.",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a speaker facing an audience of calm, slightly blurred listeners, soft stage light. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -38,7 +38,7 @@
       "scene_id": 5,
       "narration": "What would you do if you truly trusted that?",
       "image_prompt": "Cinematic vertical 9:16, moody teal-and-amber colour grade, 35mm film grain, shallow depth of field, high contrast, premium documentary look: a person stepping confidently into a warm stage spotlight. Pure visual storytelling only. Absolutely no text, no typography, no letters, no words, no numbers, no captions, no subtitles, no logos, no watermarks, no labels, no UI elements. Communicate the concept entirely through cinematic imagery, human expressions, body language, lighting, and visual symbolism.",
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
