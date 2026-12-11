@@ -1,0 +1,307 @@
+[
+  {
+    "word": "The",
+    "start": 0,
+    "end": 0.192
+  },
+  {
+    "word": "more",
+    "start": 0.192,
+    "end": 0.449
+  },
+  {
+    "word": "people",
+    "start": 0.449,
+    "end": 0.834
+  },
+  {
+    "word": "who",
+    "start": 0.834,
+    "end": 1.026
+  },
+  {
+    "word": "witness",
+    "start": 1.026,
+    "end": 1.475
+  },
+  {
+    "word": "an",
+    "start": 1.475,
+    "end": 1.603
+  },
+  {
+    "word": "emergency,",
+    "start": 1.603,
+    "end": 2.309
+  },
+  {
+    "word": "the",
+    "start": 2.309,
+    "end": 2.501
+  },
+  {
+    "word": "less",
+    "start": 2.501,
+    "end": 2.758
+  },
+  {
+    "word": "likely",
+    "start": 2.758,
+    "end": 3.143
+  },
+  {
+    "word": "anyone",
+    "start": 3.143,
+    "end": 3.528
+  },
+  {
+    "word": "helps.",
+    "start": 3.528,
+    "end": 4.169
+  },
+  {
+    "word": "It's",
+    "start": 4.169,
+    "end": 4.361
+  },
+  {
+    "word": "the",
+    "start": 4.361,
+    "end": 4.554
+  },
+  {
+    "word": "bystander",
+    "start": 4.554,
+    "end": 5.131
+  },
+  {
+    "word": "effect.",
+    "start": 5.131,
+    "end": 5.837
+  },
+  {
+    "word": "Everyone",
+    "start": 5.837,
+    "end": 6.35
+  },
+  {
+    "word": "assumes",
+    "start": 6.35,
+    "end": 6.799
+  },
+  {
+    "word": "someone",
+    "start": 6.799,
+    "end": 7.248
+  },
+  {
+    "word": "else",
+    "start": 7.248,
+    "end": 7.504
+  },
+  {
+    "word": "will",
+    "start": 7.504,
+    "end": 7.761
+  },
+  {
+    "word": "act.",
+    "start": 7.761,
+    "end": 8.274
+  },
+  {
+    "word": "Psychologists",
+    "start": 8.274,
+    "end": 9.108
+  },
+  {
+    "word": "call",
+    "start": 9.108,
+    "end": 9.364
+  },
+  {
+    "word": "it",
+    "start": 9.364,
+    "end": 9.493
+  },
+  {
+    "word": "diffusion",
+    "start": 9.493,
+    "end": 10.07
+  },
+  {
+    "word": "of",
+    "start": 10.07,
+    "end": 10.198
+  },
+  {
+    "word": "responsibility.",
+    "start": 10.198,
+    "end": 11.417
+  },
+  {
+    "word": "In",
+    "start": 11.417,
+    "end": 11.545
+  },
+  {
+    "word": "classic",
+    "start": 11.545,
+    "end": 11.994
+  },
+  {
+    "word": "experiments,",
+    "start": 11.994,
+    "end": 12.828
+  },
+  {
+    "word": "people",
+    "start": 12.828,
+    "end": 13.213
+  },
+  {
+    "word": "alone",
+    "start": 13.213,
+    "end": 13.533
+  },
+  {
+    "word": "usually",
+    "start": 13.533,
+    "end": 13.982
+  },
+  {
+    "word": "helped.",
+    "start": 13.982,
+    "end": 14.688
+  },
+  {
+    "word": "In",
+    "start": 14.688,
+    "end": 14.816
+  },
+  {
+    "word": "groups,",
+    "start": 14.816,
+    "end": 15.329
+  },
+  {
+    "word": "far",
+    "start": 15.329,
+    "end": 15.522
+  },
+  {
+    "word": "fewer",
+    "start": 15.522,
+    "end": 15.842
+  },
+  {
+    "word": "did.",
+    "start": 15.842,
+    "end": 16.355
+  },
+  {
+    "word": "The",
+    "start": 16.355,
+    "end": 16.548
+  },
+  {
+    "word": "fix",
+    "start": 16.548,
+    "end": 16.74
+  },
+  {
+    "word": "is",
+    "start": 16.74,
+    "end": 16.869
+  },
+  {
+    "word": "simple:",
+    "start": 16.869,
+    "end": 17.382
+  },
+  {
+    "word": "point",
+    "start": 17.382,
+    "end": 17.702
+  },
+  {
+    "word": "at",
+    "start": 17.702,
+    "end": 17.831
+  },
+  {
+    "word": "one",
+    "start": 17.831,
+    "end": 18.023
+  },
+  {
+    "word": "person",
+    "start": 18.023,
+    "end": 18.408
+  },
+  {
+    "word": "and",
+    "start": 18.408,
+    "end": 18.6
+  },
+  {
+    "word": "say,",
+    "start": 18.6,
+    "end": 18.921
+  },
+  {
+    "word": "you,",
+    "start": 18.921,
+    "end": 19.242
+  },
+  {
+    "word": "call",
+    "start": 19.242,
+    "end": 19.498
+  },
+  {
+    "word": "for",
+    "start": 19.498,
+    "end": 19.691
+  },
+  {
+    "word": "help.",
+    "start": 19.691,
+    "end": 20.268
+  },
+  {
+    "word": "Would",
+    "start": 20.268,
+    "end": 20.589
+  },
+  {
+    "word": "you",
+    "start": 20.589,
+    "end": 20.781
+  },
+  {
+    "word": "be",
+    "start": 20.781,
+    "end": 20.909
+  },
+  {
+    "word": "the",
+    "start": 20.909,
+    "end": 21.102
+  },
+  {
+    "word": "first",
+    "start": 21.102,
+    "end": 21.422
+  },
+  {
+    "word": "to",
+    "start": 21.422,
+    "end": 21.551
+  },
+  {
+    "word": "move?",
+    "start": 21.551,
+    "end": 22.128
+  }
+]
