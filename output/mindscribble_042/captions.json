@@ -1,0 +1,454 @@
+{
+  "video_id": "mindscribble_042",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.77,
+      "text": "WHY DOES ONE OLD",
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.178
+        },
+        {
+          "text": "does",
+          "start": 0.178,
+          "end": 0.415
+        },
+        {
+          "text": "one",
+          "start": 0.415,
+          "end": 0.592
+        },
+        {
+          "text": "old",
+          "start": 0.592,
+          "end": 0.77
+        }
+      ]
+    },
+    {
+      "start": 0.77,
+      "end": 1.895,
+      "text": "SONG TAKE YOU STRAIGHT",
+      "words": [
+        {
+          "text": "song",
+          "start": 0.77,
+          "end": 1.007
+        },
+        {
+          "text": "take",
+          "start": 1.007,
+          "end": 1.244
+        },
+        {
+          "text": "you",
+          "start": 1.244,
+          "end": 1.421
+        },
+        {
+          "text": "straight",
+          "start": 1.421,
+          "end": 1.895
+        }
+      ]
+    },
+    {
+      "start": 1.895,
+      "end": 3.257,
+      "text": "BACK TO BEING SIXTEEN?",
+      "words": [
+        {
+          "text": "back",
+          "start": 1.895,
+          "end": 2.132
+        },
+        {
+          "text": "to",
+          "start": 2.132,
+          "end": 2.25
+        },
+        {
+          "text": "being",
+          "start": 2.25,
+          "end": 2.546
+        },
+        {
+          "text": "sixteen?",
+          "start": 2.546,
+          "end": 3.257
+        }
+      ]
+    },
+    {
+      "start": 3.257,
+      "end": 4.56,
+      "text": "PSYCHOLOGISTS CALL IT THE",
+      "words": [
+        {
+          "text": "Psychologists",
+          "start": 3.257,
+          "end": 4.027
+        },
+        {
+          "text": "call",
+          "start": 4.027,
+          "end": 4.264
+        },
+        {
+          "text": "it",
+          "start": 4.264,
+          "end": 4.382
+        },
+        {
+          "text": "the",
+          "start": 4.382,
+          "end": 4.56
+        }
+      ]
+    },
+    {
+      "start": 4.56,
+      "end": 5.804,
+      "text": "REMINISCENCE BUMP.",
+      "words": [
+        {
+          "text": "reminiscence",
+          "start": 4.56,
+          "end": 5.271
+        },
+        {
+          "text": "bump.",
+          "start": 5.271,
+          "end": 5.804
+        }
+      ]
+    },
+    {
+      "start": 5.804,
+      "end": 6.87,
+      "text": "WE REMEMBER OUR TEENS",
+      "words": [
+        {
+          "text": "We",
+          "start": 5.804,
+          "end": 5.922
+        },
+        {
+          "text": "remember",
+          "start": 5.922,
+          "end": 6.396
+        },
+        {
+          "text": "our",
+          "start": 6.396,
+          "end": 6.574
+        },
+        {
+          "text": "teens",
+          "start": 6.574,
+          "end": 6.87
+        }
+      ]
+    },
+    {
+      "start": 6.87,
+      "end": 8.054,
+      "text": "AND EARLY TWENTIES MORE",
+      "words": [
+        {
+          "text": "and",
+          "start": 6.87,
+          "end": 7.047
+        },
+        {
+          "text": "early",
+          "start": 7.047,
+          "end": 7.343
+        },
+        {
+          "text": "twenties",
+          "start": 7.343,
+          "end": 7.817
+        },
+        {
+          "text": "more",
+          "start": 7.817,
+          "end": 8.054
+        }
+      ]
+    },
+    {
+      "start": 8.054,
+      "end": 9.179,
+      "text": "VIVIDLY THAN ANY OTHER",
+      "words": [
+        {
+          "text": "vividly",
+          "start": 8.054,
+          "end": 8.469
+        },
+        {
+          "text": "than",
+          "start": 8.469,
+          "end": 8.705
+        },
+        {
+          "text": "any",
+          "start": 8.705,
+          "end": 8.883
+        },
+        {
+          "text": "other",
+          "start": 8.883,
+          "end": 9.179
+        }
+      ]
+    },
+    {
+      "start": 9.179,
+      "end": 9.712,
+      "text": "TIME.",
+      "words": [
+        {
+          "text": "time.",
+          "start": 9.179,
+          "end": 9.712
+        }
+      ]
+    },
+    {
+      "start": 9.712,
+      "end": 10.719,
+      "text": "THOSE YEARS ARE FULL",
+      "words": [
+        {
+          "text": "Those",
+          "start": 9.712,
+          "end": 10.008
+        },
+        {
+          "text": "years",
+          "start": 10.008,
+          "end": 10.304
+        },
+        {
+          "text": "are",
+          "start": 10.304,
+          "end": 10.482
+        },
+        {
+          "text": "full",
+          "start": 10.482,
+          "end": 10.719
+        }
+      ]
+    },
+    {
+      "start": 10.719,
+      "end": 11.726,
+      "text": "OF FIRSTS, AND YOUR",
+      "words": [
+        {
+          "text": "of",
+          "start": 10.719,
+          "end": 10.837
+        },
+        {
+          "text": "firsts,",
+          "start": 10.837,
+          "end": 11.311
+        },
+        {
+          "text": "and",
+          "start": 11.311,
+          "end": 11.489
+        },
+        {
+          "text": "your",
+          "start": 11.489,
+          "end": 11.726
+        }
+      ]
+    },
+    {
+      "start": 11.726,
+      "end": 12.732,
+      "text": "BRAIN TAGS FIRSTS AS",
+      "words": [
+        {
+          "text": "brain",
+          "start": 11.726,
+          "end": 12.022
+        },
+        {
+          "text": "tags",
+          "start": 12.022,
+          "end": 12.259
+        },
+        {
+          "text": "firsts",
+          "start": 12.259,
+          "end": 12.614
+        },
+        {
+          "text": "as",
+          "start": 12.614,
+          "end": 12.732
+        }
+      ]
+    },
+    {
+      "start": 12.732,
+      "end": 13.562,
+      "text": "IMPORTANT.",
+      "words": [
+        {
+          "text": "important.",
+          "start": 12.732,
+          "end": 13.562
+        }
+      ]
+    },
+    {
+      "start": 13.562,
+      "end": 14.331,
+      "text": "MUSIC IS THE KEY",
+      "words": [
+        {
+          "text": "Music",
+          "start": 13.562,
+          "end": 13.858
+        },
+        {
+          "text": "is",
+          "start": 13.858,
+          "end": 13.976
+        },
+        {
+          "text": "the",
+          "start": 13.976,
+          "end": 14.154
+        },
+        {
+          "text": "key",
+          "start": 14.154,
+          "end": 14.331
+        }
+      ]
+    },
+    {
+      "start": 14.331,
+      "end": 15.457,
+      "text": "THAT UNLOCKS THE WHOLE",
+      "words": [
+        {
+          "text": "that",
+          "start": 14.331,
+          "end": 14.568
+        },
+        {
+          "text": "unlocks",
+          "start": 14.568,
+          "end": 14.983
+        },
+        {
+          "text": "the",
+          "start": 14.983,
+          "end": 15.161
+        },
+        {
+          "text": "whole",
+          "start": 15.161,
+          "end": 15.457
+        }
+      ]
+    },
+    {
+      "start": 15.457,
+      "end": 15.99,
+      "text": "ROOM.",
+      "words": [
+        {
+          "text": "room.",
+          "start": 15.457,
+          "end": 15.99
+        }
+      ]
+    },
+    {
+      "start": 15.99,
+      "end": 16.937,
+      "text": "WHAT'S THE SONG THAT",
+      "words": [
+        {
+          "text": "What's",
+          "start": 15.99,
+          "end": 16.286
+        },
+        {
+          "text": "the",
+          "start": 16.286,
+          "end": 16.463
+        },
+        {
+          "text": "song",
+          "start": 16.463,
+          "end": 16.7
+        },
+        {
+          "text": "that",
+          "start": 16.7,
+          "end": 16.937
+        }
+      ]
+    },
+    {
+      "start": 16.937,
+      "end": 18.24,
+      "text": "STILL PULLS YOU BACK?",
+      "words": [
+        {
+          "text": "still",
+          "start": 16.937,
+          "end": 17.233
+        },
+        {
+          "text": "pulls",
+          "start": 17.233,
+          "end": 17.529
+        },
+        {
+          "text": "you",
+          "start": 17.529,
+          "end": 17.707
+        },
+        {
+          "text": "back?",
+          "start": 17.707,
+          "end": 18.24
+        }
+      ]
+    }
+  ]
+}

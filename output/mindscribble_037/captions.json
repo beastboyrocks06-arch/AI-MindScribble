@@ -1,0 +1,454 @@
+{
+  "video_id": "mindscribble_037",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.026,
+      "text": "THE MORE PEOPLE WHO",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.192
+        },
+        {
+          "text": "more",
+          "start": 0.192,
+          "end": 0.449
+        },
+        {
+          "text": "people",
+          "start": 0.449,
+          "end": 0.834
+        },
+        {
+          "text": "who",
+          "start": 0.834,
+          "end": 1.026
+        }
+      ]
+    },
+    {
+      "start": 1.026,
+      "end": 2.501,
+      "text": "WITNESS AN EMERGENCY, THE",
+      "words": [
+        {
+          "text": "witness",
+          "start": 1.026,
+          "end": 1.475
+        },
+        {
+          "text": "an",
+          "start": 1.475,
+          "end": 1.603
+        },
+        {
+          "text": "emergency,",
+          "start": 1.603,
+          "end": 2.309
+        },
+        {
+          "text": "the",
+          "start": 2.309,
+          "end": 2.501
+        }
+      ]
+    },
+    {
+      "start": 2.501,
+      "end": 4.169,
+      "text": "LESS LIKELY ANYONE HELPS.",
+      "words": [
+        {
+          "text": "less",
+          "start": 2.501,
+          "end": 2.758
+        },
+        {
+          "text": "likely",
+          "start": 2.758,
+          "end": 3.143
+        },
+        {
+          "text": "anyone",
+          "start": 3.143,
+          "end": 3.528
+        },
+        {
+          "text": "helps.",
+          "start": 3.528,
+          "end": 4.169
+        }
+      ]
+    },
+    {
+      "start": 4.169,
+      "end": 5.837,
+      "text": "IT'S THE BYSTANDER EFFECT.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 4.169,
+          "end": 4.361
+        },
+        {
+          "text": "the",
+          "start": 4.361,
+          "end": 4.554
+        },
+        {
+          "text": "bystander",
+          "start": 4.554,
+          "end": 5.131
+        },
+        {
+          "text": "effect.",
+          "start": 5.131,
+          "end": 5.837
+        }
+      ]
+    },
+    {
+      "start": 5.837,
+      "end": 7.504,
+      "text": "EVERYONE ASSUMES SOMEONE ELSE",
+      "words": [
+        {
+          "text": "Everyone",
+          "start": 5.837,
+          "end": 6.35
+        },
+        {
+          "text": "assumes",
+          "start": 6.35,
+          "end": 6.799
+        },
+        {
+          "text": "someone",
+          "start": 6.799,
+          "end": 7.248
+        },
+        {
+          "text": "else",
+          "start": 7.248,
+          "end": 7.504
+        }
+      ]
+    },
+    {
+      "start": 7.504,
+      "end": 8.274,
+      "text": "WILL ACT.",
+      "words": [
+        {
+          "text": "will",
+          "start": 7.504,
+          "end": 7.761
+        },
+        {
+          "text": "act.",
+          "start": 7.761,
+          "end": 8.274
+        }
+      ]
+    },
+    {
+      "start": 8.274,
+      "end": 10.07,
+      "text": "PSYCHOLOGISTS CALL IT DIFFUSION",
+      "words": [
+        {
+          "text": "Psychologists",
+          "start": 8.274,
+          "end": 9.108
+        },
+        {
+          "text": "call",
+          "start": 9.108,
+          "end": 9.364
+        },
+        {
+          "text": "it",
+          "start": 9.364,
+          "end": 9.493
+        },
+        {
+          "text": "diffusion",
+          "start": 9.493,
+          "end": 10.07
+        }
+      ]
+    },
+    {
+      "start": 10.07,
+      "end": 11.417,
+      "text": "OF RESPONSIBILITY.",
+      "words": [
+        {
+          "text": "of",
+          "start": 10.07,
+          "end": 10.198
+        },
+        {
+          "text": "responsibility.",
+          "start": 10.198,
+          "end": 11.417
+        }
+      ]
+    },
+    {
+      "start": 11.417,
+      "end": 13.213,
+      "text": "IN CLASSIC EXPERIMENTS, PEOPLE",
+      "words": [
+        {
+          "text": "In",
+          "start": 11.417,
+          "end": 11.545
+        },
+        {
+          "text": "classic",
+          "start": 11.545,
+          "end": 11.994
+        },
+        {
+          "text": "experiments,",
+          "start": 11.994,
+          "end": 12.828
+        },
+        {
+          "text": "people",
+          "start": 12.828,
+          "end": 13.213
+        }
+      ]
+    },
+    {
+      "start": 13.213,
+      "end": 14.688,
+      "text": "ALONE USUALLY HELPED.",
+      "words": [
+        {
+          "text": "alone",
+          "start": 13.213,
+          "end": 13.533
+        },
+        {
+          "text": "usually",
+          "start": 13.533,
+          "end": 13.982
+        },
+        {
+          "text": "helped.",
+          "start": 13.982,
+          "end": 14.688
+        }
+      ]
+    },
+    {
+      "start": 14.688,
+      "end": 15.842,
+      "text": "IN GROUPS, FAR FEWER",
+      "words": [
+        {
+          "text": "In",
+          "start": 14.688,
+          "end": 14.816
+        },
+        {
+          "text": "groups,",
+          "start": 14.816,
+          "end": 15.329
+        },
+        {
+          "text": "far",
+          "start": 15.329,
+          "end": 15.522
+        },
+        {
+          "text": "fewer",
+          "start": 15.522,
+          "end": 15.842
+        }
+      ]
+    },
+    {
+      "start": 15.842,
+      "end": 16.355,
+      "text": "DID.",
+      "words": [
+        {
+          "text": "did.",
+          "start": 15.842,
+          "end": 16.355
+        }
+      ]
+    },
+    {
+      "start": 16.355,
+      "end": 17.382,
+      "text": "THE FIX IS SIMPLE:",
+      "words": [
+        {
+          "text": "The",
+          "start": 16.355,
+          "end": 16.548
+        },
+        {
+          "text": "fix",
+          "start": 16.548,
+          "end": 16.74
+        },
+        {
+          "text": "is",
+          "start": 16.74,
+          "end": 16.869
+        },
+        {
+          "text": "simple:",
+          "start": 16.869,
+          "end": 17.382
+        }
+      ]
+    },
+    {
+      "start": 17.382,
+      "end": 18.408,
+      "text": "POINT AT ONE PERSON",
+      "words": [
+        {
+          "text": "point",
+          "start": 17.382,
+          "end": 17.702
+        },
+        {
+          "text": "at",
+          "start": 17.702,
+          "end": 17.831
+        },
+        {
+          "text": "one",
+          "start": 17.831,
+          "end": 18.023
+        },
+        {
+          "text": "person",
+          "start": 18.023,
+          "end": 18.408
+        }
+      ]
+    },
+    {
+      "start": 18.408,
+      "end": 19.498,
+      "text": "AND SAY, YOU, CALL",
+      "words": [
+        {
+          "text": "and",
+          "start": 18.408,
+          "end": 18.6
+        },
+        {
+          "text": "say,",
+          "start": 18.6,
+          "end": 18.921
+        },
+        {
+          "text": "you,",
+          "start": 18.921,
+          "end": 19.242
+        },
+        {
+          "text": "call",
+          "start": 19.242,
+          "end": 19.498
+        }
+      ]
+    },
+    {
+      "start": 19.498,
+      "end": 20.268,
+      "text": "FOR HELP.",
+      "words": [
+        {
+          "text": "for",
+          "start": 19.498,
+          "end": 19.691
+        },
+        {
+          "text": "help.",
+          "start": 19.691,
+          "end": 20.268
+        }
+      ]
+    },
+    {
+      "start": 20.268,
+      "end": 21.102,
+      "text": "WOULD YOU BE THE",
+      "words": [
+        {
+          "text": "Would",
+          "start": 20.268,
+          "end": 20.589
+        },
+        {
+          "text": "you",
+          "start": 20.589,
+          "end": 20.781
+        },
+        {
+          "text": "be",
+          "start": 20.781,
+          "end": 20.909
+        },
+        {
+          "text": "the",
+          "start": 20.909,
+          "end": 21.102
+        }
+      ]
+    },
+    {
+      "start": 21.102,
+      "end": 22.128,
+      "text": "FIRST TO MOVE?",
+      "words": [
+        {
+          "text": "first",
+          "start": 21.102,
+          "end": 21.422
+        },
+        {
+          "text": "to",
+          "start": 21.422,
+          "end": 21.551
+        },
+        {
+          "text": "move?",
+          "start": 21.551,
+          "end": 22.128
+        }
+      ]
+    }
+  ]
+}
