@@ -1,0 +1,317 @@
+[
+  {
+    "word": "You",
+    "start": 0,
+    "end": 0.177
+  },
+  {
+    "word": "don't",
+    "start": 0.177,
+    "end": 0.413
+  },
+  {
+    "word": "remember",
+    "start": 0.413,
+    "end": 0.885
+  },
+  {
+    "word": "experiences",
+    "start": 0.885,
+    "end": 1.534
+  },
+  {
+    "word": "the",
+    "start": 1.534,
+    "end": 1.711
+  },
+  {
+    "word": "way",
+    "start": 1.711,
+    "end": 1.888
+  },
+  {
+    "word": "they",
+    "start": 1.888,
+    "end": 2.123
+  },
+  {
+    "word": "happened.",
+    "start": 2.123,
+    "end": 2.89
+  },
+  {
+    "word": "Psychologist",
+    "start": 2.89,
+    "end": 3.598
+  },
+  {
+    "word": "Daniel",
+    "start": 3.598,
+    "end": 3.952
+  },
+  {
+    "word": "Kahneman",
+    "start": 3.952,
+    "end": 4.424
+  },
+  {
+    "word": "showed",
+    "start": 4.424,
+    "end": 4.778
+  },
+  {
+    "word": "we",
+    "start": 4.778,
+    "end": 4.896
+  },
+  {
+    "word": "judge",
+    "start": 4.896,
+    "end": 5.191
+  },
+  {
+    "word": "memories",
+    "start": 5.191,
+    "end": 5.663
+  },
+  {
+    "word": "by",
+    "start": 5.663,
+    "end": 5.781
+  },
+  {
+    "word": "their",
+    "start": 5.781,
+    "end": 6.075
+  },
+  {
+    "word": "peak",
+    "start": 6.075,
+    "end": 6.311
+  },
+  {
+    "word": "and",
+    "start": 6.311,
+    "end": 6.488
+  },
+  {
+    "word": "their",
+    "start": 6.488,
+    "end": 6.783
+  },
+  {
+    "word": "end,",
+    "start": 6.783,
+    "end": 7.078
+  },
+  {
+    "word": "not",
+    "start": 7.078,
+    "end": 7.255
+  },
+  {
+    "word": "their",
+    "start": 7.255,
+    "end": 7.55
+  },
+  {
+    "word": "average.",
+    "start": 7.55,
+    "end": 8.258
+  },
+  {
+    "word": "In",
+    "start": 8.258,
+    "end": 8.376
+  },
+  {
+    "word": "one",
+    "start": 8.376,
+    "end": 8.553
+  },
+  {
+    "word": "experiment,",
+    "start": 8.553,
+    "end": 9.261
+  },
+  {
+    "word": "people",
+    "start": 9.261,
+    "end": 9.615
+  },
+  {
+    "word": "chose",
+    "start": 9.615,
+    "end": 9.91
+  },
+  {
+    "word": "to",
+    "start": 9.91,
+    "end": 10.028
+  },
+  {
+    "word": "repeat",
+    "start": 10.028,
+    "end": 10.381
+  },
+  {
+    "word": "a",
+    "start": 10.381,
+    "end": 10.499
+  },
+  {
+    "word": "longer",
+    "start": 10.499,
+    "end": 10.853
+  },
+  {
+    "word": "painful",
+    "start": 10.853,
+    "end": 11.266
+  },
+  {
+    "word": "experience,",
+    "start": 11.266,
+    "end": 11.974
+  },
+  {
+    "word": "simply",
+    "start": 11.974,
+    "end": 12.328
+  },
+  {
+    "word": "because",
+    "start": 12.328,
+    "end": 12.741
+  },
+  {
+    "word": "it",
+    "start": 12.741,
+    "end": 12.859
+  },
+  {
+    "word": "ended",
+    "start": 12.859,
+    "end": 13.154
+  },
+  {
+    "word": "less",
+    "start": 13.154,
+    "end": 13.39
+  },
+  {
+    "word": "painfully.",
+    "start": 13.39,
+    "end": 14.215
+  },
+  {
+    "word": "So",
+    "start": 14.215,
+    "end": 14.333
+  },
+  {
+    "word": "end",
+    "start": 14.333,
+    "end": 14.51
+  },
+  {
+    "word": "things",
+    "start": 14.51,
+    "end": 14.864
+  },
+  {
+    "word": "well:",
+    "start": 14.864,
+    "end": 15.218
+  },
+  {
+    "word": "the",
+    "start": 15.218,
+    "end": 15.395
+  },
+  {
+    "word": "goodbye,",
+    "start": 15.395,
+    "end": 15.926
+  },
+  {
+    "word": "the",
+    "start": 15.926,
+    "end": 16.103
+  },
+  {
+    "word": "closing",
+    "start": 16.103,
+    "end": 16.516
+  },
+  {
+    "word": "line,",
+    "start": 16.516,
+    "end": 16.87
+  },
+  {
+    "word": "the",
+    "start": 16.87,
+    "end": 17.047
+  },
+  {
+    "word": "final",
+    "start": 17.047,
+    "end": 17.342
+  },
+  {
+    "word": "scene.",
+    "start": 17.342,
+    "end": 17.932
+  },
+  {
+    "word": "How",
+    "start": 17.932,
+    "end": 18.109
+  },
+  {
+    "word": "do",
+    "start": 18.109,
+    "end": 18.226
+  },
+  {
+    "word": "you",
+    "start": 18.226,
+    "end": 18.403
+  },
+  {
+    "word": "want",
+    "start": 18.403,
+    "end": 18.639
+  },
+  {
+    "word": "to",
+    "start": 18.639,
+    "end": 18.757
+  },
+  {
+    "word": "be",
+    "start": 18.757,
+    "end": 18.875
+  },
+  {
+    "word": "remembered",
+    "start": 18.875,
+    "end": 19.465
+  },
+  {
+    "word": "at",
+    "start": 19.465,
+    "end": 19.583
+  },
+  {
+    "word": "the",
+    "start": 19.583,
+    "end": 19.76
+  },
+  {
+    "word": "end?",
+    "start": 19.76,
+    "end": 20.232
+  }
+]
