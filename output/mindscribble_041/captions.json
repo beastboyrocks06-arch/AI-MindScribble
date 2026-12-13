@@ -1,0 +1,461 @@
+{
+  "video_id": "mindscribble_041",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.149,
+      "text": "YOUR BRAIN WOULD RATHER",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "brain",
+          "start": 0.23,
+          "end": 0.517
+        },
+        {
+          "text": "would",
+          "start": 0.517,
+          "end": 0.805
+        },
+        {
+          "text": "rather",
+          "start": 0.805,
+          "end": 1.149
+        }
+      ]
+    },
+    {
+      "start": 1.149,
+      "end": 1.839,
+      "text": "LIE TO YOU THAN",
+      "words": [
+        {
+          "text": "lie",
+          "start": 1.149,
+          "end": 1.322
+        },
+        {
+          "text": "to",
+          "start": 1.322,
+          "end": 1.437
+        },
+        {
+          "text": "you",
+          "start": 1.437,
+          "end": 1.609
+        },
+        {
+          "text": "than",
+          "start": 1.609,
+          "end": 1.839
+        }
+      ]
+    },
+    {
+      "start": 1.839,
+      "end": 3.103,
+      "text": "ADMIT YOU WERE WRONG.",
+      "words": [
+        {
+          "text": "admit",
+          "start": 1.839,
+          "end": 2.126
+        },
+        {
+          "text": "you",
+          "start": 2.126,
+          "end": 2.299
+        },
+        {
+          "text": "were",
+          "start": 2.299,
+          "end": 2.529
+        },
+        {
+          "text": "wrong.",
+          "start": 2.529,
+          "end": 3.103
+        }
+      ]
+    },
+    {
+      "start": 3.103,
+      "end": 4.483,
+      "text": "IT'S COGNITIVE DISSONANCE:",
+      "words": [
+        {
+          "text": "It's",
+          "start": 3.103,
+          "end": 3.276
+        },
+        {
+          "text": "cognitive",
+          "start": 3.276,
+          "end": 3.793
+        },
+        {
+          "text": "dissonance:",
+          "start": 3.793,
+          "end": 4.483
+        }
+      ]
+    },
+    {
+      "start": 4.483,
+      "end": 5.747,
+      "text": "THE DISCOMFORT OF HOLDING",
+      "words": [
+        {
+          "text": "the",
+          "start": 4.483,
+          "end": 4.655
+        },
+        {
+          "text": "discomfort",
+          "start": 4.655,
+          "end": 5.23
+        },
+        {
+          "text": "of",
+          "start": 5.23,
+          "end": 5.345
+        },
+        {
+          "text": "holding",
+          "start": 5.345,
+          "end": 5.747
+        }
+      ]
+    },
+    {
+      "start": 5.747,
+      "end": 7.069,
+      "text": "TWO CONFLICTING BELIEFS AT",
+      "words": [
+        {
+          "text": "two",
+          "start": 5.747,
+          "end": 5.919
+        },
+        {
+          "text": "conflicting",
+          "start": 5.919,
+          "end": 6.552
+        },
+        {
+          "text": "beliefs",
+          "start": 6.552,
+          "end": 6.954
+        },
+        {
+          "text": "at",
+          "start": 6.954,
+          "end": 7.069
+        }
+      ]
+    },
+    {
+      "start": 7.069,
+      "end": 7.586,
+      "text": "ONCE.",
+      "words": [
+        {
+          "text": "once.",
+          "start": 7.069,
+          "end": 7.586
+        }
+      ]
+    },
+    {
+      "start": 7.586,
+      "end": 8.391,
+      "text": "SO YOU CHANGE THE",
+      "words": [
+        {
+          "text": "So",
+          "start": 7.586,
+          "end": 7.701
+        },
+        {
+          "text": "you",
+          "start": 7.701,
+          "end": 7.873
+        },
+        {
+          "text": "change",
+          "start": 7.873,
+          "end": 8.218
+        },
+        {
+          "text": "the",
+          "start": 8.218,
+          "end": 8.391
+        }
+      ]
+    },
+    {
+      "start": 8.391,
+      "end": 8.965,
+      "text": "STORY.",
+      "words": [
+        {
+          "text": "story.",
+          "start": 8.391,
+          "end": 8.965
+        }
+      ]
+    },
+    {
+      "start": 8.965,
+      "end": 9.942,
+      "text": "IT WAS WORTH IT.",
+      "words": [
+        {
+          "text": "It",
+          "start": 8.965,
+          "end": 9.08
+        },
+        {
+          "text": "was",
+          "start": 9.08,
+          "end": 9.253
+        },
+        {
+          "text": "worth",
+          "start": 9.253,
+          "end": 9.54
+        },
+        {
+          "text": "it.",
+          "start": 9.54,
+          "end": 9.942
+        }
+      ]
+    },
+    {
+      "start": 9.942,
+      "end": 11.034,
+      "text": "THEY DESERVED IT.",
+      "words": [
+        {
+          "text": "They",
+          "start": 9.942,
+          "end": 10.172
+        },
+        {
+          "text": "deserved",
+          "start": 10.172,
+          "end": 10.632
+        },
+        {
+          "text": "it.",
+          "start": 10.632,
+          "end": 11.034
+        }
+      ]
+    },
+    {
+      "start": 11.034,
+      "end": 11.896,
+      "text": "I NEVER WANTED IT",
+      "words": [
+        {
+          "text": "I",
+          "start": 11.034,
+          "end": 11.149
+        },
+        {
+          "text": "never",
+          "start": 11.149,
+          "end": 11.437
+        },
+        {
+          "text": "wanted",
+          "start": 11.437,
+          "end": 11.781
+        },
+        {
+          "text": "it",
+          "start": 11.781,
+          "end": 11.896
+        }
+      ]
+    },
+    {
+      "start": 11.896,
+      "end": 12.528,
+      "text": "ANYWAY.",
+      "words": [
+        {
+          "text": "anyway.",
+          "start": 11.896,
+          "end": 12.528
+        }
+      ]
+    },
+    {
+      "start": 12.528,
+      "end": 13.505,
+      "text": "SPOT THE STORY YOU'RE",
+      "words": [
+        {
+          "text": "Spot",
+          "start": 12.528,
+          "end": 12.758
+        },
+        {
+          "text": "the",
+          "start": 12.758,
+          "end": 12.931
+        },
+        {
+          "text": "story",
+          "start": 12.931,
+          "end": 13.218
+        },
+        {
+          "text": "you're",
+          "start": 13.218,
+          "end": 13.505
+        }
+      ]
+    },
+    {
+      "start": 13.505,
+      "end": 14.77,
+      "text": "TELLING, AND ASK WHETHER",
+      "words": [
+        {
+          "text": "telling,",
+          "start": 13.505,
+          "end": 14.023
+        },
+        {
+          "text": "and",
+          "start": 14.023,
+          "end": 14.195
+        },
+        {
+          "text": "ask",
+          "start": 14.195,
+          "end": 14.367
+        },
+        {
+          "text": "whether",
+          "start": 14.367,
+          "end": 14.77
+        }
+      ]
+    },
+    {
+      "start": 14.77,
+      "end": 15.517,
+      "text": "IT'S TRUE OR JUST",
+      "words": [
+        {
+          "text": "it's",
+          "start": 14.77,
+          "end": 14.942
+        },
+        {
+          "text": "true",
+          "start": 14.942,
+          "end": 15.172
+        },
+        {
+          "text": "or",
+          "start": 15.172,
+          "end": 15.287
+        },
+        {
+          "text": "just",
+          "start": 15.287,
+          "end": 15.517
+        }
+      ]
+    },
+    {
+      "start": 15.517,
+      "end": 16.436,
+      "text": "COMFORTABLE.",
+      "words": [
+        {
+          "text": "comfortable.",
+          "start": 15.517,
+          "end": 16.436
+        }
+      ]
+    },
+    {
+      "start": 16.436,
+      "end": 17.758,
+      "text": "WHAT COMFORTABLE STORY ARE",
+      "words": [
+        {
+          "text": "What",
+          "start": 16.436,
+          "end": 16.666
+        },
+        {
+          "text": "comfortable",
+          "start": 16.666,
+          "end": 17.298
+        },
+        {
+          "text": "story",
+          "start": 17.298,
+          "end": 17.586
+        },
+        {
+          "text": "are",
+          "start": 17.586,
+          "end": 17.758
+        }
+      ]
+    },
+    {
+      "start": 17.758,
+      "end": 19.08,
+      "text": "YOU TELLING YOURSELF?",
+      "words": [
+        {
+          "text": "you",
+          "start": 17.758,
+          "end": 17.931
+        },
+        {
+          "text": "telling",
+          "start": 17.931,
+          "end": 18.333
+        },
+        {
+          "text": "yourself?",
+          "start": 18.333,
+          "end": 19.08
+        }
+      ]
+    }
+  ]
+}

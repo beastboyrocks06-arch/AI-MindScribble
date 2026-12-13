@@ -1,0 +1,461 @@
+{
+  "video_id": "mindscribble_040",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.923,
+      "text": "YOU FEEL LIKE YOUR",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.185
+        },
+        {
+          "text": "feel",
+          "start": 0.185,
+          "end": 0.431
+        },
+        {
+          "text": "like",
+          "start": 0.431,
+          "end": 0.677
+        },
+        {
+          "text": "your",
+          "start": 0.677,
+          "end": 0.923
+        }
+      ]
+    },
+    {
+      "start": 0.923,
+      "end": 2.091,
+      "text": "ANXIETY IS WRITTEN ALL",
+      "words": [
+        {
+          "text": "anxiety",
+          "start": 0.923,
+          "end": 1.353
+        },
+        {
+          "text": "is",
+          "start": 1.353,
+          "end": 1.476
+        },
+        {
+          "text": "written",
+          "start": 1.476,
+          "end": 1.907
+        },
+        {
+          "text": "all",
+          "start": 1.907,
+          "end": 2.091
+        }
+      ]
+    },
+    {
+      "start": 2.091,
+      "end": 3.137,
+      "text": "OVER YOUR FACE.",
+      "words": [
+        {
+          "text": "over",
+          "start": 2.091,
+          "end": 2.338
+        },
+        {
+          "text": "your",
+          "start": 2.338,
+          "end": 2.584
+        },
+        {
+          "text": "face.",
+          "start": 2.584,
+          "end": 3.137
+        }
+      ]
+    },
+    {
+      "start": 3.137,
+      "end": 3.814,
+      "text": "IT ISN'T.",
+      "words": [
+        {
+          "text": "It",
+          "start": 3.137,
+          "end": 3.26
+        },
+        {
+          "text": "isn't.",
+          "start": 3.26,
+          "end": 3.814
+        }
+      ]
+    },
+    {
+      "start": 3.814,
+      "end": 5.044,
+      "text": "IT'S CALLED THE ILLUSION",
+      "words": [
+        {
+          "text": "It's",
+          "start": 3.814,
+          "end": 3.998
+        },
+        {
+          "text": "called",
+          "start": 3.998,
+          "end": 4.367
+        },
+        {
+          "text": "the",
+          "start": 4.367,
+          "end": 4.552
+        },
+        {
+          "text": "illusion",
+          "start": 4.552,
+          "end": 5.044
+        }
+      ]
+    },
+    {
+      "start": 5.044,
+      "end": 6.028,
+      "text": "OF TRANSPARENCY:",
+      "words": [
+        {
+          "text": "of",
+          "start": 5.044,
+          "end": 5.167
+        },
+        {
+          "text": "transparency:",
+          "start": 5.167,
+          "end": 6.028
+        }
+      ]
+    },
+    {
+      "start": 6.028,
+      "end": 7.32,
+      "text": "WE OVERESTIMATE HOW WELL",
+      "words": [
+        {
+          "text": "we",
+          "start": 6.028,
+          "end": 6.151
+        },
+        {
+          "text": "overestimate",
+          "start": 6.151,
+          "end": 6.889
+        },
+        {
+          "text": "how",
+          "start": 6.889,
+          "end": 7.074
+        },
+        {
+          "text": "well",
+          "start": 7.074,
+          "end": 7.32
+        }
+      ]
+    },
+    {
+      "start": 7.32,
+      "end": 8.304,
+      "text": "OTHERS CAN READ OUR",
+      "words": [
+        {
+          "text": "others",
+          "start": 7.32,
+          "end": 7.689
+        },
+        {
+          "text": "can",
+          "start": 7.689,
+          "end": 7.874
+        },
+        {
+          "text": "read",
+          "start": 7.874,
+          "end": 8.12
+        },
+        {
+          "text": "our",
+          "start": 8.12,
+          "end": 8.304
+        }
+      ]
+    },
+    {
+      "start": 8.304,
+      "end": 9.412,
+      "text": "INNER FEELINGS.",
+      "words": [
+        {
+          "text": "inner",
+          "start": 8.304,
+          "end": 8.612
+        },
+        {
+          "text": "feelings.",
+          "start": 8.612,
+          "end": 9.412
+        }
+      ]
+    },
+    {
+      "start": 9.412,
+      "end": 11.134,
+      "text": "IN EXPERIMENTS, SPEAKERS RATED",
+      "words": [
+        {
+          "text": "In",
+          "start": 9.412,
+          "end": 9.535
+        },
+        {
+          "text": "experiments,",
+          "start": 9.535,
+          "end": 10.334
+        },
+        {
+          "text": "speakers",
+          "start": 10.334,
+          "end": 10.826
+        },
+        {
+          "text": "rated",
+          "start": 10.826,
+          "end": 11.134
+        }
+      ]
+    },
+    {
+      "start": 11.134,
+      "end": 13.041,
+      "text": "THEMSELVES AS VISIBLY NERVOUS.",
+      "words": [
+        {
+          "text": "themselves",
+          "start": 11.134,
+          "end": 11.749
+        },
+        {
+          "text": "as",
+          "start": 11.749,
+          "end": 11.872
+        },
+        {
+          "text": "visibly",
+          "start": 11.872,
+          "end": 12.303
+        },
+        {
+          "text": "nervous.",
+          "start": 12.303,
+          "end": 13.041
+        }
+      ]
+    },
+    {
+      "start": 13.041,
+      "end": 14.702,
+      "text": "AUDIENCES BARELY NOTICED.",
+      "words": [
+        {
+          "text": "Audiences",
+          "start": 13.041,
+          "end": 13.594
+        },
+        {
+          "text": "barely",
+          "start": 13.594,
+          "end": 13.963
+        },
+        {
+          "text": "noticed.",
+          "start": 13.963,
+          "end": 14.702
+        }
+      ]
+    },
+    {
+      "start": 14.702,
+      "end": 15.563,
+      "text": "INSIDE YOU MAY BE",
+      "words": [
+        {
+          "text": "Inside",
+          "start": 14.702,
+          "end": 15.071
+        },
+        {
+          "text": "you",
+          "start": 15.071,
+          "end": 15.255
+        },
+        {
+          "text": "may",
+          "start": 15.255,
+          "end": 15.44
+        },
+        {
+          "text": "be",
+          "start": 15.44,
+          "end": 15.563
+        }
+      ]
+    },
+    {
+      "start": 15.563,
+      "end": 16.547,
+      "text": "A HURRICANE.",
+      "words": [
+        {
+          "text": "a",
+          "start": 15.563,
+          "end": 15.686
+        },
+        {
+          "text": "hurricane.",
+          "start": 15.686,
+          "end": 16.547
+        }
+      ]
+    },
+    {
+      "start": 16.547,
+      "end": 17.716,
+      "text": "FROM THE OUTSIDE, YOU",
+      "words": [
+        {
+          "text": "From",
+          "start": 16.547,
+          "end": 16.793
+        },
+        {
+          "text": "the",
+          "start": 16.793,
+          "end": 16.978
+        },
+        {
+          "text": "outside,",
+          "start": 16.978,
+          "end": 17.531
+        },
+        {
+          "text": "you",
+          "start": 17.531,
+          "end": 17.716
+        }
+      ]
+    },
+    {
+      "start": 17.716,
+      "end": 18.515,
+      "text": "LOOK CALM.",
+      "words": [
+        {
+          "text": "look",
+          "start": 17.716,
+          "end": 17.962
+        },
+        {
+          "text": "calm.",
+          "start": 17.962,
+          "end": 18.515
+        }
+      ]
+    },
+    {
+      "start": 18.515,
+      "end": 19.377,
+      "text": "WHAT WOULD YOU DO",
+      "words": [
+        {
+          "text": "What",
+          "start": 18.515,
+          "end": 18.762
+        },
+        {
+          "text": "would",
+          "start": 18.762,
+          "end": 19.069
+        },
+        {
+          "text": "you",
+          "start": 19.069,
+          "end": 19.254
+        },
+        {
+          "text": "do",
+          "start": 19.254,
+          "end": 19.377
+        }
+      ]
+    },
+    {
+      "start": 19.377,
+      "end": 20.422,
+      "text": "IF YOU TRULY TRUSTED",
+      "words": [
+        {
+          "text": "if",
+          "start": 19.377,
+          "end": 19.5
+        },
+        {
+          "text": "you",
+          "start": 19.5,
+          "end": 19.684
+        },
+        {
+          "text": "truly",
+          "start": 19.684,
+          "end": 19.992
+        },
+        {
+          "text": "trusted",
+          "start": 19.992,
+          "end": 20.422
+        }
+      ]
+    },
+    {
+      "start": 20.422,
+      "end": 20.976,
+      "text": "THAT?",
+      "words": [
+        {
+          "text": "that?",
+          "start": 20.422,
+          "end": 20.976
+        }
+      ]
+    }
+  ]
+}

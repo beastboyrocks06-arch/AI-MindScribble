@@ -1,0 +1,358 @@
+{
+  "video_id": "mindscribble_043",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 15,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.757,
+      "text": "YOU LEARN A NEW",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.175
+        },
+        {
+          "text": "learn",
+          "start": 0.175,
+          "end": 0.466
+        },
+        {
+          "text": "a",
+          "start": 0.466,
+          "end": 0.582
+        },
+        {
+          "text": "new",
+          "start": 0.582,
+          "end": 0.757
+        }
+      ]
+    },
+    {
+      "start": 0.757,
+      "end": 1.921,
+      "text": "WORD, AND SUDDENLY IT'S",
+      "words": [
+        {
+          "text": "word,",
+          "start": 0.757,
+          "end": 1.106
+        },
+        {
+          "text": "and",
+          "start": 1.106,
+          "end": 1.281
+        },
+        {
+          "text": "suddenly",
+          "start": 1.281,
+          "end": 1.746
+        },
+        {
+          "text": "it's",
+          "start": 1.746,
+          "end": 1.921
+        }
+      ]
+    },
+    {
+      "start": 1.921,
+      "end": 2.794,
+      "text": "EVERYWHERE.",
+      "words": [
+        {
+          "text": "everywhere.",
+          "start": 1.921,
+          "end": 2.794
+        }
+      ]
+    },
+    {
+      "start": 2.794,
+      "end": 4.249,
+      "text": "IT'S THE FREQUENCY ILLUSION,",
+      "words": [
+        {
+          "text": "It's",
+          "start": 2.794,
+          "end": 2.969
+        },
+        {
+          "text": "the",
+          "start": 2.969,
+          "end": 3.143
+        },
+        {
+          "text": "frequency",
+          "start": 3.143,
+          "end": 3.667
+        },
+        {
+          "text": "illusion,",
+          "start": 3.667,
+          "end": 4.249
+        }
+      ]
+    },
+    {
+      "start": 4.249,
+      "end": 5.763,
+      "text": "ALSO CALLED THE BAADER-MEINHOF",
+      "words": [
+        {
+          "text": "also",
+          "start": 4.249,
+          "end": 4.482
+        },
+        {
+          "text": "called",
+          "start": 4.482,
+          "end": 4.832
+        },
+        {
+          "text": "the",
+          "start": 4.832,
+          "end": 5.006
+        },
+        {
+          "text": "Baader-Meinhof",
+          "start": 5.006,
+          "end": 5.763
+        }
+      ]
+    },
+    {
+      "start": 5.763,
+      "end": 6.636,
+      "text": "PHENOMENON.",
+      "words": [
+        {
+          "text": "phenomenon.",
+          "start": 5.763,
+          "end": 6.636
+        }
+      ]
+    },
+    {
+      "start": 6.636,
+      "end": 7.742,
+      "text": "NOTHING CHANGED IN THE",
+      "words": [
+        {
+          "text": "Nothing",
+          "start": 6.636,
+          "end": 7.044
+        },
+        {
+          "text": "changed",
+          "start": 7.044,
+          "end": 7.451
+        },
+        {
+          "text": "in",
+          "start": 7.451,
+          "end": 7.567
+        },
+        {
+          "text": "the",
+          "start": 7.567,
+          "end": 7.742
+        }
+      ]
+    },
+    {
+      "start": 7.742,
+      "end": 8.324,
+      "text": "WORLD.",
+      "words": [
+        {
+          "text": "world.",
+          "start": 7.742,
+          "end": 8.324
+        }
+      ]
+    },
+    {
+      "start": 8.324,
+      "end": 9.547,
+      "text": "YOUR ATTENTION DID.",
+      "words": [
+        {
+          "text": "Your",
+          "start": 8.324,
+          "end": 8.557
+        },
+        {
+          "text": "attention",
+          "start": 8.557,
+          "end": 9.081
+        },
+        {
+          "text": "did.",
+          "start": 9.081,
+          "end": 9.547
+        }
+      ]
+    },
+    {
+      "start": 9.547,
+      "end": 10.944,
+      "text": "YOUR BRAIN FILTERS MILLIONS",
+      "words": [
+        {
+          "text": "Your",
+          "start": 9.547,
+          "end": 9.779
+        },
+        {
+          "text": "brain",
+          "start": 9.779,
+          "end": 10.07
+        },
+        {
+          "text": "filters",
+          "start": 10.07,
+          "end": 10.478
+        },
+        {
+          "text": "millions",
+          "start": 10.478,
+          "end": 10.944
+        }
+      ]
+    },
+    {
+      "start": 10.944,
+      "end": 11.991,
+      "text": "OF DETAILS, AND ONLY",
+      "words": [
+        {
+          "text": "of",
+          "start": 10.944,
+          "end": 11.06
+        },
+        {
+          "text": "details,",
+          "start": 11.06,
+          "end": 11.584
+        },
+        {
+          "text": "and",
+          "start": 11.584,
+          "end": 11.759
+        },
+        {
+          "text": "only",
+          "start": 11.759,
+          "end": 11.991
+        }
+      ]
+    },
+    {
+      "start": 11.991,
+      "end": 12.806,
+      "text": "SHOWS YOU WHAT IT",
+      "words": [
+        {
+          "text": "shows",
+          "start": 11.991,
+          "end": 12.283
+        },
+        {
+          "text": "you",
+          "start": 12.283,
+          "end": 12.457
+        },
+        {
+          "text": "what",
+          "start": 12.457,
+          "end": 12.69
+        },
+        {
+          "text": "it",
+          "start": 12.69,
+          "end": 12.806
+        }
+      ]
+    },
+    {
+      "start": 12.806,
+      "end": 13.854,
+      "text": "THINKS MATTERS.",
+      "words": [
+        {
+          "text": "thinks",
+          "start": 12.806,
+          "end": 13.156
+        },
+        {
+          "text": "matters.",
+          "start": 13.156,
+          "end": 13.854
+        }
+      ]
+    },
+    {
+      "start": 13.854,
+      "end": 14.786,
+      "text": "WHAT WILL YOU START",
+      "words": [
+        {
+          "text": "What",
+          "start": 13.854,
+          "end": 14.087
+        },
+        {
+          "text": "will",
+          "start": 14.087,
+          "end": 14.32
+        },
+        {
+          "text": "you",
+          "start": 14.32,
+          "end": 14.495
+        },
+        {
+          "text": "start",
+          "start": 14.495,
+          "end": 14.786
+        }
+      ]
+    },
+    {
+      "start": 14.786,
+      "end": 16.008,
+      "text": "NOTICING TOMORROW?",
+      "words": [
+        {
+          "text": "noticing",
+          "start": 14.786,
+          "end": 15.251
+        },
+        {
+          "text": "tomorrow?",
+          "start": 15.251,
+          "end": 16.008
+        }
+      ]
+    }
+  ]
+}
