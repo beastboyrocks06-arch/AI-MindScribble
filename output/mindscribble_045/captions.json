@@ -1,0 +1,457 @@
+{
+  "video_id": "mindscribble_045",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 17,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.534,
+      "text": "YOU DON'T REMEMBER EXPERIENCES",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.177
+        },
+        {
+          "text": "don't",
+          "start": 0.177,
+          "end": 0.413
+        },
+        {
+          "text": "remember",
+          "start": 0.413,
+          "end": 0.885
+        },
+        {
+          "text": "experiences",
+          "start": 0.885,
+          "end": 1.534
+        }
+      ]
+    },
+    {
+      "start": 1.534,
+      "end": 2.89,
+      "text": "THE WAY THEY HAPPENED.",
+      "words": [
+        {
+          "text": "the",
+          "start": 1.534,
+          "end": 1.711
+        },
+        {
+          "text": "way",
+          "start": 1.711,
+          "end": 1.888
+        },
+        {
+          "text": "they",
+          "start": 1.888,
+          "end": 2.123
+        },
+        {
+          "text": "happened.",
+          "start": 2.123,
+          "end": 2.89
+        }
+      ]
+    },
+    {
+      "start": 2.89,
+      "end": 4.778,
+      "text": "PSYCHOLOGIST DANIEL KAHNEMAN SHOWED",
+      "words": [
+        {
+          "text": "Psychologist",
+          "start": 2.89,
+          "end": 3.598
+        },
+        {
+          "text": "Daniel",
+          "start": 3.598,
+          "end": 3.952
+        },
+        {
+          "text": "Kahneman",
+          "start": 3.952,
+          "end": 4.424
+        },
+        {
+          "text": "showed",
+          "start": 4.424,
+          "end": 4.778
+        }
+      ]
+    },
+    {
+      "start": 4.778,
+      "end": 5.781,
+      "text": "WE JUDGE MEMORIES BY",
+      "words": [
+        {
+          "text": "we",
+          "start": 4.778,
+          "end": 4.896
+        },
+        {
+          "text": "judge",
+          "start": 4.896,
+          "end": 5.191
+        },
+        {
+          "text": "memories",
+          "start": 5.191,
+          "end": 5.663
+        },
+        {
+          "text": "by",
+          "start": 5.663,
+          "end": 5.781
+        }
+      ]
+    },
+    {
+      "start": 5.781,
+      "end": 6.783,
+      "text": "THEIR PEAK AND THEIR",
+      "words": [
+        {
+          "text": "their",
+          "start": 5.781,
+          "end": 6.075
+        },
+        {
+          "text": "peak",
+          "start": 6.075,
+          "end": 6.311
+        },
+        {
+          "text": "and",
+          "start": 6.311,
+          "end": 6.488
+        },
+        {
+          "text": "their",
+          "start": 6.488,
+          "end": 6.783
+        }
+      ]
+    },
+    {
+      "start": 6.783,
+      "end": 8.258,
+      "text": "END, NOT THEIR AVERAGE.",
+      "words": [
+        {
+          "text": "end,",
+          "start": 6.783,
+          "end": 7.078
+        },
+        {
+          "text": "not",
+          "start": 7.078,
+          "end": 7.255
+        },
+        {
+          "text": "their",
+          "start": 7.255,
+          "end": 7.55
+        },
+        {
+          "text": "average.",
+          "start": 7.55,
+          "end": 8.258
+        }
+      ]
+    },
+    {
+      "start": 8.258,
+      "end": 9.615,
+      "text": "IN ONE EXPERIMENT, PEOPLE",
+      "words": [
+        {
+          "text": "In",
+          "start": 8.258,
+          "end": 8.376
+        },
+        {
+          "text": "one",
+          "start": 8.376,
+          "end": 8.553
+        },
+        {
+          "text": "experiment,",
+          "start": 8.553,
+          "end": 9.261
+        },
+        {
+          "text": "people",
+          "start": 9.261,
+          "end": 9.615
+        }
+      ]
+    },
+    {
+      "start": 9.615,
+      "end": 10.499,
+      "text": "CHOSE TO REPEAT A",
+      "words": [
+        {
+          "text": "chose",
+          "start": 9.615,
+          "end": 9.91
+        },
+        {
+          "text": "to",
+          "start": 9.91,
+          "end": 10.028
+        },
+        {
+          "text": "repeat",
+          "start": 10.028,
+          "end": 10.381
+        },
+        {
+          "text": "a",
+          "start": 10.381,
+          "end": 10.499
+        }
+      ]
+    },
+    {
+      "start": 10.499,
+      "end": 12.328,
+      "text": "LONGER PAINFUL EXPERIENCE, SIMPLY",
+      "words": [
+        {
+          "text": "longer",
+          "start": 10.499,
+          "end": 10.853
+        },
+        {
+          "text": "painful",
+          "start": 10.853,
+          "end": 11.266
+        },
+        {
+          "text": "experience,",
+          "start": 11.266,
+          "end": 11.974
+        },
+        {
+          "text": "simply",
+          "start": 11.974,
+          "end": 12.328
+        }
+      ]
+    },
+    {
+      "start": 12.328,
+      "end": 13.39,
+      "text": "BECAUSE IT ENDED LESS",
+      "words": [
+        {
+          "text": "because",
+          "start": 12.328,
+          "end": 12.741
+        },
+        {
+          "text": "it",
+          "start": 12.741,
+          "end": 12.859
+        },
+        {
+          "text": "ended",
+          "start": 12.859,
+          "end": 13.154
+        },
+        {
+          "text": "less",
+          "start": 13.154,
+          "end": 13.39
+        }
+      ]
+    },
+    {
+      "start": 13.39,
+      "end": 14.215,
+      "text": "PAINFULLY.",
+      "words": [
+        {
+          "text": "painfully.",
+          "start": 13.39,
+          "end": 14.215
+        }
+      ]
+    },
+    {
+      "start": 14.215,
+      "end": 15.218,
+      "text": "SO END THINGS WELL:",
+      "words": [
+        {
+          "text": "So",
+          "start": 14.215,
+          "end": 14.333
+        },
+        {
+          "text": "end",
+          "start": 14.333,
+          "end": 14.51
+        },
+        {
+          "text": "things",
+          "start": 14.51,
+          "end": 14.864
+        },
+        {
+          "text": "well:",
+          "start": 14.864,
+          "end": 15.218
+        }
+      ]
+    },
+    {
+      "start": 15.218,
+      "end": 16.516,
+      "text": "THE GOODBYE, THE CLOSING",
+      "words": [
+        {
+          "text": "the",
+          "start": 15.218,
+          "end": 15.395
+        },
+        {
+          "text": "goodbye,",
+          "start": 15.395,
+          "end": 15.926
+        },
+        {
+          "text": "the",
+          "start": 15.926,
+          "end": 16.103
+        },
+        {
+          "text": "closing",
+          "start": 16.103,
+          "end": 16.516
+        }
+      ]
+    },
+    {
+      "start": 16.516,
+      "end": 17.932,
+      "text": "LINE, THE FINAL SCENE.",
+      "words": [
+        {
+          "text": "line,",
+          "start": 16.516,
+          "end": 16.87
+        },
+        {
+          "text": "the",
+          "start": 16.87,
+          "end": 17.047
+        },
+        {
+          "text": "final",
+          "start": 17.047,
+          "end": 17.342
+        },
+        {
+          "text": "scene.",
+          "start": 17.342,
+          "end": 17.932
+        }
+      ]
+    },
+    {
+      "start": 17.932,
+      "end": 18.639,
+      "text": "HOW DO YOU WANT",
+      "words": [
+        {
+          "text": "How",
+          "start": 17.932,
+          "end": 18.109
+        },
+        {
+          "text": "do",
+          "start": 18.109,
+          "end": 18.226
+        },
+        {
+          "text": "you",
+          "start": 18.226,
+          "end": 18.403
+        },
+        {
+          "text": "want",
+          "start": 18.403,
+          "end": 18.639
+        }
+      ]
+    },
+    {
+      "start": 18.639,
+      "end": 19.583,
+      "text": "TO BE REMEMBERED AT",
+      "words": [
+        {
+          "text": "to",
+          "start": 18.639,
+          "end": 18.757
+        },
+        {
+          "text": "be",
+          "start": 18.757,
+          "end": 18.875
+        },
+        {
+          "text": "remembered",
+          "start": 18.875,
+          "end": 19.465
+        },
+        {
+          "text": "at",
+          "start": 19.465,
+          "end": 19.583
+        }
+      ]
+    },
+    {
+      "start": 19.583,
+      "end": 20.232,
+      "text": "THE END?",
+      "words": [
+        {
+          "text": "the",
+          "start": 19.583,
+          "end": 19.76
+        },
+        {
+          "text": "end?",
+          "start": 19.76,
+          "end": 20.232
+        }
+      ]
+    }
+  ]
+}
