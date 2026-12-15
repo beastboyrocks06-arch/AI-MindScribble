@@ -1,0 +1,432 @@
+{
+  "video_id": "mindscribble_049",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 17,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.143,
+      "text": "YOU DECIDE WHO SOMEONE",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.181
+        },
+        {
+          "text": "decide",
+          "start": 0.181,
+          "end": 0.542
+        },
+        {
+          "text": "who",
+          "start": 0.542,
+          "end": 0.722
+        },
+        {
+          "text": "someone",
+          "start": 0.722,
+          "end": 1.143
+        }
+      ]
+    },
+    {
+      "start": 1.143,
+      "end": 2.347,
+      "text": "IS WITHIN SECONDS, AND",
+      "words": [
+        {
+          "text": "is",
+          "start": 1.143,
+          "end": 1.264
+        },
+        {
+          "text": "within",
+          "start": 1.264,
+          "end": 1.625
+        },
+        {
+          "text": "seconds,",
+          "start": 1.625,
+          "end": 2.167
+        },
+        {
+          "text": "and",
+          "start": 2.167,
+          "end": 2.347
+        }
+      ]
+    },
+    {
+      "start": 2.347,
+      "end": 3.671,
+      "text": "YOU'RE USUALLY WRONG.",
+      "words": [
+        {
+          "text": "you're",
+          "start": 2.347,
+          "end": 2.648
+        },
+        {
+          "text": "usually",
+          "start": 2.648,
+          "end": 3.069
+        },
+        {
+          "text": "wrong.",
+          "start": 3.069,
+          "end": 3.671
+        }
+      ]
+    },
+    {
+      "start": 3.671,
+      "end": 4.754,
+      "text": "IT'S THE HALO EFFECT:",
+      "words": [
+        {
+          "text": "It's",
+          "start": 3.671,
+          "end": 3.852
+        },
+        {
+          "text": "the",
+          "start": 3.852,
+          "end": 4.032
+        },
+        {
+          "text": "halo",
+          "start": 4.032,
+          "end": 4.273
+        },
+        {
+          "text": "effect:",
+          "start": 4.273,
+          "end": 4.754
+        }
+      ]
+    },
+    {
+      "start": 4.754,
+      "end": 5.778,
+      "text": "ONE GOOD TRAIT MAKES",
+      "words": [
+        {
+          "text": "one",
+          "start": 4.754,
+          "end": 4.935
+        },
+        {
+          "text": "good",
+          "start": 4.935,
+          "end": 5.176
+        },
+        {
+          "text": "trait",
+          "start": 5.176,
+          "end": 5.477
+        },
+        {
+          "text": "makes",
+          "start": 5.477,
+          "end": 5.778
+        }
+      ]
+    },
+    {
+      "start": 5.778,
+      "end": 6.981,
+      "text": "YOUR BRAIN ASSUME OTHER",
+      "words": [
+        {
+          "text": "your",
+          "start": 5.778,
+          "end": 6.018
+        },
+        {
+          "text": "brain",
+          "start": 6.018,
+          "end": 6.319
+        },
+        {
+          "text": "assume",
+          "start": 6.319,
+          "end": 6.68
+        },
+        {
+          "text": "other",
+          "start": 6.68,
+          "end": 6.981
+        }
+      ]
+    },
+    {
+      "start": 6.981,
+      "end": 7.884,
+      "text": "GOOD TRAITS.",
+      "words": [
+        {
+          "text": "good",
+          "start": 6.981,
+          "end": 7.222
+        },
+        {
+          "text": "traits.",
+          "start": 7.222,
+          "end": 7.884
+        }
+      ]
+    },
+    {
+      "start": 7.884,
+      "end": 9.389,
+      "text": "LOOKS, CONFIDENCE, A NICE",
+      "words": [
+        {
+          "text": "Looks,",
+          "start": 7.884,
+          "end": 8.305
+        },
+        {
+          "text": "confidence,",
+          "start": 8.305,
+          "end": 9.028
+        },
+        {
+          "text": "a",
+          "start": 9.028,
+          "end": 9.148
+        },
+        {
+          "text": "nice",
+          "start": 9.148,
+          "end": 9.389
+        }
+      ]
+    },
+    {
+      "start": 9.389,
+      "end": 9.99,
+      "text": "VOICE.",
+      "words": [
+        {
+          "text": "voice.",
+          "start": 9.389,
+          "end": 9.99
+        }
+      ]
+    },
+    {
+      "start": 9.99,
+      "end": 11.375,
+      "text": "STUDIES FIND PEOPLE JUDGED",
+      "words": [
+        {
+          "text": "Studies",
+          "start": 9.99,
+          "end": 10.412
+        },
+        {
+          "text": "find",
+          "start": 10.412,
+          "end": 10.652
+        },
+        {
+          "text": "people",
+          "start": 10.652,
+          "end": 11.014
+        },
+        {
+          "text": "judged",
+          "start": 11.014,
+          "end": 11.375
+        }
+      ]
+    },
+    {
+      "start": 11.375,
+      "end": 12.217,
+      "text": "THIS WAY ARE EVEN",
+      "words": [
+        {
+          "text": "this",
+          "start": 11.375,
+          "end": 11.615
+        },
+        {
+          "text": "way",
+          "start": 11.615,
+          "end": 11.796
+        },
+        {
+          "text": "are",
+          "start": 11.796,
+          "end": 11.977
+        },
+        {
+          "text": "even",
+          "start": 11.977,
+          "end": 12.217
+        }
+      ]
+    },
+    {
+      "start": 12.217,
+      "end": 13.481,
+      "text": "SEEN AS MORE TRUSTWORTHY",
+      "words": [
+        {
+          "text": "seen",
+          "start": 12.217,
+          "end": 12.458
+        },
+        {
+          "text": "as",
+          "start": 12.458,
+          "end": 12.578
+        },
+        {
+          "text": "more",
+          "start": 12.578,
+          "end": 12.819
+        },
+        {
+          "text": "trustworthy",
+          "start": 12.819,
+          "end": 13.481
+        }
+      ]
+    },
+    {
+      "start": 13.481,
+      "end": 14.384,
+      "text": "AND CAPABLE.",
+      "words": [
+        {
+          "text": "and",
+          "start": 13.481,
+          "end": 13.662
+        },
+        {
+          "text": "capable.",
+          "start": 13.662,
+          "end": 14.384
+        }
+      ]
+    },
+    {
+      "start": 14.384,
+      "end": 15.768,
+      "text": "IT HAPPENS IN INTERVIEWS,",
+      "words": [
+        {
+          "text": "It",
+          "start": 14.384,
+          "end": 14.504
+        },
+        {
+          "text": "happens",
+          "start": 14.504,
+          "end": 14.926
+        },
+        {
+          "text": "in",
+          "start": 14.926,
+          "end": 15.046
+        },
+        {
+          "text": "interviews,",
+          "start": 15.046,
+          "end": 15.768
+        }
+      ]
+    },
+    {
+      "start": 15.768,
+      "end": 17.453,
+      "text": "CLASSROOMS AND COURTROOMS.",
+      "words": [
+        {
+          "text": "classrooms",
+          "start": 15.768,
+          "end": 16.37
+        },
+        {
+          "text": "and",
+          "start": 16.37,
+          "end": 16.55
+        },
+        {
+          "text": "courtrooms.",
+          "start": 16.55,
+          "end": 17.453
+        }
+      ]
+    },
+    {
+      "start": 17.453,
+      "end": 18.416,
+      "text": "WHO HAVE YOU JUDGED",
+      "words": [
+        {
+          "text": "Who",
+          "start": 17.453,
+          "end": 17.634
+        },
+        {
+          "text": "have",
+          "start": 17.634,
+          "end": 17.874
+        },
+        {
+          "text": "you",
+          "start": 17.874,
+          "end": 18.055
+        },
+        {
+          "text": "judged",
+          "start": 18.055,
+          "end": 18.416
+        }
+      ]
+    },
+    {
+      "start": 18.416,
+      "end": 19.68,
+      "text": "TOO QUICKLY LATELY?",
+      "words": [
+        {
+          "text": "too",
+          "start": 18.416,
+          "end": 18.597
+        },
+        {
+          "text": "quickly",
+          "start": 18.597,
+          "end": 19.018
+        },
+        {
+          "text": "lately?",
+          "start": 19.018,
+          "end": 19.68
+        }
+      ]
+    }
+  ]
+}

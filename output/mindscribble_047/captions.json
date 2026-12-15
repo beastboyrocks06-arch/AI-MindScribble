@@ -1,0 +1,456 @@
+{
+  "video_id": "mindscribble_047",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.73,
+      "text": "TRY NOT TO THINK",
+      "words": [
+        {
+          "text": "Try",
+          "start": 0.0,
+          "end": 0.169
+        },
+        {
+          "text": "not",
+          "start": 0.169,
+          "end": 0.337
+        },
+        {
+          "text": "to",
+          "start": 0.337,
+          "end": 0.449
+        },
+        {
+          "text": "think",
+          "start": 0.449,
+          "end": 0.73
+        }
+      ]
+    },
+    {
+      "start": 0.73,
+      "end": 1.741,
+      "text": "OF A WHITE BEAR.",
+      "words": [
+        {
+          "text": "of",
+          "start": 0.73,
+          "end": 0.843
+        },
+        {
+          "text": "a",
+          "start": 0.843,
+          "end": 0.955
+        },
+        {
+          "text": "white",
+          "start": 0.955,
+          "end": 1.236
+        },
+        {
+          "text": "bear.",
+          "start": 1.236,
+          "end": 1.741
+        }
+      ]
+    },
+    {
+      "start": 1.741,
+      "end": 3.033,
+      "text": "YOU JUST PICTURED ONE.",
+      "words": [
+        {
+          "text": "You",
+          "start": 1.741,
+          "end": 1.91
+        },
+        {
+          "text": "just",
+          "start": 1.91,
+          "end": 2.134
+        },
+        {
+          "text": "pictured",
+          "start": 2.134,
+          "end": 2.584
+        },
+        {
+          "text": "one.",
+          "start": 2.584,
+          "end": 3.033
+        }
+      ]
+    },
+    {
+      "start": 3.033,
+      "end": 4.718,
+      "text": "PSYCHOLOGIST DANIEL WEGNER SHOWED",
+      "words": [
+        {
+          "text": "Psychologist",
+          "start": 3.033,
+          "end": 3.707
+        },
+        {
+          "text": "Daniel",
+          "start": 3.707,
+          "end": 4.044
+        },
+        {
+          "text": "Wegner",
+          "start": 4.044,
+          "end": 4.381
+        },
+        {
+          "text": "showed",
+          "start": 4.381,
+          "end": 4.718
+        }
+      ]
+    },
+    {
+      "start": 4.718,
+      "end": 6.066,
+      "text": "THAT SUPPRESSING A THOUGHT",
+      "words": [
+        {
+          "text": "that",
+          "start": 4.718,
+          "end": 4.943
+        },
+        {
+          "text": "suppressing",
+          "start": 4.943,
+          "end": 5.561
+        },
+        {
+          "text": "a",
+          "start": 5.561,
+          "end": 5.673
+        },
+        {
+          "text": "thought",
+          "start": 5.673,
+          "end": 6.066
+        }
+      ]
+    },
+    {
+      "start": 6.066,
+      "end": 6.909,
+      "text": "MAKES IT COME BACK",
+      "words": [
+        {
+          "text": "makes",
+          "start": 6.066,
+          "end": 6.347
+        },
+        {
+          "text": "it",
+          "start": 6.347,
+          "end": 6.46
+        },
+        {
+          "text": "come",
+          "start": 6.46,
+          "end": 6.684
+        },
+        {
+          "text": "back",
+          "start": 6.684,
+          "end": 6.909
+        }
+      ]
+    },
+    {
+      "start": 6.909,
+      "end": 7.639,
+      "text": "STRONGER.",
+      "words": [
+        {
+          "text": "stronger.",
+          "start": 6.909,
+          "end": 7.639
+        }
+      ]
+    },
+    {
+      "start": 7.639,
+      "end": 8.875,
+      "text": "IT'S CALLED IRONIC PROCESS",
+      "words": [
+        {
+          "text": "It's",
+          "start": 7.639,
+          "end": 7.808
+        },
+        {
+          "text": "called",
+          "start": 7.808,
+          "end": 8.145
+        },
+        {
+          "text": "ironic",
+          "start": 8.145,
+          "end": 8.482
+        },
+        {
+          "text": "process",
+          "start": 8.482,
+          "end": 8.875
+        }
+      ]
+    },
+    {
+      "start": 8.875,
+      "end": 9.324,
+      "text": "THEORY:",
+      "words": [
+        {
+          "text": "theory:",
+          "start": 8.875,
+          "end": 9.324
+        }
+      ]
+    },
+    {
+      "start": 9.324,
+      "end": 10.054,
+      "text": "ONE PART OF YOUR",
+      "words": [
+        {
+          "text": "one",
+          "start": 9.324,
+          "end": 9.493
+        },
+        {
+          "text": "part",
+          "start": 9.493,
+          "end": 9.717
+        },
+        {
+          "text": "of",
+          "start": 9.717,
+          "end": 9.83
+        },
+        {
+          "text": "your",
+          "start": 9.83,
+          "end": 10.054
+        }
+      ]
+    },
+    {
+      "start": 10.054,
+      "end": 11.627,
+      "text": "MIND SUPPRESSES, WHILE ANOTHER",
+      "words": [
+        {
+          "text": "mind",
+          "start": 10.054,
+          "end": 10.279
+        },
+        {
+          "text": "suppresses,",
+          "start": 10.279,
+          "end": 10.953
+        },
+        {
+          "text": "while",
+          "start": 10.953,
+          "end": 11.234
+        },
+        {
+          "text": "another",
+          "start": 11.234,
+          "end": 11.627
+        }
+      ]
+    },
+    {
+      "start": 11.627,
+      "end": 12.751,
+      "text": "KEEPS CHECKING IF YOU'VE",
+      "words": [
+        {
+          "text": "keeps",
+          "start": 11.627,
+          "end": 11.908
+        },
+        {
+          "text": "checking",
+          "start": 11.908,
+          "end": 12.357
+        },
+        {
+          "text": "if",
+          "start": 12.357,
+          "end": 12.47
+        },
+        {
+          "text": "you've",
+          "start": 12.47,
+          "end": 12.751
+        }
+      ]
+    },
+    {
+      "start": 12.751,
+      "end": 13.537,
+      "text": "SUCCEEDED.",
+      "words": [
+        {
+          "text": "succeeded.",
+          "start": 12.751,
+          "end": 13.537
+        }
+      ]
+    },
+    {
+      "start": 13.537,
+      "end": 14.323,
+      "text": "SO DON'T FIGHT THE",
+      "words": [
+        {
+          "text": "So",
+          "start": 13.537,
+          "end": 13.649
+        },
+        {
+          "text": "don't",
+          "start": 13.649,
+          "end": 13.874
+        },
+        {
+          "text": "fight",
+          "start": 13.874,
+          "end": 14.155
+        },
+        {
+          "text": "the",
+          "start": 14.155,
+          "end": 14.323
+        }
+      ]
+    },
+    {
+      "start": 14.323,
+      "end": 14.997,
+      "text": "THOUGHT.",
+      "words": [
+        {
+          "text": "thought.",
+          "start": 14.323,
+          "end": 14.997
+        }
+      ]
+    },
+    {
+      "start": 14.997,
+      "end": 15.84,
+      "text": "LET IT PASS, LIKE",
+      "words": [
+        {
+          "text": "Let",
+          "start": 14.997,
+          "end": 15.166
+        },
+        {
+          "text": "it",
+          "start": 15.166,
+          "end": 15.278
+        },
+        {
+          "text": "pass,",
+          "start": 15.278,
+          "end": 15.615
+        },
+        {
+          "text": "like",
+          "start": 15.615,
+          "end": 15.84
+        }
+      ]
+    },
+    {
+      "start": 15.84,
+      "end": 16.514,
+      "text": "A CLOUD.",
+      "words": [
+        {
+          "text": "a",
+          "start": 15.84,
+          "end": 15.952
+        },
+        {
+          "text": "cloud.",
+          "start": 15.952,
+          "end": 16.514
+        }
+      ]
+    },
+    {
+      "start": 16.514,
+      "end": 17.525,
+      "text": "WHAT THOUGHT HAVE YOU",
+      "words": [
+        {
+          "text": "What",
+          "start": 16.514,
+          "end": 16.739
+        },
+        {
+          "text": "thought",
+          "start": 16.739,
+          "end": 17.132
+        },
+        {
+          "text": "have",
+          "start": 17.132,
+          "end": 17.357
+        },
+        {
+          "text": "you",
+          "start": 17.357,
+          "end": 17.525
+        }
+      ]
+    },
+    {
+      "start": 17.525,
+      "end": 18.48,
+      "text": "BEEN FIGHTING?",
+      "words": [
+        {
+          "text": "been",
+          "start": 17.525,
+          "end": 17.75
+        },
+        {
+          "text": "fighting?",
+          "start": 17.75,
+          "end": 18.48
+        }
+      ]
+    }
+  ]
+}
