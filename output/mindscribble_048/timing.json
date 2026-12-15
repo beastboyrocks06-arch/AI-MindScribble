@@ -1,0 +1,327 @@
+[
+  {
+    "word": "Your",
+    "start": 0,
+    "end": 0.245
+  },
+  {
+    "word": "horoscope",
+    "start": 0.245,
+    "end": 0.796
+  },
+  {
+    "word": "feels",
+    "start": 0.796,
+    "end": 1.102
+  },
+  {
+    "word": "like",
+    "start": 1.102,
+    "end": 1.347
+  },
+  {
+    "word": "it",
+    "start": 1.347,
+    "end": 1.47
+  },
+  {
+    "word": "was",
+    "start": 1.47,
+    "end": 1.654
+  },
+  {
+    "word": "written",
+    "start": 1.654,
+    "end": 2.082
+  },
+  {
+    "word": "just",
+    "start": 2.082,
+    "end": 2.327
+  },
+  {
+    "word": "for",
+    "start": 2.327,
+    "end": 2.511
+  },
+  {
+    "word": "you.",
+    "start": 2.511,
+    "end": 3.001
+  },
+  {
+    "word": "It",
+    "start": 3.001,
+    "end": 3.124
+  },
+  {
+    "word": "wasn't.",
+    "start": 3.124,
+    "end": 3.736
+  },
+  {
+    "word": "In",
+    "start": 3.736,
+    "end": 3.859
+  },
+  {
+    "word": "1948,",
+    "start": 3.859,
+    "end": 4.226
+  },
+  {
+    "word": "psychologist",
+    "start": 4.226,
+    "end": 4.961
+  },
+  {
+    "word": "Bertram",
+    "start": 4.961,
+    "end": 5.39
+  },
+  {
+    "word": "Forer",
+    "start": 5.39,
+    "end": 5.696
+  },
+  {
+    "word": "gave",
+    "start": 5.696,
+    "end": 5.941
+  },
+  {
+    "word": "every",
+    "start": 5.941,
+    "end": 6.247
+  },
+  {
+    "word": "student",
+    "start": 6.247,
+    "end": 6.676
+  },
+  {
+    "word": "the",
+    "start": 6.676,
+    "end": 6.86
+  },
+  {
+    "word": "exact",
+    "start": 6.86,
+    "end": 7.166
+  },
+  {
+    "word": "same",
+    "start": 7.166,
+    "end": 7.411
+  },
+  {
+    "word": "personality",
+    "start": 7.411,
+    "end": 8.085
+  },
+  {
+    "word": "description.",
+    "start": 8.085,
+    "end": 9.065
+  },
+  {
+    "word": "They",
+    "start": 9.065,
+    "end": 9.31
+  },
+  {
+    "word": "rated",
+    "start": 9.31,
+    "end": 9.616
+  },
+  {
+    "word": "it",
+    "start": 9.616,
+    "end": 9.738
+  },
+  {
+    "word": "about",
+    "start": 9.738,
+    "end": 10.045
+  },
+  {
+    "word": "four",
+    "start": 10.045,
+    "end": 10.29
+  },
+  {
+    "word": "out",
+    "start": 10.29,
+    "end": 10.473
+  },
+  {
+    "word": "of",
+    "start": 10.473,
+    "end": 10.596
+  },
+  {
+    "word": "five",
+    "start": 10.596,
+    "end": 10.841
+  },
+  {
+    "word": "for",
+    "start": 10.841,
+    "end": 11.025
+  },
+  {
+    "word": "accuracy.",
+    "start": 11.025,
+    "end": 11.821
+  },
+  {
+    "word": "It's",
+    "start": 11.821,
+    "end": 12.005
+  },
+  {
+    "word": "the",
+    "start": 12.005,
+    "end": 12.188
+  },
+  {
+    "word": "Barnum",
+    "start": 12.188,
+    "end": 12.556
+  },
+  {
+    "word": "effect:",
+    "start": 12.556,
+    "end": 13.046
+  },
+  {
+    "word": "vague,",
+    "start": 13.046,
+    "end": 13.475
+  },
+  {
+    "word": "flattering",
+    "start": 13.475,
+    "end": 14.087
+  },
+  {
+    "word": "statements",
+    "start": 14.087,
+    "end": 14.7
+  },
+  {
+    "word": "feel",
+    "start": 14.7,
+    "end": 14.945
+  },
+  {
+    "word": "personal",
+    "start": 14.945,
+    "end": 15.434
+  },
+  {
+    "word": "because",
+    "start": 15.434,
+    "end": 15.863
+  },
+  {
+    "word": "your",
+    "start": 15.863,
+    "end": 16.108
+  },
+  {
+    "word": "brain",
+    "start": 16.108,
+    "end": 16.414
+  },
+  {
+    "word": "fills",
+    "start": 16.414,
+    "end": 16.721
+  },
+  {
+    "word": "in",
+    "start": 16.721,
+    "end": 16.843
+  },
+  {
+    "word": "the",
+    "start": 16.843,
+    "end": 17.027
+  },
+  {
+    "word": "details.",
+    "start": 17.027,
+    "end": 17.762
+  },
+  {
+    "word": "You're",
+    "start": 17.762,
+    "end": 18.068
+  },
+  {
+    "word": "not",
+    "start": 18.068,
+    "end": 18.252
+  },
+  {
+    "word": "being",
+    "start": 18.252,
+    "end": 18.558
+  },
+  {
+    "word": "read.",
+    "start": 18.558,
+    "end": 19.109
+  },
+  {
+    "word": "You're",
+    "start": 19.109,
+    "end": 19.416
+  },
+  {
+    "word": "doing",
+    "start": 19.416,
+    "end": 19.722
+  },
+  {
+    "word": "the",
+    "start": 19.722,
+    "end": 19.906
+  },
+  {
+    "word": "reading.",
+    "start": 19.906,
+    "end": 20.641
+  },
+  {
+    "word": "What's",
+    "start": 20.641,
+    "end": 20.947
+  },
+  {
+    "word": "the",
+    "start": 20.947,
+    "end": 21.131
+  },
+  {
+    "word": "last",
+    "start": 21.131,
+    "end": 21.376
+  },
+  {
+    "word": "prediction",
+    "start": 21.376,
+    "end": 21.988
+  },
+  {
+    "word": "you",
+    "start": 21.988,
+    "end": 22.172
+  },
+  {
+    "word": "believed?",
+    "start": 22.172,
+    "end": 22.968
+  }
+]
