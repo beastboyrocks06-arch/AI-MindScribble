@@ -1,0 +1,481 @@
+{
+  "video_id": "mindscribble_048",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.347,
+      "text": "YOUR HOROSCOPE FEELS LIKE",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.245
+        },
+        {
+          "text": "horoscope",
+          "start": 0.245,
+          "end": 0.796
+        },
+        {
+          "text": "feels",
+          "start": 0.796,
+          "end": 1.102
+        },
+        {
+          "text": "like",
+          "start": 1.102,
+          "end": 1.347
+        }
+      ]
+    },
+    {
+      "start": 1.347,
+      "end": 2.327,
+      "text": "IT WAS WRITTEN JUST",
+      "words": [
+        {
+          "text": "it",
+          "start": 1.347,
+          "end": 1.47
+        },
+        {
+          "text": "was",
+          "start": 1.47,
+          "end": 1.654
+        },
+        {
+          "text": "written",
+          "start": 1.654,
+          "end": 2.082
+        },
+        {
+          "text": "just",
+          "start": 2.082,
+          "end": 2.327
+        }
+      ]
+    },
+    {
+      "start": 2.327,
+      "end": 3.001,
+      "text": "FOR YOU.",
+      "words": [
+        {
+          "text": "for",
+          "start": 2.327,
+          "end": 2.511
+        },
+        {
+          "text": "you.",
+          "start": 2.511,
+          "end": 3.001
+        }
+      ]
+    },
+    {
+      "start": 3.001,
+      "end": 3.736,
+      "text": "IT WASN'T.",
+      "words": [
+        {
+          "text": "It",
+          "start": 3.001,
+          "end": 3.124
+        },
+        {
+          "text": "wasn't.",
+          "start": 3.124,
+          "end": 3.736
+        }
+      ]
+    },
+    {
+      "start": 3.736,
+      "end": 5.39,
+      "text": "IN 1948, PSYCHOLOGIST BERTRAM",
+      "words": [
+        {
+          "text": "In",
+          "start": 3.736,
+          "end": 3.859
+        },
+        {
+          "text": "1948,",
+          "start": 3.859,
+          "end": 4.226
+        },
+        {
+          "text": "psychologist",
+          "start": 4.226,
+          "end": 4.961
+        },
+        {
+          "text": "Bertram",
+          "start": 4.961,
+          "end": 5.39
+        }
+      ]
+    },
+    {
+      "start": 5.39,
+      "end": 6.676,
+      "text": "FORER GAVE EVERY STUDENT",
+      "words": [
+        {
+          "text": "Forer",
+          "start": 5.39,
+          "end": 5.696
+        },
+        {
+          "text": "gave",
+          "start": 5.696,
+          "end": 5.941
+        },
+        {
+          "text": "every",
+          "start": 5.941,
+          "end": 6.247
+        },
+        {
+          "text": "student",
+          "start": 6.247,
+          "end": 6.676
+        }
+      ]
+    },
+    {
+      "start": 6.676,
+      "end": 8.085,
+      "text": "THE EXACT SAME PERSONALITY",
+      "words": [
+        {
+          "text": "the",
+          "start": 6.676,
+          "end": 6.86
+        },
+        {
+          "text": "exact",
+          "start": 6.86,
+          "end": 7.166
+        },
+        {
+          "text": "same",
+          "start": 7.166,
+          "end": 7.411
+        },
+        {
+          "text": "personality",
+          "start": 7.411,
+          "end": 8.085
+        }
+      ]
+    },
+    {
+      "start": 8.085,
+      "end": 9.065,
+      "text": "DESCRIPTION.",
+      "words": [
+        {
+          "text": "description.",
+          "start": 8.085,
+          "end": 9.065
+        }
+      ]
+    },
+    {
+      "start": 9.065,
+      "end": 10.045,
+      "text": "THEY RATED IT ABOUT",
+      "words": [
+        {
+          "text": "They",
+          "start": 9.065,
+          "end": 9.31
+        },
+        {
+          "text": "rated",
+          "start": 9.31,
+          "end": 9.616
+        },
+        {
+          "text": "it",
+          "start": 9.616,
+          "end": 9.738
+        },
+        {
+          "text": "about",
+          "start": 9.738,
+          "end": 10.045
+        }
+      ]
+    },
+    {
+      "start": 10.045,
+      "end": 10.841,
+      "text": "FOUR OUT OF FIVE",
+      "words": [
+        {
+          "text": "four",
+          "start": 10.045,
+          "end": 10.29
+        },
+        {
+          "text": "out",
+          "start": 10.29,
+          "end": 10.473
+        },
+        {
+          "text": "of",
+          "start": 10.473,
+          "end": 10.596
+        },
+        {
+          "text": "five",
+          "start": 10.596,
+          "end": 10.841
+        }
+      ]
+    },
+    {
+      "start": 10.841,
+      "end": 11.821,
+      "text": "FOR ACCURACY.",
+      "words": [
+        {
+          "text": "for",
+          "start": 10.841,
+          "end": 11.025
+        },
+        {
+          "text": "accuracy.",
+          "start": 11.025,
+          "end": 11.821
+        }
+      ]
+    },
+    {
+      "start": 11.821,
+      "end": 13.046,
+      "text": "IT'S THE BARNUM EFFECT:",
+      "words": [
+        {
+          "text": "It's",
+          "start": 11.821,
+          "end": 12.005
+        },
+        {
+          "text": "the",
+          "start": 12.005,
+          "end": 12.188
+        },
+        {
+          "text": "Barnum",
+          "start": 12.188,
+          "end": 12.556
+        },
+        {
+          "text": "effect:",
+          "start": 12.556,
+          "end": 13.046
+        }
+      ]
+    },
+    {
+      "start": 13.046,
+      "end": 14.945,
+      "text": "VAGUE, FLATTERING STATEMENTS FEEL",
+      "words": [
+        {
+          "text": "vague,",
+          "start": 13.046,
+          "end": 13.475
+        },
+        {
+          "text": "flattering",
+          "start": 13.475,
+          "end": 14.087
+        },
+        {
+          "text": "statements",
+          "start": 14.087,
+          "end": 14.7
+        },
+        {
+          "text": "feel",
+          "start": 14.7,
+          "end": 14.945
+        }
+      ]
+    },
+    {
+      "start": 14.945,
+      "end": 16.414,
+      "text": "PERSONAL BECAUSE YOUR BRAIN",
+      "words": [
+        {
+          "text": "personal",
+          "start": 14.945,
+          "end": 15.434
+        },
+        {
+          "text": "because",
+          "start": 15.434,
+          "end": 15.863
+        },
+        {
+          "text": "your",
+          "start": 15.863,
+          "end": 16.108
+        },
+        {
+          "text": "brain",
+          "start": 16.108,
+          "end": 16.414
+        }
+      ]
+    },
+    {
+      "start": 16.414,
+      "end": 17.762,
+      "text": "FILLS IN THE DETAILS.",
+      "words": [
+        {
+          "text": "fills",
+          "start": 16.414,
+          "end": 16.721
+        },
+        {
+          "text": "in",
+          "start": 16.721,
+          "end": 16.843
+        },
+        {
+          "text": "the",
+          "start": 16.843,
+          "end": 17.027
+        },
+        {
+          "text": "details.",
+          "start": 17.027,
+          "end": 17.762
+        }
+      ]
+    },
+    {
+      "start": 17.762,
+      "end": 19.109,
+      "text": "YOU'RE NOT BEING READ.",
+      "words": [
+        {
+          "text": "You're",
+          "start": 17.762,
+          "end": 18.068
+        },
+        {
+          "text": "not",
+          "start": 18.068,
+          "end": 18.252
+        },
+        {
+          "text": "being",
+          "start": 18.252,
+          "end": 18.558
+        },
+        {
+          "text": "read.",
+          "start": 18.558,
+          "end": 19.109
+        }
+      ]
+    },
+    {
+      "start": 19.109,
+      "end": 20.641,
+      "text": "YOU'RE DOING THE READING.",
+      "words": [
+        {
+          "text": "You're",
+          "start": 19.109,
+          "end": 19.416
+        },
+        {
+          "text": "doing",
+          "start": 19.416,
+          "end": 19.722
+        },
+        {
+          "text": "the",
+          "start": 19.722,
+          "end": 19.906
+        },
+        {
+          "text": "reading.",
+          "start": 19.906,
+          "end": 20.641
+        }
+      ]
+    },
+    {
+      "start": 20.641,
+      "end": 21.988,
+      "text": "WHAT'S THE LAST PREDICTION",
+      "words": [
+        {
+          "text": "What's",
+          "start": 20.641,
+          "end": 20.947
+        },
+        {
+          "text": "the",
+          "start": 20.947,
+          "end": 21.131
+        },
+        {
+          "text": "last",
+          "start": 21.131,
+          "end": 21.376
+        },
+        {
+          "text": "prediction",
+          "start": 21.376,
+          "end": 21.988
+        }
+      ]
+    },
+    {
+      "start": 21.988,
+      "end": 22.968,
+      "text": "YOU BELIEVED?",
+      "words": [
+        {
+          "text": "you",
+          "start": 21.988,
+          "end": 22.172
+        },
+        {
+          "text": "believed?",
+          "start": 22.172,
+          "end": 22.968
+        }
+      ]
+    }
+  ]
+}

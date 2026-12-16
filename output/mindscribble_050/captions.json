@@ -1,0 +1,481 @@
+{
+  "video_id": "mindscribble_050",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.944,
+      "text": "A WOBBLY SHELF YOU",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.118
+        },
+        {
+          "text": "wobbly",
+          "start": 0.118,
+          "end": 0.472
+        },
+        {
+          "text": "shelf",
+          "start": 0.472,
+          "end": 0.767
+        },
+        {
+          "text": "you",
+          "start": 0.767,
+          "end": 0.944
+        }
+      ]
+    },
+    {
+      "start": 0.944,
+      "end": 2.361,
+      "text": "BUILT YOURSELF FEELS BETTER",
+      "words": [
+        {
+          "text": "built",
+          "start": 0.944,
+          "end": 1.239
+        },
+        {
+          "text": "yourself",
+          "start": 1.239,
+          "end": 1.712
+        },
+        {
+          "text": "feels",
+          "start": 1.712,
+          "end": 2.007
+        },
+        {
+          "text": "better",
+          "start": 2.007,
+          "end": 2.361
+        }
+      ]
+    },
+    {
+      "start": 2.361,
+      "end": 3.305,
+      "text": "THAN A PERFECT ONE",
+      "words": [
+        {
+          "text": "than",
+          "start": 2.361,
+          "end": 2.597
+        },
+        {
+          "text": "a",
+          "start": 2.597,
+          "end": 2.715
+        },
+        {
+          "text": "perfect",
+          "start": 2.715,
+          "end": 3.128
+        },
+        {
+          "text": "one",
+          "start": 3.128,
+          "end": 3.305
+        }
+      ]
+    },
+    {
+      "start": 3.305,
+      "end": 4.131,
+      "text": "YOU BOUGHT.",
+      "words": [
+        {
+          "text": "you",
+          "start": 3.305,
+          "end": 3.482
+        },
+        {
+          "text": "bought.",
+          "start": 3.482,
+          "end": 4.131
+        }
+      ]
+    },
+    {
+      "start": 4.131,
+      "end": 5.312,
+      "text": "RESEARCHERS CALL IT THE",
+      "words": [
+        {
+          "text": "Researchers",
+          "start": 4.131,
+          "end": 4.781
+        },
+        {
+          "text": "call",
+          "start": 4.781,
+          "end": 5.017
+        },
+        {
+          "text": "it",
+          "start": 5.017,
+          "end": 5.135
+        },
+        {
+          "text": "the",
+          "start": 5.135,
+          "end": 5.312
+        }
+      ]
+    },
+    {
+      "start": 5.312,
+      "end": 6.02,
+      "text": "IKEA EFFECT:",
+      "words": [
+        {
+          "text": "IKEA",
+          "start": 5.312,
+          "end": 5.548
+        },
+        {
+          "text": "effect:",
+          "start": 5.548,
+          "end": 6.02
+        }
+      ]
+    },
+    {
+      "start": 6.02,
+      "end": 7.024,
+      "text": "WE VALUE THINGS MORE",
+      "words": [
+        {
+          "text": "we",
+          "start": 6.02,
+          "end": 6.138
+        },
+        {
+          "text": "value",
+          "start": 6.138,
+          "end": 6.433
+        },
+        {
+          "text": "things",
+          "start": 6.433,
+          "end": 6.787
+        },
+        {
+          "text": "more",
+          "start": 6.787,
+          "end": 7.024
+        }
+      ]
+    },
+    {
+      "start": 7.024,
+      "end": 7.909,
+      "text": "WHEN WE PUT EFFORT",
+      "words": [
+        {
+          "text": "when",
+          "start": 7.024,
+          "end": 7.26
+        },
+        {
+          "text": "we",
+          "start": 7.26,
+          "end": 7.378
+        },
+        {
+          "text": "put",
+          "start": 7.378,
+          "end": 7.555
+        },
+        {
+          "text": "effort",
+          "start": 7.555,
+          "end": 7.909
+        }
+      ]
+    },
+    {
+      "start": 7.909,
+      "end": 9.03,
+      "text": "INTO MAKING THEM.",
+      "words": [
+        {
+          "text": "into",
+          "start": 7.909,
+          "end": 8.145
+        },
+        {
+          "text": "making",
+          "start": 8.145,
+          "end": 8.499
+        },
+        {
+          "text": "them.",
+          "start": 8.499,
+          "end": 9.03
+        }
+      ]
+    },
+    {
+      "start": 9.03,
+      "end": 10.506,
+      "text": "IN EXPERIMENTS, PEOPLE PAID",
+      "words": [
+        {
+          "text": "In",
+          "start": 9.03,
+          "end": 9.148
+        },
+        {
+          "text": "experiments,",
+          "start": 9.148,
+          "end": 9.916
+        },
+        {
+          "text": "people",
+          "start": 9.916,
+          "end": 10.27
+        },
+        {
+          "text": "paid",
+          "start": 10.27,
+          "end": 10.506
+        }
+      ]
+    },
+    {
+      "start": 10.506,
+      "end": 11.391,
+      "text": "MORE FOR THEIR OWN",
+      "words": [
+        {
+          "text": "more",
+          "start": 10.506,
+          "end": 10.742
+        },
+        {
+          "text": "for",
+          "start": 10.742,
+          "end": 10.919
+        },
+        {
+          "text": "their",
+          "start": 10.919,
+          "end": 11.214
+        },
+        {
+          "text": "own",
+          "start": 11.214,
+          "end": 11.391
+        }
+      ]
+    },
+    {
+      "start": 11.391,
+      "end": 12.572,
+      "text": "CLUMSY ORIGAMI THAN FOR",
+      "words": [
+        {
+          "text": "clumsy",
+          "start": 11.391,
+          "end": 11.745
+        },
+        {
+          "text": "origami",
+          "start": 11.745,
+          "end": 12.158
+        },
+        {
+          "text": "than",
+          "start": 12.158,
+          "end": 12.394
+        },
+        {
+          "text": "for",
+          "start": 12.394,
+          "end": 12.572
+        }
+      ]
+    },
+    {
+      "start": 12.572,
+      "end": 13.929,
+      "text": "EXPERT-MADE VERSIONS.",
+      "words": [
+        {
+          "text": "expert-made",
+          "start": 12.572,
+          "end": 13.162
+        },
+        {
+          "text": "versions.",
+          "start": 13.162,
+          "end": 13.929
+        }
+      ]
+    },
+    {
+      "start": 13.929,
+      "end": 15.227,
+      "text": "EFFORT BECOMES LOVE.",
+      "words": [
+        {
+          "text": "Effort",
+          "start": 13.929,
+          "end": 14.283
+        },
+        {
+          "text": "becomes",
+          "start": 14.283,
+          "end": 14.696
+        },
+        {
+          "text": "love.",
+          "start": 14.696,
+          "end": 15.227
+        }
+      ]
+    },
+    {
+      "start": 15.227,
+      "end": 16.113,
+      "text": "THAT'S WHY YOUR OWN",
+      "words": [
+        {
+          "text": "That's",
+          "start": 15.227,
+          "end": 15.523
+        },
+        {
+          "text": "why",
+          "start": 15.523,
+          "end": 15.7
+        },
+        {
+          "text": "your",
+          "start": 15.7,
+          "end": 15.936
+        },
+        {
+          "text": "own",
+          "start": 15.936,
+          "end": 16.113
+        }
+      ]
+    },
+    {
+      "start": 16.113,
+      "end": 16.821,
+      "text": "WORK IS HARD TO",
+      "words": [
+        {
+          "text": "work",
+          "start": 16.113,
+          "end": 16.349
+        },
+        {
+          "text": "is",
+          "start": 16.349,
+          "end": 16.467
+        },
+        {
+          "text": "hard",
+          "start": 16.467,
+          "end": 16.703
+        },
+        {
+          "text": "to",
+          "start": 16.703,
+          "end": 16.821
+        }
+      ]
+    },
+    {
+      "start": 16.821,
+      "end": 17.411,
+      "text": "JUDGE.",
+      "words": [
+        {
+          "text": "judge.",
+          "start": 16.821,
+          "end": 17.411
+        }
+      ]
+    },
+    {
+      "start": 17.411,
+      "end": 18.238,
+      "text": "WHAT DID YOU MAKE",
+      "words": [
+        {
+          "text": "What",
+          "start": 17.411,
+          "end": 17.647
+        },
+        {
+          "text": "did",
+          "start": 17.647,
+          "end": 17.824
+        },
+        {
+          "text": "you",
+          "start": 17.824,
+          "end": 18.001
+        },
+        {
+          "text": "make",
+          "start": 18.001,
+          "end": 18.238
+        }
+      ]
+    },
+    {
+      "start": 18.238,
+      "end": 19.536,
+      "text": "THAT YOU'D NEVER SELL?",
+      "words": [
+        {
+          "text": "that",
+          "start": 18.238,
+          "end": 18.474
+        },
+        {
+          "text": "you'd",
+          "start": 18.474,
+          "end": 18.71
+        },
+        {
+          "text": "never",
+          "start": 18.71,
+          "end": 19.005
+        },
+        {
+          "text": "sell?",
+          "start": 19.005,
+          "end": 19.536
+        }
+      ]
+    }
+  ]
+}

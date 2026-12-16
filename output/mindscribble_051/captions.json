@@ -1,0 +1,451 @@
+{
+  "video_id": "mindscribble_051",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.073,
+      "text": "WHEN YOU'RE LATE, IT'S",
+      "words": [
+        {
+          "text": "When",
+          "start": 0.0,
+          "end": 0.238
+        },
+        {
+          "text": "you're",
+          "start": 0.238,
+          "end": 0.536
+        },
+        {
+          "text": "late,",
+          "start": 0.536,
+          "end": 0.894
+        },
+        {
+          "text": "it's",
+          "start": 0.894,
+          "end": 1.073
+        }
+      ]
+    },
+    {
+      "start": 1.073,
+      "end": 1.788,
+      "text": "TRAFFIC.",
+      "words": [
+        {
+          "text": "traffic.",
+          "start": 1.073,
+          "end": 1.788
+        }
+      ]
+    },
+    {
+      "start": 1.788,
+      "end": 3.099,
+      "text": "WHEN THEY'RE LATE, THEY'RE",
+      "words": [
+        {
+          "text": "When",
+          "start": 1.788,
+          "end": 2.026
+        },
+        {
+          "text": "they're",
+          "start": 2.026,
+          "end": 2.384
+        },
+        {
+          "text": "late,",
+          "start": 2.384,
+          "end": 2.741
+        },
+        {
+          "text": "they're",
+          "start": 2.741,
+          "end": 3.099
+        }
+      ]
+    },
+    {
+      "start": 3.099,
+      "end": 4.171,
+      "text": "DISRESPECTFUL.",
+      "words": [
+        {
+          "text": "disrespectful.",
+          "start": 3.099,
+          "end": 4.171
+        }
+      ]
+    },
+    {
+      "start": 4.171,
+      "end": 5.84,
+      "text": "IT'S THE FUNDAMENTAL ATTRIBUTION",
+      "words": [
+        {
+          "text": "It's",
+          "start": 4.171,
+          "end": 4.35
+        },
+        {
+          "text": "the",
+          "start": 4.35,
+          "end": 4.529
+        },
+        {
+          "text": "fundamental",
+          "start": 4.529,
+          "end": 5.184
+        },
+        {
+          "text": "attribution",
+          "start": 5.184,
+          "end": 5.84
+        }
+      ]
+    },
+    {
+      "start": 5.84,
+      "end": 6.257,
+      "text": "ERROR:",
+      "words": [
+        {
+          "text": "error:",
+          "start": 5.84,
+          "end": 6.257
+        }
+      ]
+    },
+    {
+      "start": 6.257,
+      "end": 7.389,
+      "text": "WE BLAME OTHER PEOPLE'S",
+      "words": [
+        {
+          "text": "we",
+          "start": 6.257,
+          "end": 6.376
+        },
+        {
+          "text": "blame",
+          "start": 6.376,
+          "end": 6.674
+        },
+        {
+          "text": "other",
+          "start": 6.674,
+          "end": 6.972
+        },
+        {
+          "text": "people's",
+          "start": 6.972,
+          "end": 7.389
+        }
+      ]
+    },
+    {
+      "start": 7.389,
+      "end": 8.581,
+      "text": "CHARACTER, BUT OUR OWN",
+      "words": [
+        {
+          "text": "character,",
+          "start": 7.389,
+          "end": 8.045
+        },
+        {
+          "text": "but",
+          "start": 8.045,
+          "end": 8.224
+        },
+        {
+          "text": "our",
+          "start": 8.224,
+          "end": 8.402
+        },
+        {
+          "text": "own",
+          "start": 8.402,
+          "end": 8.581
+        }
+      ]
+    },
+    {
+      "start": 8.581,
+      "end": 9.654,
+      "text": "CIRCUMSTANCES.",
+      "words": [
+        {
+          "text": "circumstances.",
+          "start": 8.581,
+          "end": 9.654
+        }
+      ]
+    },
+    {
+      "start": 9.654,
+      "end": 10.428,
+      "text": "YOU SEE YOUR OWN",
+      "words": [
+        {
+          "text": "You",
+          "start": 9.654,
+          "end": 9.833
+        },
+        {
+          "text": "see",
+          "start": 9.833,
+          "end": 10.011
+        },
+        {
+          "text": "your",
+          "start": 10.011,
+          "end": 10.25
+        },
+        {
+          "text": "own",
+          "start": 10.25,
+          "end": 10.428
+        }
+      ]
+    },
+    {
+      "start": 10.428,
+      "end": 11.203,
+      "text": "WHOLE DAY.",
+      "words": [
+        {
+          "text": "whole",
+          "start": 10.428,
+          "end": 10.726
+        },
+        {
+          "text": "day.",
+          "start": 10.726,
+          "end": 11.203
+        }
+      ]
+    },
+    {
+      "start": 11.203,
+      "end": 11.918,
+      "text": "YOU ONLY SEE A",
+      "words": [
+        {
+          "text": "You",
+          "start": 11.203,
+          "end": 11.382
+        },
+        {
+          "text": "only",
+          "start": 11.382,
+          "end": 11.62
+        },
+        {
+          "text": "see",
+          "start": 11.62,
+          "end": 11.799
+        },
+        {
+          "text": "a",
+          "start": 11.799,
+          "end": 11.918
+        }
+      ]
+    },
+    {
+      "start": 11.918,
+      "end": 13.229,
+      "text": "THIN SLICE OF THEIRS.",
+      "words": [
+        {
+          "text": "thin",
+          "start": 11.918,
+          "end": 12.157
+        },
+        {
+          "text": "slice",
+          "start": 12.157,
+          "end": 12.455
+        },
+        {
+          "text": "of",
+          "start": 12.455,
+          "end": 12.574
+        },
+        {
+          "text": "theirs.",
+          "start": 12.574,
+          "end": 13.229
+        }
+      ]
+    },
+    {
+      "start": 13.229,
+      "end": 14.362,
+      "text": "BEFORE YOU JUDGE, ASK",
+      "words": [
+        {
+          "text": "Before",
+          "start": 13.229,
+          "end": 13.587
+        },
+        {
+          "text": "you",
+          "start": 13.587,
+          "end": 13.766
+        },
+        {
+          "text": "judge,",
+          "start": 13.766,
+          "end": 14.183
+        },
+        {
+          "text": "ask",
+          "start": 14.183,
+          "end": 14.362
+        }
+      ]
+    },
+    {
+      "start": 14.362,
+      "end": 15.255,
+      "text": "WHAT THEY MIGHT BE",
+      "words": [
+        {
+          "text": "what",
+          "start": 14.362,
+          "end": 14.6
+        },
+        {
+          "text": "they",
+          "start": 14.6,
+          "end": 14.838
+        },
+        {
+          "text": "might",
+          "start": 14.838,
+          "end": 15.136
+        },
+        {
+          "text": "be",
+          "start": 15.136,
+          "end": 15.255
+        }
+      ]
+    },
+    {
+      "start": 15.255,
+      "end": 16.328,
+      "text": "DEALING WITH THAT YOU",
+      "words": [
+        {
+          "text": "dealing",
+          "start": 15.255,
+          "end": 15.673
+        },
+        {
+          "text": "with",
+          "start": 15.673,
+          "end": 15.911
+        },
+        {
+          "text": "that",
+          "start": 15.911,
+          "end": 16.149
+        },
+        {
+          "text": "you",
+          "start": 16.149,
+          "end": 16.328
+        }
+      ]
+    },
+    {
+      "start": 16.328,
+      "end": 17.043,
+      "text": "CAN'T SEE.",
+      "words": [
+        {
+          "text": "can't",
+          "start": 16.328,
+          "end": 16.566
+        },
+        {
+          "text": "see.",
+          "start": 16.566,
+          "end": 17.043
+        }
+      ]
+    },
+    {
+      "start": 17.043,
+      "end": 18.175,
+      "text": "WHO DESERVES A SECOND",
+      "words": [
+        {
+          "text": "Who",
+          "start": 17.043,
+          "end": 17.222
+        },
+        {
+          "text": "deserves",
+          "start": 17.222,
+          "end": 17.699
+        },
+        {
+          "text": "a",
+          "start": 17.699,
+          "end": 17.818
+        },
+        {
+          "text": "second",
+          "start": 17.818,
+          "end": 18.175
+        }
+      ]
+    },
+    {
+      "start": 18.175,
+      "end": 19.248,
+      "text": "CHANCE FROM YOU?",
+      "words": [
+        {
+          "text": "chance",
+          "start": 18.175,
+          "end": 18.533
+        },
+        {
+          "text": "from",
+          "start": 18.533,
+          "end": 18.771
+        },
+        {
+          "text": "you?",
+          "start": 18.771,
+          "end": 19.248
+        }
+      ]
+    }
+  ]
+}
