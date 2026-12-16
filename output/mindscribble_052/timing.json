@@ -1,0 +1,287 @@
+[
+  {
+    "word": "Your",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "word": "brain",
+    "start": 0.24,
+    "end": 0.54
+  },
+  {
+    "word": "is",
+    "start": 0.54,
+    "end": 0.66
+  },
+  {
+    "word": "a",
+    "start": 0.66,
+    "end": 0.78
+  },
+  {
+    "word": "lawyer,",
+    "start": 0.78,
+    "end": 1.26
+  },
+  {
+    "word": "not",
+    "start": 1.26,
+    "end": 1.44
+  },
+  {
+    "word": "a",
+    "start": 1.44,
+    "end": 1.56
+  },
+  {
+    "word": "judge.",
+    "start": 1.56,
+    "end": 2.16
+  },
+  {
+    "word": "It's",
+    "start": 2.16,
+    "end": 2.34
+  },
+  {
+    "word": "called",
+    "start": 2.34,
+    "end": 2.7
+  },
+  {
+    "word": "confirmation",
+    "start": 2.7,
+    "end": 3.42
+  },
+  {
+    "word": "bias:",
+    "start": 3.42,
+    "end": 3.78
+  },
+  {
+    "word": "we",
+    "start": 3.78,
+    "end": 3.9
+  },
+  {
+    "word": "notice",
+    "start": 3.9,
+    "end": 4.26
+  },
+  {
+    "word": "information",
+    "start": 4.26,
+    "end": 4.92
+  },
+  {
+    "word": "that",
+    "start": 4.92,
+    "end": 5.16
+  },
+  {
+    "word": "fits",
+    "start": 5.16,
+    "end": 5.4
+  },
+  {
+    "word": "what",
+    "start": 5.4,
+    "end": 5.64
+  },
+  {
+    "word": "we",
+    "start": 5.64,
+    "end": 5.76
+  },
+  {
+    "word": "already",
+    "start": 5.76,
+    "end": 6.18
+  },
+  {
+    "word": "believe,",
+    "start": 6.18,
+    "end": 6.72
+  },
+  {
+    "word": "and",
+    "start": 6.72,
+    "end": 6.9
+  },
+  {
+    "word": "ignore",
+    "start": 6.9,
+    "end": 7.26
+  },
+  {
+    "word": "what",
+    "start": 7.26,
+    "end": 7.5
+  },
+  {
+    "word": "doesn't.",
+    "start": 7.5,
+    "end": 8.16
+  },
+  {
+    "word": "Two",
+    "start": 8.16,
+    "end": 8.34
+  },
+  {
+    "word": "people",
+    "start": 8.34,
+    "end": 8.7
+  },
+  {
+    "word": "can",
+    "start": 8.7,
+    "end": 8.88
+  },
+  {
+    "word": "watch",
+    "start": 8.88,
+    "end": 9.18
+  },
+  {
+    "word": "the",
+    "start": 9.18,
+    "end": 9.36
+  },
+  {
+    "word": "same",
+    "start": 9.36,
+    "end": 9.6
+  },
+  {
+    "word": "event",
+    "start": 9.6,
+    "end": 9.9
+  },
+  {
+    "word": "and",
+    "start": 9.9,
+    "end": 10.08
+  },
+  {
+    "word": "walk",
+    "start": 10.08,
+    "end": 10.32
+  },
+  {
+    "word": "away",
+    "start": 10.32,
+    "end": 10.56
+  },
+  {
+    "word": "more",
+    "start": 10.56,
+    "end": 10.8
+  },
+  {
+    "word": "certain",
+    "start": 10.8,
+    "end": 11.22
+  },
+  {
+    "word": "of",
+    "start": 11.22,
+    "end": 11.34
+  },
+  {
+    "word": "opposite",
+    "start": 11.34,
+    "end": 11.82
+  },
+  {
+    "word": "things.",
+    "start": 11.82,
+    "end": 12.48
+  },
+  {
+    "word": "Try",
+    "start": 12.48,
+    "end": 12.66
+  },
+  {
+    "word": "this:",
+    "start": 12.66,
+    "end": 13.02
+  },
+  {
+    "word": "actively",
+    "start": 13.02,
+    "end": 13.5
+  },
+  {
+    "word": "search",
+    "start": 13.5,
+    "end": 13.86
+  },
+  {
+    "word": "for",
+    "start": 13.86,
+    "end": 14.04
+  },
+  {
+    "word": "the",
+    "start": 14.04,
+    "end": 14.22
+  },
+  {
+    "word": "best",
+    "start": 14.22,
+    "end": 14.46
+  },
+  {
+    "word": "argument",
+    "start": 14.46,
+    "end": 14.94
+  },
+  {
+    "word": "against",
+    "start": 14.94,
+    "end": 15.36
+  },
+  {
+    "word": "your",
+    "start": 15.36,
+    "end": 15.6
+  },
+  {
+    "word": "own",
+    "start": 15.6,
+    "end": 15.78
+  },
+  {
+    "word": "view.",
+    "start": 15.78,
+    "end": 16.32
+  },
+  {
+    "word": "What",
+    "start": 16.32,
+    "end": 16.56
+  },
+  {
+    "word": "would",
+    "start": 16.56,
+    "end": 16.86
+  },
+  {
+    "word": "change",
+    "start": 16.86,
+    "end": 17.22
+  },
+  {
+    "word": "your",
+    "start": 17.22,
+    "end": 17.46
+  },
+  {
+    "word": "mind?",
+    "start": 17.46,
+    "end": 18.0
+  }
+]
