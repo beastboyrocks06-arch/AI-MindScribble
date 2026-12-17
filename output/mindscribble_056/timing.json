@@ -1,0 +1,327 @@
+[
+  {
+    "word": "Losing",
+    "start": 0,
+    "end": 0.37
+  },
+  {
+    "word": "a",
+    "start": 0.37,
+    "end": 0.493
+  },
+  {
+    "word": "hundred",
+    "start": 0.493,
+    "end": 0.925
+  },
+  {
+    "word": "dollars",
+    "start": 0.925,
+    "end": 1.357
+  },
+  {
+    "word": "hurts",
+    "start": 1.357,
+    "end": 1.665
+  },
+  {
+    "word": "far",
+    "start": 1.665,
+    "end": 1.85
+  },
+  {
+    "word": "more",
+    "start": 1.85,
+    "end": 2.097
+  },
+  {
+    "word": "than",
+    "start": 2.097,
+    "end": 2.344
+  },
+  {
+    "word": "finding",
+    "start": 2.344,
+    "end": 2.776
+  },
+  {
+    "word": "a",
+    "start": 2.776,
+    "end": 2.899
+  },
+  {
+    "word": "hundred",
+    "start": 2.899,
+    "end": 3.331
+  },
+  {
+    "word": "feels",
+    "start": 3.331,
+    "end": 3.639
+  },
+  {
+    "word": "good.",
+    "start": 3.639,
+    "end": 4.194
+  },
+  {
+    "word": "It's",
+    "start": 4.194,
+    "end": 4.379
+  },
+  {
+    "word": "loss",
+    "start": 4.379,
+    "end": 4.626
+  },
+  {
+    "word": "aversion.",
+    "start": 4.626,
+    "end": 5.428
+  },
+  {
+    "word": "Kahneman",
+    "start": 5.428,
+    "end": 5.922
+  },
+  {
+    "word": "and",
+    "start": 5.922,
+    "end": 6.107
+  },
+  {
+    "word": "Tversky",
+    "start": 6.107,
+    "end": 6.538
+  },
+  {
+    "word": "found",
+    "start": 6.538,
+    "end": 6.847
+  },
+  {
+    "word": "that",
+    "start": 6.847,
+    "end": 7.094
+  },
+  {
+    "word": "losses",
+    "start": 7.094,
+    "end": 7.464
+  },
+  {
+    "word": "feel",
+    "start": 7.464,
+    "end": 7.71
+  },
+  {
+    "word": "roughly",
+    "start": 7.71,
+    "end": 8.142
+  },
+  {
+    "word": "twice",
+    "start": 8.142,
+    "end": 8.451
+  },
+  {
+    "word": "as",
+    "start": 8.451,
+    "end": 8.574
+  },
+  {
+    "word": "strong",
+    "start": 8.574,
+    "end": 8.944
+  },
+  {
+    "word": "as",
+    "start": 8.944,
+    "end": 9.067
+  },
+  {
+    "word": "equal",
+    "start": 9.067,
+    "end": 9.376
+  },
+  {
+    "word": "gains.",
+    "start": 9.376,
+    "end": 9.993
+  },
+  {
+    "word": "That's",
+    "start": 9.993,
+    "end": 10.301
+  },
+  {
+    "word": "why",
+    "start": 10.301,
+    "end": 10.486
+  },
+  {
+    "word": "people",
+    "start": 10.486,
+    "end": 10.856
+  },
+  {
+    "word": "hold",
+    "start": 10.856,
+    "end": 11.103
+  },
+  {
+    "word": "losing",
+    "start": 11.103,
+    "end": 11.473
+  },
+  {
+    "word": "stocks,",
+    "start": 11.473,
+    "end": 11.966
+  },
+  {
+    "word": "stay",
+    "start": 11.966,
+    "end": 12.213
+  },
+  {
+    "word": "in",
+    "start": 12.213,
+    "end": 12.337
+  },
+  {
+    "word": "bad",
+    "start": 12.337,
+    "end": 12.522
+  },
+  {
+    "word": "deals,",
+    "start": 12.522,
+    "end": 12.953
+  },
+  {
+    "word": "and",
+    "start": 12.953,
+    "end": 13.138
+  },
+  {
+    "word": "refuse",
+    "start": 13.138,
+    "end": 13.509
+  },
+  {
+    "word": "good",
+    "start": 13.509,
+    "end": 13.755
+  },
+  {
+    "word": "risks.",
+    "start": 13.755,
+    "end": 14.372
+  },
+  {
+    "word": "Frame",
+    "start": 14.372,
+    "end": 14.681
+  },
+  {
+    "word": "choices",
+    "start": 14.681,
+    "end": 15.112
+  },
+  {
+    "word": "by",
+    "start": 15.112,
+    "end": 15.236
+  },
+  {
+    "word": "what",
+    "start": 15.236,
+    "end": 15.482
+  },
+  {
+    "word": "you",
+    "start": 15.482,
+    "end": 15.667
+  },
+  {
+    "word": "could",
+    "start": 15.667,
+    "end": 15.976
+  },
+  {
+    "word": "gain,",
+    "start": 15.976,
+    "end": 16.346
+  },
+  {
+    "word": "not",
+    "start": 16.346,
+    "end": 16.531
+  },
+  {
+    "word": "only",
+    "start": 16.531,
+    "end": 16.778
+  },
+  {
+    "word": "what",
+    "start": 16.778,
+    "end": 17.024
+  },
+  {
+    "word": "you",
+    "start": 17.024,
+    "end": 17.21
+  },
+  {
+    "word": "could",
+    "start": 17.21,
+    "end": 17.518
+  },
+  {
+    "word": "lose.",
+    "start": 17.518,
+    "end": 18.073
+  },
+  {
+    "word": "What",
+    "start": 18.073,
+    "end": 18.32
+  },
+  {
+    "word": "fear",
+    "start": 18.32,
+    "end": 18.567
+  },
+  {
+    "word": "of",
+    "start": 18.567,
+    "end": 18.69
+  },
+  {
+    "word": "loss",
+    "start": 18.69,
+    "end": 18.937
+  },
+  {
+    "word": "is",
+    "start": 18.937,
+    "end": 19.06
+  },
+  {
+    "word": "holding",
+    "start": 19.06,
+    "end": 19.492
+  },
+  {
+    "word": "you",
+    "start": 19.492,
+    "end": 19.677
+  },
+  {
+    "word": "back?",
+    "start": 19.677,
+    "end": 20.232
+  }
+]
