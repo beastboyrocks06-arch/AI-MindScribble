@@ -1,0 +1,481 @@
+{
+  "video_id": "mindscribble_056",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.357,
+      "text": "LOSING A HUNDRED DOLLARS",
+      "words": [
+        {
+          "text": "Losing",
+          "start": 0.0,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.37,
+          "end": 0.493
+        },
+        {
+          "text": "hundred",
+          "start": 0.493,
+          "end": 0.925
+        },
+        {
+          "text": "dollars",
+          "start": 0.925,
+          "end": 1.357
+        }
+      ]
+    },
+    {
+      "start": 1.357,
+      "end": 2.344,
+      "text": "HURTS FAR MORE THAN",
+      "words": [
+        {
+          "text": "hurts",
+          "start": 1.357,
+          "end": 1.665
+        },
+        {
+          "text": "far",
+          "start": 1.665,
+          "end": 1.85
+        },
+        {
+          "text": "more",
+          "start": 1.85,
+          "end": 2.097
+        },
+        {
+          "text": "than",
+          "start": 2.097,
+          "end": 2.344
+        }
+      ]
+    },
+    {
+      "start": 2.344,
+      "end": 3.639,
+      "text": "FINDING A HUNDRED FEELS",
+      "words": [
+        {
+          "text": "finding",
+          "start": 2.344,
+          "end": 2.776
+        },
+        {
+          "text": "a",
+          "start": 2.776,
+          "end": 2.899
+        },
+        {
+          "text": "hundred",
+          "start": 2.899,
+          "end": 3.331
+        },
+        {
+          "text": "feels",
+          "start": 3.331,
+          "end": 3.639
+        }
+      ]
+    },
+    {
+      "start": 3.639,
+      "end": 4.194,
+      "text": "GOOD.",
+      "words": [
+        {
+          "text": "good.",
+          "start": 3.639,
+          "end": 4.194
+        }
+      ]
+    },
+    {
+      "start": 4.194,
+      "end": 5.428,
+      "text": "IT'S LOSS AVERSION.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 4.194,
+          "end": 4.379
+        },
+        {
+          "text": "loss",
+          "start": 4.379,
+          "end": 4.626
+        },
+        {
+          "text": "aversion.",
+          "start": 4.626,
+          "end": 5.428
+        }
+      ]
+    },
+    {
+      "start": 5.428,
+      "end": 6.847,
+      "text": "KAHNEMAN AND TVERSKY FOUND",
+      "words": [
+        {
+          "text": "Kahneman",
+          "start": 5.428,
+          "end": 5.922
+        },
+        {
+          "text": "and",
+          "start": 5.922,
+          "end": 6.107
+        },
+        {
+          "text": "Tversky",
+          "start": 6.107,
+          "end": 6.538
+        },
+        {
+          "text": "found",
+          "start": 6.538,
+          "end": 6.847
+        }
+      ]
+    },
+    {
+      "start": 6.847,
+      "end": 8.142,
+      "text": "THAT LOSSES FEEL ROUGHLY",
+      "words": [
+        {
+          "text": "that",
+          "start": 6.847,
+          "end": 7.094
+        },
+        {
+          "text": "losses",
+          "start": 7.094,
+          "end": 7.464
+        },
+        {
+          "text": "feel",
+          "start": 7.464,
+          "end": 7.71
+        },
+        {
+          "text": "roughly",
+          "start": 7.71,
+          "end": 8.142
+        }
+      ]
+    },
+    {
+      "start": 8.142,
+      "end": 9.067,
+      "text": "TWICE AS STRONG AS",
+      "words": [
+        {
+          "text": "twice",
+          "start": 8.142,
+          "end": 8.451
+        },
+        {
+          "text": "as",
+          "start": 8.451,
+          "end": 8.574
+        },
+        {
+          "text": "strong",
+          "start": 8.574,
+          "end": 8.944
+        },
+        {
+          "text": "as",
+          "start": 8.944,
+          "end": 9.067
+        }
+      ]
+    },
+    {
+      "start": 9.067,
+      "end": 9.993,
+      "text": "EQUAL GAINS.",
+      "words": [
+        {
+          "text": "equal",
+          "start": 9.067,
+          "end": 9.376
+        },
+        {
+          "text": "gains.",
+          "start": 9.376,
+          "end": 9.993
+        }
+      ]
+    },
+    {
+      "start": 9.993,
+      "end": 11.103,
+      "text": "THAT'S WHY PEOPLE HOLD",
+      "words": [
+        {
+          "text": "That's",
+          "start": 9.993,
+          "end": 10.301
+        },
+        {
+          "text": "why",
+          "start": 10.301,
+          "end": 10.486
+        },
+        {
+          "text": "people",
+          "start": 10.486,
+          "end": 10.856
+        },
+        {
+          "text": "hold",
+          "start": 10.856,
+          "end": 11.103
+        }
+      ]
+    },
+    {
+      "start": 11.103,
+      "end": 12.337,
+      "text": "LOSING STOCKS, STAY IN",
+      "words": [
+        {
+          "text": "losing",
+          "start": 11.103,
+          "end": 11.473
+        },
+        {
+          "text": "stocks,",
+          "start": 11.473,
+          "end": 11.966
+        },
+        {
+          "text": "stay",
+          "start": 11.966,
+          "end": 12.213
+        },
+        {
+          "text": "in",
+          "start": 12.213,
+          "end": 12.337
+        }
+      ]
+    },
+    {
+      "start": 12.337,
+      "end": 13.509,
+      "text": "BAD DEALS, AND REFUSE",
+      "words": [
+        {
+          "text": "bad",
+          "start": 12.337,
+          "end": 12.522
+        },
+        {
+          "text": "deals,",
+          "start": 12.522,
+          "end": 12.953
+        },
+        {
+          "text": "and",
+          "start": 12.953,
+          "end": 13.138
+        },
+        {
+          "text": "refuse",
+          "start": 13.138,
+          "end": 13.509
+        }
+      ]
+    },
+    {
+      "start": 13.509,
+      "end": 14.372,
+      "text": "GOOD RISKS.",
+      "words": [
+        {
+          "text": "good",
+          "start": 13.509,
+          "end": 13.755
+        },
+        {
+          "text": "risks.",
+          "start": 13.755,
+          "end": 14.372
+        }
+      ]
+    },
+    {
+      "start": 14.372,
+      "end": 15.482,
+      "text": "FRAME CHOICES BY WHAT",
+      "words": [
+        {
+          "text": "Frame",
+          "start": 14.372,
+          "end": 14.681
+        },
+        {
+          "text": "choices",
+          "start": 14.681,
+          "end": 15.112
+        },
+        {
+          "text": "by",
+          "start": 15.112,
+          "end": 15.236
+        },
+        {
+          "text": "what",
+          "start": 15.236,
+          "end": 15.482
+        }
+      ]
+    },
+    {
+      "start": 15.482,
+      "end": 16.531,
+      "text": "YOU COULD GAIN, NOT",
+      "words": [
+        {
+          "text": "you",
+          "start": 15.482,
+          "end": 15.667
+        },
+        {
+          "text": "could",
+          "start": 15.667,
+          "end": 15.976
+        },
+        {
+          "text": "gain,",
+          "start": 15.976,
+          "end": 16.346
+        },
+        {
+          "text": "not",
+          "start": 16.346,
+          "end": 16.531
+        }
+      ]
+    },
+    {
+      "start": 16.531,
+      "end": 17.518,
+      "text": "ONLY WHAT YOU COULD",
+      "words": [
+        {
+          "text": "only",
+          "start": 16.531,
+          "end": 16.778
+        },
+        {
+          "text": "what",
+          "start": 16.778,
+          "end": 17.024
+        },
+        {
+          "text": "you",
+          "start": 17.024,
+          "end": 17.21
+        },
+        {
+          "text": "could",
+          "start": 17.21,
+          "end": 17.518
+        }
+      ]
+    },
+    {
+      "start": 17.518,
+      "end": 18.073,
+      "text": "LOSE.",
+      "words": [
+        {
+          "text": "lose.",
+          "start": 17.518,
+          "end": 18.073
+        }
+      ]
+    },
+    {
+      "start": 18.073,
+      "end": 18.937,
+      "text": "WHAT FEAR OF LOSS",
+      "words": [
+        {
+          "text": "What",
+          "start": 18.073,
+          "end": 18.32
+        },
+        {
+          "text": "fear",
+          "start": 18.32,
+          "end": 18.567
+        },
+        {
+          "text": "of",
+          "start": 18.567,
+          "end": 18.69
+        },
+        {
+          "text": "loss",
+          "start": 18.69,
+          "end": 18.937
+        }
+      ]
+    },
+    {
+      "start": 18.937,
+      "end": 20.232,
+      "text": "IS HOLDING YOU BACK?",
+      "words": [
+        {
+          "text": "is",
+          "start": 18.937,
+          "end": 19.06
+        },
+        {
+          "text": "holding",
+          "start": 19.06,
+          "end": 19.492
+        },
+        {
+          "text": "you",
+          "start": 19.492,
+          "end": 19.677
+        },
+        {
+          "text": "back?",
+          "start": 19.677,
+          "end": 20.232
+        }
+      ]
+    }
+  ]
+}
