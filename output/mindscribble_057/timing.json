@@ -1,0 +1,322 @@
+[
+  {
+    "word": "You're",
+    "start": 0,
+    "end": 0.288
+  },
+  {
+    "word": "a",
+    "start": 0.288,
+    "end": 0.403
+  },
+  {
+    "word": "different",
+    "start": 0.403,
+    "end": 0.921
+  },
+  {
+    "word": "person",
+    "start": 0.921,
+    "end": 1.267
+  },
+  {
+    "word": "when",
+    "start": 1.267,
+    "end": 1.497
+  },
+  {
+    "word": "someone's",
+    "start": 1.497,
+    "end": 1.958
+  },
+  {
+    "word": "watching.",
+    "start": 1.958,
+    "end": 2.707
+  },
+  {
+    "word": "It's",
+    "start": 2.707,
+    "end": 2.879
+  },
+  {
+    "word": "called",
+    "start": 2.879,
+    "end": 3.225
+  },
+  {
+    "word": "the",
+    "start": 3.225,
+    "end": 3.398
+  },
+  {
+    "word": "Hawthorne",
+    "start": 3.398,
+    "end": 3.916
+  },
+  {
+    "word": "effect,",
+    "start": 3.916,
+    "end": 4.377
+  },
+  {
+    "word": "named",
+    "start": 4.377,
+    "end": 4.664
+  },
+  {
+    "word": "after",
+    "start": 4.664,
+    "end": 4.952
+  },
+  {
+    "word": "a",
+    "start": 4.952,
+    "end": 5.068
+  },
+  {
+    "word": "factory",
+    "start": 5.068,
+    "end": 5.471
+  },
+  {
+    "word": "study",
+    "start": 5.471,
+    "end": 5.759
+  },
+  {
+    "word": "where",
+    "start": 5.759,
+    "end": 6.047
+  },
+  {
+    "word": "workers'",
+    "start": 6.047,
+    "end": 6.45
+  },
+  {
+    "word": "output",
+    "start": 6.45,
+    "end": 6.795
+  },
+  {
+    "word": "rose",
+    "start": 6.795,
+    "end": 7.025
+  },
+  {
+    "word": "once",
+    "start": 7.025,
+    "end": 7.256
+  },
+  {
+    "word": "they",
+    "start": 7.256,
+    "end": 7.486
+  },
+  {
+    "word": "knew",
+    "start": 7.486,
+    "end": 7.717
+  },
+  {
+    "word": "they",
+    "start": 7.717,
+    "end": 7.947
+  },
+  {
+    "word": "were",
+    "start": 7.947,
+    "end": 8.177
+  },
+  {
+    "word": "being",
+    "start": 8.177,
+    "end": 8.465
+  },
+  {
+    "word": "observed.",
+    "start": 8.465,
+    "end": 9.214
+  },
+  {
+    "word": "The",
+    "start": 9.214,
+    "end": 9.387
+  },
+  {
+    "word": "original",
+    "start": 9.387,
+    "end": 9.847
+  },
+  {
+    "word": "findings",
+    "start": 9.847,
+    "end": 10.308
+  },
+  {
+    "word": "are",
+    "start": 10.308,
+    "end": 10.481
+  },
+  {
+    "word": "debated,",
+    "start": 10.481,
+    "end": 10.999
+  },
+  {
+    "word": "but",
+    "start": 10.999,
+    "end": 11.172
+  },
+  {
+    "word": "the",
+    "start": 11.172,
+    "end": 11.344
+  },
+  {
+    "word": "idea",
+    "start": 11.344,
+    "end": 11.575
+  },
+  {
+    "word": "holds",
+    "start": 11.575,
+    "end": 11.863
+  },
+  {
+    "word": "up:",
+    "start": 11.863,
+    "end": 12.093
+  },
+  {
+    "word": "attention",
+    "start": 12.093,
+    "end": 12.611
+  },
+  {
+    "word": "changes",
+    "start": 12.611,
+    "end": 13.014
+  },
+  {
+    "word": "behaviour.",
+    "start": 13.014,
+    "end": 13.821
+  },
+  {
+    "word": "It's",
+    "start": 13.821,
+    "end": 13.993
+  },
+  {
+    "word": "why",
+    "start": 13.993,
+    "end": 14.166
+  },
+  {
+    "word": "we",
+    "start": 14.166,
+    "end": 14.281
+  },
+  {
+    "word": "perform",
+    "start": 14.281,
+    "end": 14.684
+  },
+  {
+    "word": "better",
+    "start": 14.684,
+    "end": 15.03
+  },
+  {
+    "word": "in",
+    "start": 15.03,
+    "end": 15.145
+  },
+  {
+    "word": "front",
+    "start": 15.145,
+    "end": 15.433
+  },
+  {
+    "word": "of",
+    "start": 15.433,
+    "end": 15.548
+  },
+  {
+    "word": "others,",
+    "start": 15.548,
+    "end": 16.009
+  },
+  {
+    "word": "and",
+    "start": 16.009,
+    "end": 16.182
+  },
+  {
+    "word": "why",
+    "start": 16.182,
+    "end": 16.354
+  },
+  {
+    "word": "we're",
+    "start": 16.354,
+    "end": 16.585
+  },
+  {
+    "word": "rarely",
+    "start": 16.585,
+    "end": 16.93
+  },
+  {
+    "word": "our",
+    "start": 16.93,
+    "end": 17.103
+  },
+  {
+    "word": "real",
+    "start": 17.103,
+    "end": 17.333
+  },
+  {
+    "word": "selves.",
+    "start": 17.333,
+    "end": 17.967
+  },
+  {
+    "word": "Who",
+    "start": 17.967,
+    "end": 18.14
+  },
+  {
+    "word": "are",
+    "start": 18.14,
+    "end": 18.312
+  },
+  {
+    "word": "you",
+    "start": 18.312,
+    "end": 18.485
+  },
+  {
+    "word": "when",
+    "start": 18.485,
+    "end": 18.715
+  },
+  {
+    "word": "no",
+    "start": 18.715,
+    "end": 18.831
+  },
+  {
+    "word": "one's",
+    "start": 18.831,
+    "end": 19.061
+  },
+  {
+    "word": "looking?",
+    "start": 19.061,
+    "end": 19.752
+  }
+]

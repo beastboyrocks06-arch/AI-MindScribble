@@ -1,0 +1,337 @@
+[
+  {
+    "word": "Someone",
+    "start": 0,
+    "end": 0.389
+  },
+  {
+    "word": "says",
+    "start": 0.389,
+    "end": 0.611
+  },
+  {
+    "word": "your",
+    "start": 0.611,
+    "end": 0.834
+  },
+  {
+    "word": "name",
+    "start": 0.834,
+    "end": 1.056
+  },
+  {
+    "word": "across",
+    "start": 1.056,
+    "end": 1.39
+  },
+  {
+    "word": "a",
+    "start": 1.39,
+    "end": 1.501
+  },
+  {
+    "word": "loud",
+    "start": 1.501,
+    "end": 1.723
+  },
+  {
+    "word": "room,",
+    "start": 1.723,
+    "end": 2.057
+  },
+  {
+    "word": "and",
+    "start": 2.057,
+    "end": 2.223
+  },
+  {
+    "word": "you",
+    "start": 2.223,
+    "end": 2.39
+  },
+  {
+    "word": "hear",
+    "start": 2.39,
+    "end": 2.613
+  },
+  {
+    "word": "it",
+    "start": 2.613,
+    "end": 2.724
+  },
+  {
+    "word": "instantly.",
+    "start": 2.724,
+    "end": 3.502
+  },
+  {
+    "word": "It's",
+    "start": 3.502,
+    "end": 3.669
+  },
+  {
+    "word": "the",
+    "start": 3.669,
+    "end": 3.835
+  },
+  {
+    "word": "cocktail",
+    "start": 3.835,
+    "end": 4.28
+  },
+  {
+    "word": "party",
+    "start": 4.28,
+    "end": 4.558
+  },
+  {
+    "word": "effect:",
+    "start": 4.558,
+    "end": 5.003
+  },
+  {
+    "word": "your",
+    "start": 5.003,
+    "end": 5.225
+  },
+  {
+    "word": "brain",
+    "start": 5.225,
+    "end": 5.503
+  },
+  {
+    "word": "filters",
+    "start": 5.503,
+    "end": 5.892
+  },
+  {
+    "word": "most",
+    "start": 5.892,
+    "end": 6.114
+  },
+  {
+    "word": "noise",
+    "start": 6.114,
+    "end": 6.392
+  },
+  {
+    "word": "but",
+    "start": 6.392,
+    "end": 6.559
+  },
+  {
+    "word": "keeps",
+    "start": 6.559,
+    "end": 6.837
+  },
+  {
+    "word": "watching",
+    "start": 6.837,
+    "end": 7.282
+  },
+  {
+    "word": "for",
+    "start": 7.282,
+    "end": 7.449
+  },
+  {
+    "word": "what",
+    "start": 7.449,
+    "end": 7.671
+  },
+  {
+    "word": "matters",
+    "start": 7.671,
+    "end": 8.06
+  },
+  {
+    "word": "to",
+    "start": 8.06,
+    "end": 8.171
+  },
+  {
+    "word": "you.",
+    "start": 8.171,
+    "end": 8.616
+  },
+  {
+    "word": "In",
+    "start": 8.616,
+    "end": 8.727
+  },
+  {
+    "word": "classic",
+    "start": 8.727,
+    "end": 9.116
+  },
+  {
+    "word": "experiments,",
+    "start": 9.116,
+    "end": 9.839
+  },
+  {
+    "word": "roughly",
+    "start": 9.839,
+    "end": 10.228
+  },
+  {
+    "word": "a",
+    "start": 10.228,
+    "end": 10.339
+  },
+  {
+    "word": "third",
+    "start": 10.339,
+    "end": 10.617
+  },
+  {
+    "word": "of",
+    "start": 10.617,
+    "end": 10.728
+  },
+  {
+    "word": "people",
+    "start": 10.728,
+    "end": 11.062
+  },
+  {
+    "word": "noticed",
+    "start": 11.062,
+    "end": 11.451
+  },
+  {
+    "word": "their",
+    "start": 11.451,
+    "end": 11.729
+  },
+  {
+    "word": "name",
+    "start": 11.729,
+    "end": 11.951
+  },
+  {
+    "word": "in",
+    "start": 11.951,
+    "end": 12.062
+  },
+  {
+    "word": "a",
+    "start": 12.062,
+    "end": 12.173
+  },
+  {
+    "word": "voice",
+    "start": 12.173,
+    "end": 12.451
+  },
+  {
+    "word": "they",
+    "start": 12.451,
+    "end": 12.674
+  },
+  {
+    "word": "were",
+    "start": 12.674,
+    "end": 12.896
+  },
+  {
+    "word": "told",
+    "start": 12.896,
+    "end": 13.118
+  },
+  {
+    "word": "to",
+    "start": 13.118,
+    "end": 13.23
+  },
+  {
+    "word": "ignore.",
+    "start": 13.23,
+    "end": 13.841
+  },
+  {
+    "word": "Your",
+    "start": 13.841,
+    "end": 14.063
+  },
+  {
+    "word": "attention",
+    "start": 14.063,
+    "end": 14.564
+  },
+  {
+    "word": "isn't",
+    "start": 14.564,
+    "end": 14.786
+  },
+  {
+    "word": "random.",
+    "start": 14.786,
+    "end": 15.397
+  },
+  {
+    "word": "It's",
+    "start": 15.397,
+    "end": 15.564
+  },
+  {
+    "word": "a",
+    "start": 15.564,
+    "end": 15.675
+  },
+  {
+    "word": "spotlight",
+    "start": 15.675,
+    "end": 16.176
+  },
+  {
+    "word": "with",
+    "start": 16.176,
+    "end": 16.398
+  },
+  {
+    "word": "a",
+    "start": 16.398,
+    "end": 16.509
+  },
+  {
+    "word": "built-in",
+    "start": 16.509,
+    "end": 16.898
+  },
+  {
+    "word": "alarm.",
+    "start": 16.898,
+    "end": 17.454
+  },
+  {
+    "word": "What",
+    "start": 17.454,
+    "end": 17.676
+  },
+  {
+    "word": "would",
+    "start": 17.676,
+    "end": 17.954
+  },
+  {
+    "word": "your",
+    "start": 17.954,
+    "end": 18.177
+  },
+  {
+    "word": "brain",
+    "start": 18.177,
+    "end": 18.455
+  },
+  {
+    "word": "never",
+    "start": 18.455,
+    "end": 18.733
+  },
+  {
+    "word": "ignore?",
+    "start": 18.733,
+    "end": 19.344
+  }
+]
