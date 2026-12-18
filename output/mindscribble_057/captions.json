@@ -1,0 +1,469 @@
+{
+  "video_id": "mindscribble_057",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.267,
+      "text": "YOU'RE A DIFFERENT PERSON",
+      "words": [
+        {
+          "text": "You're",
+          "start": 0.0,
+          "end": 0.288
+        },
+        {
+          "text": "a",
+          "start": 0.288,
+          "end": 0.403
+        },
+        {
+          "text": "different",
+          "start": 0.403,
+          "end": 0.921
+        },
+        {
+          "text": "person",
+          "start": 0.921,
+          "end": 1.267
+        }
+      ]
+    },
+    {
+      "start": 1.267,
+      "end": 2.707,
+      "text": "WHEN SOMEONE'S WATCHING.",
+      "words": [
+        {
+          "text": "when",
+          "start": 1.267,
+          "end": 1.497
+        },
+        {
+          "text": "someone's",
+          "start": 1.497,
+          "end": 1.958
+        },
+        {
+          "text": "watching.",
+          "start": 1.958,
+          "end": 2.707
+        }
+      ]
+    },
+    {
+      "start": 2.707,
+      "end": 3.916,
+      "text": "IT'S CALLED THE HAWTHORNE",
+      "words": [
+        {
+          "text": "It's",
+          "start": 2.707,
+          "end": 2.879
+        },
+        {
+          "text": "called",
+          "start": 2.879,
+          "end": 3.225
+        },
+        {
+          "text": "the",
+          "start": 3.225,
+          "end": 3.398
+        },
+        {
+          "text": "Hawthorne",
+          "start": 3.398,
+          "end": 3.916
+        }
+      ]
+    },
+    {
+      "start": 3.916,
+      "end": 5.068,
+      "text": "EFFECT, NAMED AFTER A",
+      "words": [
+        {
+          "text": "effect,",
+          "start": 3.916,
+          "end": 4.377
+        },
+        {
+          "text": "named",
+          "start": 4.377,
+          "end": 4.664
+        },
+        {
+          "text": "after",
+          "start": 4.664,
+          "end": 4.952
+        },
+        {
+          "text": "a",
+          "start": 4.952,
+          "end": 5.068
+        }
+      ]
+    },
+    {
+      "start": 5.068,
+      "end": 6.45,
+      "text": "FACTORY STUDY WHERE WORKERS'",
+      "words": [
+        {
+          "text": "factory",
+          "start": 5.068,
+          "end": 5.471
+        },
+        {
+          "text": "study",
+          "start": 5.471,
+          "end": 5.759
+        },
+        {
+          "text": "where",
+          "start": 5.759,
+          "end": 6.047
+        },
+        {
+          "text": "workers'",
+          "start": 6.047,
+          "end": 6.45
+        }
+      ]
+    },
+    {
+      "start": 6.45,
+      "end": 7.486,
+      "text": "OUTPUT ROSE ONCE THEY",
+      "words": [
+        {
+          "text": "output",
+          "start": 6.45,
+          "end": 6.795
+        },
+        {
+          "text": "rose",
+          "start": 6.795,
+          "end": 7.025
+        },
+        {
+          "text": "once",
+          "start": 7.025,
+          "end": 7.256
+        },
+        {
+          "text": "they",
+          "start": 7.256,
+          "end": 7.486
+        }
+      ]
+    },
+    {
+      "start": 7.486,
+      "end": 8.465,
+      "text": "KNEW THEY WERE BEING",
+      "words": [
+        {
+          "text": "knew",
+          "start": 7.486,
+          "end": 7.717
+        },
+        {
+          "text": "they",
+          "start": 7.717,
+          "end": 7.947
+        },
+        {
+          "text": "were",
+          "start": 7.947,
+          "end": 8.177
+        },
+        {
+          "text": "being",
+          "start": 8.177,
+          "end": 8.465
+        }
+      ]
+    },
+    {
+      "start": 8.465,
+      "end": 9.214,
+      "text": "OBSERVED.",
+      "words": [
+        {
+          "text": "observed.",
+          "start": 8.465,
+          "end": 9.214
+        }
+      ]
+    },
+    {
+      "start": 9.214,
+      "end": 10.481,
+      "text": "THE ORIGINAL FINDINGS ARE",
+      "words": [
+        {
+          "text": "The",
+          "start": 9.214,
+          "end": 9.387
+        },
+        {
+          "text": "original",
+          "start": 9.387,
+          "end": 9.847
+        },
+        {
+          "text": "findings",
+          "start": 9.847,
+          "end": 10.308
+        },
+        {
+          "text": "are",
+          "start": 10.308,
+          "end": 10.481
+        }
+      ]
+    },
+    {
+      "start": 10.481,
+      "end": 11.575,
+      "text": "DEBATED, BUT THE IDEA",
+      "words": [
+        {
+          "text": "debated,",
+          "start": 10.481,
+          "end": 10.999
+        },
+        {
+          "text": "but",
+          "start": 10.999,
+          "end": 11.172
+        },
+        {
+          "text": "the",
+          "start": 11.172,
+          "end": 11.344
+        },
+        {
+          "text": "idea",
+          "start": 11.344,
+          "end": 11.575
+        }
+      ]
+    },
+    {
+      "start": 11.575,
+      "end": 12.093,
+      "text": "HOLDS UP:",
+      "words": [
+        {
+          "text": "holds",
+          "start": 11.575,
+          "end": 11.863
+        },
+        {
+          "text": "up:",
+          "start": 11.863,
+          "end": 12.093
+        }
+      ]
+    },
+    {
+      "start": 12.093,
+      "end": 13.821,
+      "text": "ATTENTION CHANGES BEHAVIOUR.",
+      "words": [
+        {
+          "text": "attention",
+          "start": 12.093,
+          "end": 12.611
+        },
+        {
+          "text": "changes",
+          "start": 12.611,
+          "end": 13.014
+        },
+        {
+          "text": "behaviour.",
+          "start": 13.014,
+          "end": 13.821
+        }
+      ]
+    },
+    {
+      "start": 13.821,
+      "end": 14.684,
+      "text": "IT'S WHY WE PERFORM",
+      "words": [
+        {
+          "text": "It's",
+          "start": 13.821,
+          "end": 13.993
+        },
+        {
+          "text": "why",
+          "start": 13.993,
+          "end": 14.166
+        },
+        {
+          "text": "we",
+          "start": 14.166,
+          "end": 14.281
+        },
+        {
+          "text": "perform",
+          "start": 14.281,
+          "end": 14.684
+        }
+      ]
+    },
+    {
+      "start": 14.684,
+      "end": 15.548,
+      "text": "BETTER IN FRONT OF",
+      "words": [
+        {
+          "text": "better",
+          "start": 14.684,
+          "end": 15.03
+        },
+        {
+          "text": "in",
+          "start": 15.03,
+          "end": 15.145
+        },
+        {
+          "text": "front",
+          "start": 15.145,
+          "end": 15.433
+        },
+        {
+          "text": "of",
+          "start": 15.433,
+          "end": 15.548
+        }
+      ]
+    },
+    {
+      "start": 15.548,
+      "end": 16.585,
+      "text": "OTHERS, AND WHY WE'RE",
+      "words": [
+        {
+          "text": "others,",
+          "start": 15.548,
+          "end": 16.009
+        },
+        {
+          "text": "and",
+          "start": 16.009,
+          "end": 16.182
+        },
+        {
+          "text": "why",
+          "start": 16.182,
+          "end": 16.354
+        },
+        {
+          "text": "we're",
+          "start": 16.354,
+          "end": 16.585
+        }
+      ]
+    },
+    {
+      "start": 16.585,
+      "end": 17.967,
+      "text": "RARELY OUR REAL SELVES.",
+      "words": [
+        {
+          "text": "rarely",
+          "start": 16.585,
+          "end": 16.93
+        },
+        {
+          "text": "our",
+          "start": 16.93,
+          "end": 17.103
+        },
+        {
+          "text": "real",
+          "start": 17.103,
+          "end": 17.333
+        },
+        {
+          "text": "selves.",
+          "start": 17.333,
+          "end": 17.967
+        }
+      ]
+    },
+    {
+      "start": 17.967,
+      "end": 18.715,
+      "text": "WHO ARE YOU WHEN",
+      "words": [
+        {
+          "text": "Who",
+          "start": 17.967,
+          "end": 18.14
+        },
+        {
+          "text": "are",
+          "start": 18.14,
+          "end": 18.312
+        },
+        {
+          "text": "you",
+          "start": 18.312,
+          "end": 18.485
+        },
+        {
+          "text": "when",
+          "start": 18.485,
+          "end": 18.715
+        }
+      ]
+    },
+    {
+      "start": 18.715,
+      "end": 19.752,
+      "text": "NO ONE'S LOOKING?",
+      "words": [
+        {
+          "text": "no",
+          "start": 18.715,
+          "end": 18.831
+        },
+        {
+          "text": "one's",
+          "start": 18.831,
+          "end": 19.061
+        },
+        {
+          "text": "looking?",
+          "start": 19.061,
+          "end": 19.752
+        }
+      ]
+    }
+  ]
+}
