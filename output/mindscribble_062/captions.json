@@ -1,0 +1,538 @@
+{
+  "video_id": "mindscribble_062",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 20,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.823,
+      "text": "YOU'D PAY LESS FOR",
+      "words": [
+        {
+          "text": "You'd",
+          "start": 0.0,
+          "end": 0.235
+        },
+        {
+          "text": "pay",
+          "start": 0.235,
+          "end": 0.411
+        },
+        {
+          "text": "less",
+          "start": 0.411,
+          "end": 0.646
+        },
+        {
+          "text": "for",
+          "start": 0.646,
+          "end": 0.823
+        }
+      ]
+    },
+    {
+      "start": 0.823,
+      "end": 1.763,
+      "text": "YOUR OWN COFFEE MUG",
+      "words": [
+        {
+          "text": "your",
+          "start": 0.823,
+          "end": 1.058
+        },
+        {
+          "text": "own",
+          "start": 1.058,
+          "end": 1.234
+        },
+        {
+          "text": "coffee",
+          "start": 1.234,
+          "end": 1.587
+        },
+        {
+          "text": "mug",
+          "start": 1.587,
+          "end": 1.763
+        }
+      ]
+    },
+    {
+      "start": 1.763,
+      "end": 2.703,
+      "text": "THAN YOU'D DEMAND IF",
+      "words": [
+        {
+          "text": "than",
+          "start": 1.763,
+          "end": 1.998
+        },
+        {
+          "text": "you'd",
+          "start": 1.998,
+          "end": 2.233
+        },
+        {
+          "text": "demand",
+          "start": 2.233,
+          "end": 2.586
+        },
+        {
+          "text": "if",
+          "start": 2.586,
+          "end": 2.703
+        }
+      ]
+    },
+    {
+      "start": 2.703,
+      "end": 3.585,
+      "text": "YOU OWNED IT.",
+      "words": [
+        {
+          "text": "you",
+          "start": 2.703,
+          "end": 2.88
+        },
+        {
+          "text": "owned",
+          "start": 2.88,
+          "end": 3.174
+        },
+        {
+          "text": "it.",
+          "start": 3.174,
+          "end": 3.585
+        }
+      ]
+    },
+    {
+      "start": 3.585,
+      "end": 5.113,
+      "text": "IT'S THE ENDOWMENT EFFECT.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 3.585,
+          "end": 3.761
+        },
+        {
+          "text": "the",
+          "start": 3.761,
+          "end": 3.938
+        },
+        {
+          "text": "endowment",
+          "start": 3.938,
+          "end": 4.467
+        },
+        {
+          "text": "effect.",
+          "start": 4.467,
+          "end": 5.113
+        }
+      ]
+    },
+    {
+      "start": 5.113,
+      "end": 6.759,
+      "text": "IN CLASSIC EXPERIMENTS, OWNERS",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.113,
+          "end": 5.231
+        },
+        {
+          "text": "classic",
+          "start": 5.231,
+          "end": 5.642
+        },
+        {
+          "text": "experiments,",
+          "start": 5.642,
+          "end": 6.406
+        },
+        {
+          "text": "owners",
+          "start": 6.406,
+          "end": 6.759
+        }
+      ]
+    },
+    {
+      "start": 6.759,
+      "end": 7.817,
+      "text": "ASKED FOR ABOUT TWICE",
+      "words": [
+        {
+          "text": "asked",
+          "start": 6.759,
+          "end": 7.053
+        },
+        {
+          "text": "for",
+          "start": 7.053,
+          "end": 7.229
+        },
+        {
+          "text": "about",
+          "start": 7.229,
+          "end": 7.523
+        },
+        {
+          "text": "twice",
+          "start": 7.523,
+          "end": 7.817
+        }
+      ]
+    },
+    {
+      "start": 7.817,
+      "end": 8.639,
+      "text": "AS MUCH AS BUYERS",
+      "words": [
+        {
+          "text": "as",
+          "start": 7.817,
+          "end": 7.934
+        },
+        {
+          "text": "much",
+          "start": 7.934,
+          "end": 8.169
+        },
+        {
+          "text": "as",
+          "start": 8.169,
+          "end": 8.287
+        },
+        {
+          "text": "buyers",
+          "start": 8.287,
+          "end": 8.639
+        }
+      ]
+    },
+    {
+      "start": 8.639,
+      "end": 9.462,
+      "text": "WOULD PAY FOR THE",
+      "words": [
+        {
+          "text": "would",
+          "start": 8.639,
+          "end": 8.933
+        },
+        {
+          "text": "pay",
+          "start": 8.933,
+          "end": 9.11
+        },
+        {
+          "text": "for",
+          "start": 9.11,
+          "end": 9.286
+        },
+        {
+          "text": "the",
+          "start": 9.286,
+          "end": 9.462
+        }
+      ]
+    },
+    {
+      "start": 9.462,
+      "end": 10.344,
+      "text": "SAME OBJECT.",
+      "words": [
+        {
+          "text": "same",
+          "start": 9.462,
+          "end": 9.697
+        },
+        {
+          "text": "object.",
+          "start": 9.697,
+          "end": 10.344
+        }
+      ]
+    },
+    {
+      "start": 10.344,
+      "end": 11.754,
+      "text": "OWNERSHIP MAKES THINGS FEEL",
+      "words": [
+        {
+          "text": "Ownership",
+          "start": 10.344,
+          "end": 10.873
+        },
+        {
+          "text": "makes",
+          "start": 10.873,
+          "end": 11.167
+        },
+        {
+          "text": "things",
+          "start": 11.167,
+          "end": 11.519
+        },
+        {
+          "text": "feel",
+          "start": 11.519,
+          "end": 11.754
+        }
+      ]
+    },
+    {
+      "start": 11.754,
+      "end": 12.636,
+      "text": "LIKE PART OF YOU,",
+      "words": [
+        {
+          "text": "like",
+          "start": 11.754,
+          "end": 11.989
+        },
+        {
+          "text": "part",
+          "start": 11.989,
+          "end": 12.225
+        },
+        {
+          "text": "of",
+          "start": 12.225,
+          "end": 12.342
+        },
+        {
+          "text": "you,",
+          "start": 12.342,
+          "end": 12.636
+        }
+      ]
+    },
+    {
+      "start": 12.636,
+      "end": 13.576,
+      "text": "SO LETTING GO FEELS",
+      "words": [
+        {
+          "text": "so",
+          "start": 12.636,
+          "end": 12.753
+        },
+        {
+          "text": "letting",
+          "start": 12.753,
+          "end": 13.165
+        },
+        {
+          "text": "go",
+          "start": 13.165,
+          "end": 13.282
+        },
+        {
+          "text": "feels",
+          "start": 13.282,
+          "end": 13.576
+        }
+      ]
+    },
+    {
+      "start": 13.576,
+      "end": 14.34,
+      "text": "LIKE LOSS.",
+      "words": [
+        {
+          "text": "like",
+          "start": 13.576,
+          "end": 13.811
+        },
+        {
+          "text": "loss.",
+          "start": 13.811,
+          "end": 14.34
+        }
+      ]
+    },
+    {
+      "start": 14.34,
+      "end": 15.868,
+      "text": "IT EXPLAINS CLUTTERED HOMES,",
+      "words": [
+        {
+          "text": "It",
+          "start": 14.34,
+          "end": 14.458
+        },
+        {
+          "text": "explains",
+          "start": 14.458,
+          "end": 14.928
+        },
+        {
+          "text": "cluttered",
+          "start": 14.928,
+          "end": 15.457
+        },
+        {
+          "text": "homes,",
+          "start": 15.457,
+          "end": 15.868
+        }
+      ]
+    },
+    {
+      "start": 15.868,
+      "end": 17.455,
+      "text": "STALLED NEGOTIATIONS, AND WHY",
+      "words": [
+        {
+          "text": "stalled",
+          "start": 15.868,
+          "end": 16.28
+        },
+        {
+          "text": "negotiations,",
+          "start": 16.28,
+          "end": 17.103
+        },
+        {
+          "text": "and",
+          "start": 17.103,
+          "end": 17.279
+        },
+        {
+          "text": "why",
+          "start": 17.279,
+          "end": 17.455
+        }
+      ]
+    },
+    {
+      "start": 17.455,
+      "end": 18.983,
+      "text": "SELLING ANYTHING IS HARD.",
+      "words": [
+        {
+          "text": "selling",
+          "start": 17.455,
+          "end": 17.867
+        },
+        {
+          "text": "anything",
+          "start": 17.867,
+          "end": 18.337
+        },
+        {
+          "text": "is",
+          "start": 18.337,
+          "end": 18.454
+        },
+        {
+          "text": "hard.",
+          "start": 18.454,
+          "end": 18.983
+        }
+      ]
+    },
+    {
+      "start": 18.983,
+      "end": 19.982,
+      "text": "WHAT ARE YOU HOLDING",
+      "words": [
+        {
+          "text": "What",
+          "start": 18.983,
+          "end": 19.218
+        },
+        {
+          "text": "are",
+          "start": 19.218,
+          "end": 19.395
+        },
+        {
+          "text": "you",
+          "start": 19.395,
+          "end": 19.571
+        },
+        {
+          "text": "holding",
+          "start": 19.571,
+          "end": 19.982
+        }
+      ]
+    },
+    {
+      "start": 19.982,
+      "end": 20.746,
+      "text": "ON TO THAT'S ONLY",
+      "words": [
+        {
+          "text": "on",
+          "start": 19.982,
+          "end": 20.1
+        },
+        {
+          "text": "to",
+          "start": 20.1,
+          "end": 20.217
+        },
+        {
+          "text": "that's",
+          "start": 20.217,
+          "end": 20.511
+        },
+        {
+          "text": "only",
+          "start": 20.511,
+          "end": 20.746
+        }
+      ]
+    },
+    {
+      "start": 20.746,
+      "end": 22.392,
+      "text": "VALUABLE BECAUSE IT'S YOURS?",
+      "words": [
+        {
+          "text": "valuable",
+          "start": 20.746,
+          "end": 21.217
+        },
+        {
+          "text": "because",
+          "start": 21.217,
+          "end": 21.628
+        },
+        {
+          "text": "it's",
+          "start": 21.628,
+          "end": 21.804
+        },
+        {
+          "text": "yours?",
+          "start": 21.804,
+          "end": 22.392
+        }
+      ]
+    }
+  ]
+}
