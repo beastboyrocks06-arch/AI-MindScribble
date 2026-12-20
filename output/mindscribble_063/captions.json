@@ -1,0 +1,481 @@
+{
+  "video_id": "mindscribble_063",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.093,
+      "text": "YOU WERE FINE, UNTIL",
+      "words": [
+        {
+          "text": "You",
+          "start": 0.0,
+          "end": 0.182
+        },
+        {
+          "text": "were",
+          "start": 0.182,
+          "end": 0.425
+        },
+        {
+          "text": "fine,",
+          "start": 0.425,
+          "end": 0.79
+        },
+        {
+          "text": "until",
+          "start": 0.79,
+          "end": 1.093
+        }
+      ]
+    },
+    {
+      "start": 1.093,
+      "end": 2.187,
+      "text": "YOU SAW SOMEONE ELSE'S",
+      "words": [
+        {
+          "text": "you",
+          "start": 1.093,
+          "end": 1.276
+        },
+        {
+          "text": "saw",
+          "start": 1.276,
+          "end": 1.458
+        },
+        {
+          "text": "someone",
+          "start": 1.458,
+          "end": 1.883
+        },
+        {
+          "text": "else's",
+          "start": 1.883,
+          "end": 2.187
+        }
+      ]
+    },
+    {
+      "start": 2.187,
+      "end": 2.733,
+      "text": "LIFE.",
+      "words": [
+        {
+          "text": "life.",
+          "start": 2.187,
+          "end": 2.733
+        }
+      ]
+    },
+    {
+      "start": 2.733,
+      "end": 4.009,
+      "text": "IN 1954, LEON FESTINGER",
+      "words": [
+        {
+          "text": "In",
+          "start": 2.733,
+          "end": 2.855
+        },
+        {
+          "text": "1954,",
+          "start": 2.855,
+          "end": 3.219
+        },
+        {
+          "text": "Leon",
+          "start": 3.219,
+          "end": 3.462
+        },
+        {
+          "text": "Festinger",
+          "start": 3.462,
+          "end": 4.009
+        }
+      ]
+    },
+    {
+      "start": 4.009,
+      "end": 5.163,
+      "text": "PROPOSED THAT WE JUDGE",
+      "words": [
+        {
+          "text": "proposed",
+          "start": 4.009,
+          "end": 4.495
+        },
+        {
+          "text": "that",
+          "start": 4.495,
+          "end": 4.738
+        },
+        {
+          "text": "we",
+          "start": 4.738,
+          "end": 4.86
+        },
+        {
+          "text": "judge",
+          "start": 4.86,
+          "end": 5.163
+        }
+      ]
+    },
+    {
+      "start": 5.163,
+      "end": 6.925,
+      "text": "OURSELVES BY COMPARING OURSELVES",
+      "words": [
+        {
+          "text": "ourselves",
+          "start": 5.163,
+          "end": 5.71
+        },
+        {
+          "text": "by",
+          "start": 5.71,
+          "end": 5.831
+        },
+        {
+          "text": "comparing",
+          "start": 5.831,
+          "end": 6.378
+        },
+        {
+          "text": "ourselves",
+          "start": 6.378,
+          "end": 6.925
+        }
+      ]
+    },
+    {
+      "start": 6.925,
+      "end": 7.714,
+      "text": "TO OTHERS.",
+      "words": [
+        {
+          "text": "to",
+          "start": 6.925,
+          "end": 7.046
+        },
+        {
+          "text": "others.",
+          "start": 7.046,
+          "end": 7.714
+        }
+      ]
+    },
+    {
+      "start": 7.714,
+      "end": 8.808,
+      "text": "SOCIAL MEDIA TURNS IT",
+      "words": [
+        {
+          "text": "Social",
+          "start": 7.714,
+          "end": 8.079
+        },
+        {
+          "text": "media",
+          "start": 8.079,
+          "end": 8.383
+        },
+        {
+          "text": "turns",
+          "start": 8.383,
+          "end": 8.686
+        },
+        {
+          "text": "it",
+          "start": 8.686,
+          "end": 8.808
+        }
+      ]
+    },
+    {
+      "start": 8.808,
+      "end": 10.144,
+      "text": "INTO A NONSTOP HIGHLIGHT",
+      "words": [
+        {
+          "text": "into",
+          "start": 8.808,
+          "end": 9.051
+        },
+        {
+          "text": "a",
+          "start": 9.051,
+          "end": 9.172
+        },
+        {
+          "text": "nonstop",
+          "start": 9.172,
+          "end": 9.598
+        },
+        {
+          "text": "highlight",
+          "start": 9.598,
+          "end": 10.144
+        }
+      ]
+    },
+    {
+      "start": 10.144,
+      "end": 11.298,
+      "text": "REEL, AND YOU COMPARE",
+      "words": [
+        {
+          "text": "reel,",
+          "start": 10.144,
+          "end": 10.509
+        },
+        {
+          "text": "and",
+          "start": 10.509,
+          "end": 10.691
+        },
+        {
+          "text": "you",
+          "start": 10.691,
+          "end": 10.873
+        },
+        {
+          "text": "compare",
+          "start": 10.873,
+          "end": 11.298
+        }
+      ]
+    },
+    {
+      "start": 11.298,
+      "end": 13.121,
+      "text": "YOUR BEHIND-THE-SCENES TO EVERYONE'S",
+      "words": [
+        {
+          "text": "your",
+          "start": 11.298,
+          "end": 11.541
+        },
+        {
+          "text": "behind-the-scenes",
+          "start": 11.541,
+          "end": 12.453
+        },
+        {
+          "text": "to",
+          "start": 12.453,
+          "end": 12.574
+        },
+        {
+          "text": "everyone's",
+          "start": 12.574,
+          "end": 13.121
+        }
+      ]
+    },
+    {
+      "start": 13.121,
+      "end": 14.093,
+      "text": "BEST MOMENTS.",
+      "words": [
+        {
+          "text": "best",
+          "start": 13.121,
+          "end": 13.364
+        },
+        {
+          "text": "moments.",
+          "start": 13.364,
+          "end": 14.093
+        }
+      ]
+    },
+    {
+      "start": 14.093,
+      "end": 15.186,
+      "text": "THE FIX ISN'T DELETING",
+      "words": [
+        {
+          "text": "The",
+          "start": 14.093,
+          "end": 14.275
+        },
+        {
+          "text": "fix",
+          "start": 14.275,
+          "end": 14.457
+        },
+        {
+          "text": "isn't",
+          "start": 14.457,
+          "end": 14.7
+        },
+        {
+          "text": "deleting",
+          "start": 14.7,
+          "end": 15.186
+        }
+      ]
+    },
+    {
+      "start": 15.186,
+      "end": 16.097,
+      "text": "EVERYTHING.",
+      "words": [
+        {
+          "text": "everything.",
+          "start": 15.186,
+          "end": 16.097
+        }
+      ]
+    },
+    {
+      "start": 16.097,
+      "end": 17.13,
+      "text": "IT'S CHOOSING WHO YOU",
+      "words": [
+        {
+          "text": "It's",
+          "start": 16.097,
+          "end": 16.279
+        },
+        {
+          "text": "choosing",
+          "start": 16.279,
+          "end": 16.765
+        },
+        {
+          "text": "who",
+          "start": 16.765,
+          "end": 16.948
+        },
+        {
+          "text": "you",
+          "start": 16.948,
+          "end": 17.13
+        }
+      ]
+    },
+    {
+      "start": 17.13,
+      "end": 18.588,
+      "text": "MEASURE YOURSELF AGAINST:",
+      "words": [
+        {
+          "text": "measure",
+          "start": 17.13,
+          "end": 17.555
+        },
+        {
+          "text": "yourself",
+          "start": 17.555,
+          "end": 18.041
+        },
+        {
+          "text": "against:",
+          "start": 18.041,
+          "end": 18.588
+        }
+      ]
+    },
+    {
+      "start": 18.588,
+      "end": 20.045,
+      "text": "WHO YOU WERE YESTERDAY.",
+      "words": [
+        {
+          "text": "who",
+          "start": 18.588,
+          "end": 18.77
+        },
+        {
+          "text": "you",
+          "start": 18.77,
+          "end": 18.952
+        },
+        {
+          "text": "were",
+          "start": 18.952,
+          "end": 19.195
+        },
+        {
+          "text": "yesterday.",
+          "start": 19.195,
+          "end": 20.045
+        }
+      ]
+    },
+    {
+      "start": 20.045,
+      "end": 21.139,
+      "text": "WHO ARE YOU COMPARING",
+      "words": [
+        {
+          "text": "Who",
+          "start": 20.045,
+          "end": 20.228
+        },
+        {
+          "text": "are",
+          "start": 20.228,
+          "end": 20.41
+        },
+        {
+          "text": "you",
+          "start": 20.41,
+          "end": 20.592
+        },
+        {
+          "text": "comparing",
+          "start": 20.592,
+          "end": 21.139
+        }
+      ]
+    },
+    {
+      "start": 21.139,
+      "end": 22.536,
+      "text": "YOURSELF TO RIGHT NOW?",
+      "words": [
+        {
+          "text": "yourself",
+          "start": 21.139,
+          "end": 21.625
+        },
+        {
+          "text": "to",
+          "start": 21.625,
+          "end": 21.746
+        },
+        {
+          "text": "right",
+          "start": 21.746,
+          "end": 22.05
+        },
+        {
+          "text": "now?",
+          "start": 22.05,
+          "end": 22.536
+        }
+      ]
+    }
+  ]
+}

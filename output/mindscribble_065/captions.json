@@ -1,0 +1,545 @@
+{
+  "video_id": "mindscribble_065",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 21,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.833,
+      "text": "A SUGAR PILL CAN",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.119
+        },
+        {
+          "text": "sugar",
+          "start": 0.119,
+          "end": 0.417
+        },
+        {
+          "text": "pill",
+          "start": 0.417,
+          "end": 0.655
+        },
+        {
+          "text": "can",
+          "start": 0.655,
+          "end": 0.833
+        }
+      ]
+    },
+    {
+      "start": 0.833,
+      "end": 2.322,
+      "text": "MAKE PEOPLE FEEL BETTER.",
+      "words": [
+        {
+          "text": "make",
+          "start": 0.833,
+          "end": 1.072
+        },
+        {
+          "text": "people",
+          "start": 1.072,
+          "end": 1.429
+        },
+        {
+          "text": "feel",
+          "start": 1.429,
+          "end": 1.667
+        },
+        {
+          "text": "better.",
+          "start": 1.667,
+          "end": 2.322
+        }
+      ]
+    },
+    {
+      "start": 2.322,
+      "end": 3.453,
+      "text": "AND SOMETIMES IT WORKS",
+      "words": [
+        {
+          "text": "And",
+          "start": 2.322,
+          "end": 2.5
+        },
+        {
+          "text": "sometimes",
+          "start": 2.5,
+          "end": 3.036
+        },
+        {
+          "text": "it",
+          "start": 3.036,
+          "end": 3.155
+        },
+        {
+          "text": "works",
+          "start": 3.155,
+          "end": 3.453
+        }
+      ]
+    },
+    {
+      "start": 3.453,
+      "end": 4.405,
+      "text": "EVEN WHEN THEY KNOW",
+      "words": [
+        {
+          "text": "even",
+          "start": 3.453,
+          "end": 3.691
+        },
+        {
+          "text": "when",
+          "start": 3.691,
+          "end": 3.929
+        },
+        {
+          "text": "they",
+          "start": 3.929,
+          "end": 4.167
+        },
+        {
+          "text": "know",
+          "start": 4.167,
+          "end": 4.405
+        }
+      ]
+    },
+    {
+      "start": 4.405,
+      "end": 5.536,
+      "text": "IT'S A SUGAR PILL.",
+      "words": [
+        {
+          "text": "it's",
+          "start": 4.405,
+          "end": 4.584
+        },
+        {
+          "text": "a",
+          "start": 4.584,
+          "end": 4.703
+        },
+        {
+          "text": "sugar",
+          "start": 4.703,
+          "end": 5.001
+        },
+        {
+          "text": "pill.",
+          "start": 5.001,
+          "end": 5.536
+        }
+      ]
+    },
+    {
+      "start": 5.536,
+      "end": 6.786,
+      "text": "IT'S THE PLACEBO EFFECT:",
+      "words": [
+        {
+          "text": "It's",
+          "start": 5.536,
+          "end": 5.715
+        },
+        {
+          "text": "the",
+          "start": 5.715,
+          "end": 5.893
+        },
+        {
+          "text": "placebo",
+          "start": 5.893,
+          "end": 6.31
+        },
+        {
+          "text": "effect:",
+          "start": 6.31,
+          "end": 6.786
+        }
+      ]
+    },
+    {
+      "start": 6.786,
+      "end": 8.275,
+      "text": "YOUR EXPECTATIONS CHANGE HOW",
+      "words": [
+        {
+          "text": "your",
+          "start": 6.786,
+          "end": 7.025
+        },
+        {
+          "text": "expectations",
+          "start": 7.025,
+          "end": 7.739
+        },
+        {
+          "text": "change",
+          "start": 7.739,
+          "end": 8.096
+        },
+        {
+          "text": "how",
+          "start": 8.096,
+          "end": 8.275
+        }
+      ]
+    },
+    {
+      "start": 8.275,
+      "end": 9.703,
+      "text": "YOUR BRAIN PROCESSES PAIN,",
+      "words": [
+        {
+          "text": "your",
+          "start": 8.275,
+          "end": 8.513
+        },
+        {
+          "text": "brain",
+          "start": 8.513,
+          "end": 8.81
+        },
+        {
+          "text": "processes",
+          "start": 8.81,
+          "end": 9.346
+        },
+        {
+          "text": "pain,",
+          "start": 9.346,
+          "end": 9.703
+        }
+      ]
+    },
+    {
+      "start": 9.703,
+      "end": 10.894,
+      "text": "MOOD AND SYMPTOMS.",
+      "words": [
+        {
+          "text": "mood",
+          "start": 9.703,
+          "end": 9.942
+        },
+        {
+          "text": "and",
+          "start": 9.942,
+          "end": 10.12
+        },
+        {
+          "text": "symptoms.",
+          "start": 10.12,
+          "end": 10.894
+        }
+      ]
+    },
+    {
+      "start": 10.894,
+      "end": 12.323,
+      "text": "IT DOESN'T CURE DISEASE.",
+      "words": [
+        {
+          "text": "It",
+          "start": 10.894,
+          "end": 11.013
+        },
+        {
+          "text": "doesn't",
+          "start": 11.013,
+          "end": 11.37
+        },
+        {
+          "text": "cure",
+          "start": 11.37,
+          "end": 11.608
+        },
+        {
+          "text": "disease.",
+          "start": 11.608,
+          "end": 12.323
+        }
+      ]
+    },
+    {
+      "start": 12.323,
+      "end": 13.097,
+      "text": "BUT IT SHOWS HOW",
+      "words": [
+        {
+          "text": "But",
+          "start": 12.323,
+          "end": 12.501
+        },
+        {
+          "text": "it",
+          "start": 12.501,
+          "end": 12.62
+        },
+        {
+          "text": "shows",
+          "start": 12.62,
+          "end": 12.918
+        },
+        {
+          "text": "how",
+          "start": 12.918,
+          "end": 13.097
+        }
+      ]
+    },
+    {
+      "start": 13.097,
+      "end": 14.347,
+      "text": "POWERFUL BELIEF AND CARE",
+      "words": [
+        {
+          "text": "powerful",
+          "start": 13.097,
+          "end": 13.573
+        },
+        {
+          "text": "belief",
+          "start": 13.573,
+          "end": 13.93
+        },
+        {
+          "text": "and",
+          "start": 13.93,
+          "end": 14.109
+        },
+        {
+          "text": "care",
+          "start": 14.109,
+          "end": 14.347
+        }
+      ]
+    },
+    {
+      "start": 14.347,
+      "end": 15.18,
+      "text": "REALLY ARE.",
+      "words": [
+        {
+          "text": "really",
+          "start": 14.347,
+          "end": 14.704
+        },
+        {
+          "text": "are.",
+          "start": 14.704,
+          "end": 15.18
+        }
+      ]
+    },
+    {
+      "start": 15.18,
+      "end": 16.311,
+      "text": "IT'S NOT A REPLACEMENT",
+      "words": [
+        {
+          "text": "It's",
+          "start": 15.18,
+          "end": 15.359
+        },
+        {
+          "text": "not",
+          "start": 15.359,
+          "end": 15.537
+        },
+        {
+          "text": "a",
+          "start": 15.537,
+          "end": 15.656
+        },
+        {
+          "text": "replacement",
+          "start": 15.656,
+          "end": 16.311
+        }
+      ]
+    },
+    {
+      "start": 16.311,
+      "end": 17.561,
+      "text": "FOR REAL TREATMENT.",
+      "words": [
+        {
+          "text": "for",
+          "start": 16.311,
+          "end": 16.49
+        },
+        {
+          "text": "real",
+          "start": 16.49,
+          "end": 16.728
+        },
+        {
+          "text": "treatment.",
+          "start": 16.728,
+          "end": 17.561
+        }
+      ]
+    },
+    {
+      "start": 17.561,
+      "end": 18.573,
+      "text": "IT'S A REMINDER THAT",
+      "words": [
+        {
+          "text": "It's",
+          "start": 17.561,
+          "end": 17.74
+        },
+        {
+          "text": "a",
+          "start": 17.74,
+          "end": 17.859
+        },
+        {
+          "text": "reminder",
+          "start": 17.859,
+          "end": 18.335
+        },
+        {
+          "text": "that",
+          "start": 18.335,
+          "end": 18.573
+        }
+      ]
+    },
+    {
+      "start": 18.573,
+      "end": 19.407,
+      "text": "THE MIND AND BODY",
+      "words": [
+        {
+          "text": "the",
+          "start": 18.573,
+          "end": 18.752
+        },
+        {
+          "text": "mind",
+          "start": 18.752,
+          "end": 18.99
+        },
+        {
+          "text": "and",
+          "start": 18.99,
+          "end": 19.169
+        },
+        {
+          "text": "body",
+          "start": 19.169,
+          "end": 19.407
+        }
+      ]
+    },
+    {
+      "start": 19.407,
+      "end": 20.478,
+      "text": "AREN'T SEPARATE.",
+      "words": [
+        {
+          "text": "aren't",
+          "start": 19.407,
+          "end": 19.704
+        },
+        {
+          "text": "separate.",
+          "start": 19.704,
+          "end": 20.478
+        }
+      ]
+    },
+    {
+      "start": 20.478,
+      "end": 21.371,
+      "text": "WHAT DO YOU EXPECT",
+      "words": [
+        {
+          "text": "What",
+          "start": 20.478,
+          "end": 20.716
+        },
+        {
+          "text": "do",
+          "start": 20.716,
+          "end": 20.836
+        },
+        {
+          "text": "you",
+          "start": 20.836,
+          "end": 21.014
+        },
+        {
+          "text": "expect",
+          "start": 21.014,
+          "end": 21.371
+        }
+      ]
+    },
+    {
+      "start": 21.371,
+      "end": 22.324,
+      "text": "FROM YOUR NEXT HARD",
+      "words": [
+        {
+          "text": "from",
+          "start": 21.371,
+          "end": 21.609
+        },
+        {
+          "text": "your",
+          "start": 21.609,
+          "end": 21.848
+        },
+        {
+          "text": "next",
+          "start": 21.848,
+          "end": 22.086
+        },
+        {
+          "text": "hard",
+          "start": 22.086,
+          "end": 22.324
+        }
+      ]
+    },
+    {
+      "start": 22.324,
+      "end": 22.8,
+      "text": "DAY?",
+      "words": [
+        {
+          "text": "day?",
+          "start": 22.324,
+          "end": 22.8
+        }
+      ]
+    }
+  ]
+}
