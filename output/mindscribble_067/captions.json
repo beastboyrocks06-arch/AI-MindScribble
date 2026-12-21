@@ -1,0 +1,449 @@
+{
+  "video_id": "mindscribble_067",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-MindScribble/AI-MindScribble/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.386,
+      "text": "HOURS DISAPPEAR WHEN YOU'RE",
+      "words": [
+        {
+          "text": "Hours",
+          "start": 0.0,
+          "end": 0.301
+        },
+        {
+          "text": "disappear",
+          "start": 0.301,
+          "end": 0.844
+        },
+        {
+          "text": "when",
+          "start": 0.844,
+          "end": 1.085
+        },
+        {
+          "text": "you're",
+          "start": 1.085,
+          "end": 1.386
+        }
+      ]
+    },
+    {
+      "start": 1.386,
+      "end": 2.47,
+      "text": "LOST IN SOMETHING YOU",
+      "words": [
+        {
+          "text": "lost",
+          "start": 1.386,
+          "end": 1.627
+        },
+        {
+          "text": "in",
+          "start": 1.627,
+          "end": 1.747
+        },
+        {
+          "text": "something",
+          "start": 1.747,
+          "end": 2.29
+        },
+        {
+          "text": "you",
+          "start": 2.29,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "start": 2.47,
+      "end": 3.013,
+      "text": "LOVE.",
+      "words": [
+        {
+          "text": "love.",
+          "start": 2.47,
+          "end": 3.013
+        }
+      ]
+    },
+    {
+      "start": 3.013,
+      "end": 5.423,
+      "text": "PSYCHOLOGIST MIHALY CSIKSZENTMIHALYI CALLED",
+      "words": [
+        {
+          "text": "Psychologist",
+          "start": 3.013,
+          "end": 3.736
+        },
+        {
+          "text": "Mihaly",
+          "start": 3.736,
+          "end": 4.097
+        },
+        {
+          "text": "Csikszentmihalyi",
+          "start": 4.097,
+          "end": 5.061
+        },
+        {
+          "text": "called",
+          "start": 5.061,
+          "end": 5.423
+        }
+      ]
+    },
+    {
+      "start": 5.423,
+      "end": 5.905,
+      "text": "IT FLOW:",
+      "words": [
+        {
+          "text": "it",
+          "start": 5.423,
+          "end": 5.543
+        },
+        {
+          "text": "flow:",
+          "start": 5.543,
+          "end": 5.905
+        }
+      ]
+    },
+    {
+      "start": 5.905,
+      "end": 7.351,
+      "text": "TOTAL ABSORPTION, WHEN THE",
+      "words": [
+        {
+          "text": "total",
+          "start": 5.905,
+          "end": 6.206
+        },
+        {
+          "text": "absorption,",
+          "start": 6.206,
+          "end": 6.929
+        },
+        {
+          "text": "when",
+          "start": 6.929,
+          "end": 7.17
+        },
+        {
+          "text": "the",
+          "start": 7.17,
+          "end": 7.351
+        }
+      ]
+    },
+    {
+      "start": 7.351,
+      "end": 9.158,
+      "text": "CHALLENGE MATCHES YOUR SKILL.",
+      "words": [
+        {
+          "text": "challenge",
+          "start": 7.351,
+          "end": 7.893
+        },
+        {
+          "text": "matches",
+          "start": 7.893,
+          "end": 8.315
+        },
+        {
+          "text": "your",
+          "start": 8.315,
+          "end": 8.556
+        },
+        {
+          "text": "skill.",
+          "start": 8.556,
+          "end": 9.158
+        }
+      ]
+    },
+    {
+      "start": 9.158,
+      "end": 9.942,
+      "text": "TOO EASY AND YOU",
+      "words": [
+        {
+          "text": "Too",
+          "start": 9.158,
+          "end": 9.339
+        },
+        {
+          "text": "easy",
+          "start": 9.339,
+          "end": 9.58
+        },
+        {
+          "text": "and",
+          "start": 9.58,
+          "end": 9.761
+        },
+        {
+          "text": "you",
+          "start": 9.761,
+          "end": 9.942
+        }
+      ]
+    },
+    {
+      "start": 9.942,
+      "end": 10.725,
+      "text": "GET BORED.",
+      "words": [
+        {
+          "text": "get",
+          "start": 9.942,
+          "end": 10.122
+        },
+        {
+          "text": "bored.",
+          "start": 10.122,
+          "end": 10.725
+        }
+      ]
+    },
+    {
+      "start": 10.725,
+      "end": 11.508,
+      "text": "TOO HARD AND YOU",
+      "words": [
+        {
+          "text": "Too",
+          "start": 10.725,
+          "end": 10.906
+        },
+        {
+          "text": "hard",
+          "start": 10.906,
+          "end": 11.147
+        },
+        {
+          "text": "and",
+          "start": 11.147,
+          "end": 11.327
+        },
+        {
+          "text": "you",
+          "start": 11.327,
+          "end": 11.508
+        }
+      ]
+    },
+    {
+      "start": 11.508,
+      "end": 12.412,
+      "text": "GET ANXIOUS.",
+      "words": [
+        {
+          "text": "get",
+          "start": 11.508,
+          "end": 11.689
+        },
+        {
+          "text": "anxious.",
+          "start": 11.689,
+          "end": 12.412
+        }
+      ]
+    },
+    {
+      "start": 12.412,
+      "end": 13.798,
+      "text": "FLOW LIVES IN BETWEEN.",
+      "words": [
+        {
+          "text": "Flow",
+          "start": 12.412,
+          "end": 12.653
+        },
+        {
+          "text": "lives",
+          "start": 12.653,
+          "end": 12.954
+        },
+        {
+          "text": "in",
+          "start": 12.954,
+          "end": 13.075
+        },
+        {
+          "text": "between.",
+          "start": 13.075,
+          "end": 13.798
+        }
+      ]
+    },
+    {
+      "start": 13.798,
+      "end": 14.882,
+      "text": "PEOPLE IN FLOW REPORT",
+      "words": [
+        {
+          "text": "People",
+          "start": 13.798,
+          "end": 14.159
+        },
+        {
+          "text": "in",
+          "start": 14.159,
+          "end": 14.28
+        },
+        {
+          "text": "flow",
+          "start": 14.28,
+          "end": 14.521
+        },
+        {
+          "text": "report",
+          "start": 14.521,
+          "end": 14.882
+        }
+      ]
+    },
+    {
+      "start": 14.882,
+      "end": 16.328,
+      "text": "FEELING HAPPIER, EVEN MORE",
+      "words": [
+        {
+          "text": "feeling",
+          "start": 14.882,
+          "end": 15.304
+        },
+        {
+          "text": "happier,",
+          "start": 15.304,
+          "end": 15.846
+        },
+        {
+          "text": "even",
+          "start": 15.846,
+          "end": 16.087
+        },
+        {
+          "text": "more",
+          "start": 16.087,
+          "end": 16.328
+        }
+      ]
+    },
+    {
+      "start": 16.328,
+      "end": 17.473,
+      "text": "SO THAN DURING LEISURE",
+      "words": [
+        {
+          "text": "so",
+          "start": 16.328,
+          "end": 16.449
+        },
+        {
+          "text": "than",
+          "start": 16.449,
+          "end": 16.69
+        },
+        {
+          "text": "during",
+          "start": 16.69,
+          "end": 17.051
+        },
+        {
+          "text": "leisure",
+          "start": 17.051,
+          "end": 17.473
+        }
+      ]
+    },
+    {
+      "start": 17.473,
+      "end": 18.015,
+      "text": "TIME.",
+      "words": [
+        {
+          "text": "time.",
+          "start": 17.473,
+          "end": 18.015
+        }
+      ]
+    },
+    {
+      "start": 18.015,
+      "end": 18.859,
+      "text": "WHEN DID YOU LAST",
+      "words": [
+        {
+          "text": "When",
+          "start": 18.015,
+          "end": 18.256
+        },
+        {
+          "text": "did",
+          "start": 18.256,
+          "end": 18.437
+        },
+        {
+          "text": "you",
+          "start": 18.437,
+          "end": 18.618
+        },
+        {
+          "text": "last",
+          "start": 18.618,
+          "end": 18.859
+        }
+      ]
+    },
+    {
+      "start": 18.859,
+      "end": 20.064,
+      "text": "LOSE TRACK OF TIME?",
+      "words": [
+        {
+          "text": "lose",
+          "start": 18.859,
+          "end": 19.1
+        },
+        {
+          "text": "track",
+          "start": 19.1,
+          "end": 19.401
+        },
+        {
+          "text": "of",
+          "start": 19.401,
+          "end": 19.522
+        },
+        {
+          "text": "time?",
+          "start": 19.522,
+          "end": 20.064
+        }
+      ]
+    }
+  ]
+}
